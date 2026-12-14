@@ -1,0 +1,5 @@
+text,confidence,bbox
+Documentit,0.9922,"[40, 78, 184, 106]"
+otherwise it didn t,0.7032,"[18, 104, 206, 130]"
+happen,1.0,"[72, 130, 152, 160]"
+OTOE Ml,0.0058,"[92, 204, 134, 210]"

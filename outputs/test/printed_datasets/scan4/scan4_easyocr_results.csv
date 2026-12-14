@@ -1,0 +1,10 @@
+text,confidence,bbox
+This is a lot of 12 point text to test the,0.7756,"[33, 84, 587, 127]"
+ocr code and see if it works on,0.9172,"[31, 121, 485, 157]"
+all types,0.9826,"[495, 123, 625, 163]"
+of file format:,0.8831,"[31, 154, 227, 191]"
+The quick brown dog jumped over the,0.5444,"[32, 184, 592, 233]"
+lazy fox The quick brown dog jumped,0.8178,"[29, 220, 591, 265]"
+over the lazy fox. The quick brown dog,0.7771,"[31, 255, 605, 299]"
+jumped over the lazy fox. The quick,0.447,"[39, 287, 568, 332]"
+brown dog jumped over the lazy fox.,0.7698,"[32, 321, 568, 369]"

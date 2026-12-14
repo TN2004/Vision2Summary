@@ -1,0 +1,43 @@
+International Journal of Computer Applications (0975-8887)
+Volume 129 – No.2, November2015
+
+English Scanned Document Character Recognition and Matched Matched and Missed Matched Analysis using NN and MDA
+
+Pardeep Kaur
+Department of CSE
+CTIEMT, Jalandhar, (PB), India
+
+Pooja Choudary
+Department of CSE
+CTIEMT, Jalandhar, (PB), India
+
+Varsha Sahni
+Department of CSE
+CTIEMT, Jalandhar, (PB), India
+
+ABSTRACT
+
+This paper, the optical character recognition is used to recognize the scanned English documents by using neural network and MDA. The human mind easily reads and interprets scanned documents but it is difficult to machine. So the optical character recognition are solved this problem. The input images are not editable by capturing camera or scanned document but with the help of optical character recognition this problem easily solved. The OCR process of three major steps like pre processing, segmentation and recognition. The neural networks are playing very important role in character recognition helps to provide high accuracy for the character.
+
+Keywords
+English Character recognition, NN, feature extraction.
+
+INTRODUCTION
+
+Optical character recognition have interested area for researchers. Recently, many organizations have need to receive extensive documents. The documents attention is academic and production fields. The optical character recognition are vast field in image processing and pattern recognition. In India, there are many languages and many scripts are used. So the optical character recognition in multi-script and different languages is important. The research work and accepted and have handed huge options. Today many tools in different bases of recognition languages, some are more similar to the human eye. The optical character recognition is a very important tool for the document processing.
+
+1.1 Otsu’s Method
+
+In image processing the Otsu’s method is used to automatically perform clustering based image thresholding for reduction of gray level information to binary image. Generally, the Otsu’s method is used for segmentation process. The gray level information is does not gives better segmentation results. The Otsu’s method is proposed which works on both gray level threshold of each pixel as well as spatial correlation information in the neighborhood. The Otsu’s method can obtain satisfactory segmentation result when it is applied to the noisy image.
+
+σ²(J) = 0, 0²(J) = 0, 0(1) = 0, 0(2)σ²(J)
+Where the weights σ are probabilities of two classes separated by a threshold δ and variances of these classes. The Otsu’s show that minimizing the intra class variance and the same measures for maximizing inter class variance and is the same.
+
+σ²(J) = σ₁²(J) + σ₂²(J) - 0, 0²(J) = 0, 0(1) = 0, 0(2)σ²(J)
+Which is expressed in terms of class probabilities σ(J) is computed from the histogram. While the class probabilities σ(J) is computed from the histogram.
+
+σ₁²(J) = (1/N) Σ(i=1 to N) [σᵢ²(J) * σᵢ(J)]
+σ₂²(J) = (1/N) Σ(i=1 to N) [σᵢ²(J) * σᵢ(J)]
+Similarly, one can compute other σ²(J) for all the pixels.
+
+<end_of_image>

@@ -1,0 +1,4 @@
+text,confidence,bbox
+"Noisy,image",0.67,"[49, 20, 260, 59]"
+to test,0.96,"[105, 65, 206, 93]"
+Tesseract OCR:,0.84,"[25, 105, 287, 136]"

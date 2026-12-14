@@ -1,0 +1,9 @@
+text,confidence,bbox
+This is a Iot of 12 point text to test the,0.9687,"[38.0, 91.0, 578.0, 116.0]"
+ocr code and see if it works on all types,0.992,"[35.0, 124.0, 617.0, 153.0]"
+of file format..,0.9743,"[35.0, 159.0, 224.0, 186.0]"
+The quick brown dog jumped over the,0.9996,"[36.0, 193.0, 583.0, 222.0]"
+lazy fox. The quick brown dog jumped.,0.9831,"[34.0, 228.0, 586.0, 258.0]"
+over the lazy fox. The quick brown dog,0.9951,"[35.0, 262.0, 596.0, 291.0]"
+jumped over the lazy fox. The quick,0.9959,"[43.0, 296.0, 562.0, 324.0]"
+brown dog jumped over the lazy fox.,0.9821,"[36.0, 331.0, 561.0, 358.0]"

@@ -1,0 +1,4 @@
+text,confidence,bbox
+"Documentit,",0.9,"[43, 81, 182, 105]"
+otherwise it didnt,0.9233,"[23, 107, 202, 127]"
+happen,0.96,"[76, 131, 148, 157]"

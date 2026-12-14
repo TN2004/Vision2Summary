@@ -1,0 +1,4 @@
+model,avg_confidence
+tesseract,0.0
+easyocr,0.5196
+paddleocr,0.8706

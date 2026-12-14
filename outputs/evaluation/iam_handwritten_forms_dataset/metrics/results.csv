@@ -1,0 +1,2696 @@
+﻿dataset,image,method,confidence,time_sec,text
+iam_handwritten_forms_dataset,a01-000u.png,paddleocr,0.8819614686071873,1.0381942999665625,"Sentence Database
+A01-000
+A MOvE to stop Mr. Gaitskell from nominating any more Labour life Peers is to
+be made at a meeting of Labour M Ps tomorr
+row. Mr. Michael Foot has put down.
+a resolution on the subject and he is to be backed by Mr. will Griffiths, M P for
+Manchester Exchange.
+A MOve 4o 5op  Mr.
+Gait kell fcm
+io lo be waae at q ueeHiuq oR Labcur
+MPs domorrcw. M. Nicuae\ Toot uas
+pwF d0wy a vesoWhcr cr lue ouBjRcf
+oua he_ io do Er bac4ed by Mr. Wiu
+GufH MWs ,XP
+fcr Maucueoe Excuauqe
+Name:"
+iam_handwritten_forms_dataset,a01-000u.png,llm_only,,1.5016740999999456,"Sentence Database
+A01-000
+
+A MOVE to stop Mr. Gaitskell from nominating any more Labour life Peers is to be made at a meeting of Labour MPs tomorrow. Mr. Michael Foot has put down a resolution on the subject and he is to be backed by Mr. Will Griffiths, MP for Manchester Exchange.
+
+A MOVE to stop Mr. Gaitskell from nominating any more Labour life Peers is to be made at a meeting of Labour MPs tomorrow. Mr. Michael Foot has put down a resolution on the subject and he is to be backed by Mr. Will Griffiths, MP for Manchester Exchange."
+iam_handwritten_forms_dataset,a01-000u.png,paddleocr+llm,,0.70748729998013,"Sentence Database
+A01-000
+A MOVE to stop Mr. Gaitskell from nominating any more Labour life Peers is to be made at a meeting of Labour MPs tomorrow. Mr. Michael Foot has put down a resolution on the subject and he is to be backed by Mr. Will Griffiths, MP for Manchester Exchange.
+A MOVE to stop Mr. Gaitskell from nominating any more Labour life Peers is to be made at a meeting of Labour MPs tomorrow. Mr. Michael Foot has put down a resolution on the subject and he is to be backed by Mr. Will Griffiths, MP for Manchester Exchange.
+Name:"
+iam_handwritten_forms_dataset,a01-000u.png,paddleocr+llm_reconciled,,0.4490866999840364,"A MOVE to stop Mr. Gaitskell from nominating any more Labour life Peers is to be made at a meeting of Labour MPs tomorrow. Mr. Michael Foot has put down a resolution on the subject and he is to be backed by Mr. Will Griffiths, MP for Manchester Exchange."
+iam_handwritten_forms_dataset,a01-003u.png,paddleocr,0.8725586062983463,1.1122896000160836,"Sentence Database
+A01-003
+Though they may gather some Left-wing support, a large majority of Labour M Ps.
+are likely to turn down the Foot-Griffiths resolution. Mr. Foot's line will be that as
+Labour M Ps opposed the Government Bill which brought life peers into existence,
+they should not now put forward nominees. He believes that the House of Lords.
+should be abolished and that Labour should not take any steps which would appear
+to ""prop up""' an out-dated institution.
+Though uuey uay gaHe scwe LeHt-wiuq
+3upport, a lage uxjonly af
+MYo1
+MP5 ae lineuyto Hwru dowy ue Toot -
+e4uat as LaIxus MPo oppaRd me
+Gooe5yuewt ~Biu wWieu bouqW uf ne0r5
+forwud ucuiueQo. He beleves Haf fle
+Howse of Loras 5hou\o\ be aIoUiohed aua
+Hat LaQx sGculd uot lahe auy Aepo
+wWicu wau\o\ aprRa fo u pvop up ""au owf
+Name:"
+iam_handwritten_forms_dataset,a01-003u.png,llm_only,,1.6804014999652281,"Sentence Database
+A01-003
+
+Though they may gather some Left-wing support, a large majority of Labour MPs are likely to turn down the Foot-Grieffths resolution. Mr. Foot's line will be that as Labour MPs opposed the Government Bill which brought life peers into existence, they should not now put forward nominees. He believes that the House of Lords should be abolished and that Labour should not take any steps which would appear to ""prop up"" an outdated institution.
+
+Though they may gather some Left-wing support, a large majority of Labour MPs are likely to turn down the Foot-Grieffths resolution. Mr. Foot's line will be that as Labour MPs opposed the Government Bill which brought life peers into existence, they should not now put forward nominees. He believes that the House of Lords should be abolished and that Labour should not take any steps which would appear to ""prop up"" an outdated institution.
+
+Name:"
+iam_handwritten_forms_dataset,a01-003u.png,paddleocr+llm,,0.9464629999711178,"Sentence Database
+A01-003
+Though they may gather some Left-wing support, a large majority of Labour MPs are likely to turn down the Foot-Griffiths resolution. Mr. Foot's line will be that as Labour MPs opposed the Government Bill which brought life peers into existence, they should not now put forward nominees. He believes that the House of Lords should be abolished and that Labour should not take any steps which would appear to ""prop up"" an out-dated institution.
+Though they may gather some Left-wing support, a large majority of Labour MPs are likely to turn down the Foot-Griffiths resolution. Mr. Foot's line will be that as Labour MPs opposed the Government Bill which brought life peers into existence, they should not now put forward nominees. He believes that the House of Lords should be abolished and that Labour should not take any steps which would appear to ""prop up"" an out-dated institution."
+iam_handwritten_forms_dataset,a01-003u.png,paddleocr+llm_reconciled,,0.9548791000270285,"Sentence Database
+A01-003
+Though they may gather some Left-wing support, a large majority of Labour MPs are likely to turn down the Foot-Griffiths resolution. Mr. Foot's line will be that as Labour MPs opposed the Government Bill which brought life peers into existence, they should not now put forward nominees. He believes that the House of Lords should be abolished and that Labour should not take any steps which would appear to ""prop up"" an outdated institution.
+Though they may gather some Left-wing support, a large majority of Labour MPs are likely to turn down the Foot-Griffiths resolution. Mr. Foot's line will be that as Labour MPs opposed the Government Bill which brought life peers into existence, they should not now put forward nominees. He believes that the House of Lords should be abolished and that Labour should not take any steps which would appear to ""prop up"" an outdated institution.
+
+Name:"
+iam_handwritten_forms_dataset,a01-007u.png,paddleocr,0.8253860349456469,1.2370140999555588,"Sentence Database
+A01-007
+Since 1958, 13 Labour life Peers and Peeresses have been created. Most Labour sen-
+timent would still favour the abolition of the House of Lords, but while it remains.
+Labour has to have an adequate number of members. THE two rival African Nation-
+alist Parties of Northern Rhodesia have agreed to get together to face the challenge.
+from Sir Roy Welensky, the Federal Premier..
+Siuce
+1qc8,
+3Lacusl
+ife feew auCl
+Feeesse s uawe
+beQy Cuealeo. Mcsf Labcw
+2euHwewt wauldl sA'U
+faocwr pe aoui hcu
+of le HOuoe af LcrcLs, Bwt whiQ it ueuai
+laQa hcs do hauR ou adequale nuule
+of weules. ThE
+two uioal HAicau
+Notionaui st P0Hes cf Ncr hey R hoaeoic
+Waue agueeol to get dogehe to faze
+tueTe or5a1
+Somot
+Name:"
+iam_handwritten_forms_dataset,a01-007u.png,llm_only,,1.648287599964533,"Sentence Database
+A01-007
+
+Since 1958, 13 Labour life Peers and Peeresses have been created. Most Labour sentiment would still favour the abolition of the House of Lords, but while it remains Labour has to have an adequate number of members. The two rival African Nationalist Parties of Northern Rhodesia have agreed to get together to face the challenge from Sir Roy Welensky, the Federal Premier.
+
+Since 1958, 13 Labour life Peers and Peeresses have been created. Most Labour sentiment would still favour the abolition of the House of Lords, but while it remains Labour has to have an adequate number of members. The two rival African Nationalist Parties of Northern Rhodesia have agreed to get together to face the challenge from Sir Roy Welensky, the Federal Premier.
+
+Name:"
+iam_handwritten_forms_dataset,a01-007u.png,paddleocr+llm,,0.857147500035353,"Sentence Database
+A01-007
+Since 1958, 13 Labour life Peers and Peeresses have been created. Most Labour sentiment would still favour the abolition of the House of Lords, but while it remains Labour has to have an adequate number of members. The two rival African Nationalist Parties of Northern Rhodesia have agreed to get together to face the challenge from Sir Roy Welensky, the Federal Premier.
+Since 1958, 13 Labour life Peers and Peeresses have been created. Most Labour sentiment would still favour the abolition of the House of Lords, but while it remains Labour has to have an adequate number of members. The two rival African Nationalist Parties of Northern Rhodesia have agreed to get together to face the challenge from Sir Roy Welensky, the Federal Premier."
+iam_handwritten_forms_dataset,a01-007u.png,paddleocr+llm_reconciled,,0.8818211000179872,"Sentence Database
+A01-007
+Since 1958, 13 Labour life Peers and Peeresses have been created. Most Labour sentiment would still favour the abolition of the House of Lords, but while it remains Labour has to have an adequate number of members. The two rival African Nationalist Parties of Northern Rhodesia have agreed to get together to face the challenge from Sir Roy Welensky, the Federal Premier.
+Since 1958, 13 Labour life Peers and Peeresses have been created. Most Labour sentiment would still favour the abolition of the House of Lords, but while it remains Labour has to have an adequate number of members. The two rival African Nationalist Parties of Northern Rhodesia have agreed to get together to face the challenge from Sir Roy Welensky, the Federal Premier.
+Name:"
+iam_handwritten_forms_dataset,a01-011u.png,paddleocr,0.7917992737558153,1.1949842000030912,"Sentence Database
+A01-011
+Delegates from Mr. Kenneth Kaunda's United National Independence Party (28o,000
+members) and Mr. Harry Nkumbula's African National Congress (400,oo0) will meet.
+in London today to discuss a common course of action. Sir Roy is violently opposed to
+Africans getting an elected majority in Northern Rhodesia, but the Colonial Secretary,.
+Mr. Iain Macleod, is insisting on a policy of change..
+Dlgaes
+fouMr.Kewue
+Kauuda' 5
+Wuitecr
+Y
+Waepeucluce Pcw H
+(28O,0OO weubes J auc Mr.
+Harvy NhusuIa's
+ARicau Noucua\ Ccugueos (4Oo,OOo J wiu
+#O8m
+loucicr todcey to clisCwss a couu
+cawse of achcu. Sir Roy is oioleuwy
+op pa0ddQ
+Hfiiccu?
+RUiq cucl QQcec1
+h wohom
+om tr0 'b!oooonL nomuCY m
+Secvehcvy, Mr. lain Mac LeocI
+i u5lHiug cu a policy of cucwge:
+Name:"
+iam_handwritten_forms_dataset,a01-011u.png,llm_only,,1.769850500044413,"Sentence Database
+A01-011
+
+Delegates from Mr. Kenneth Kaunda's United National Independence Party (280,000 members) and Mr. Harry Nkumbula's African National Congress (400,000) will meet in London today to discuss a common course of action. Sir Roy is violently opposed to Africans getting an elected majority in Northern Rhodesia, but the Colonial Secretary, Mr. Iain Macleod, is insisting on a policy of change.
+
+Delegates from Mr. Kenneth Kaunda's United National Independence Party (280,000 members) and Mr. Harry Nkumbula's African National Congress (400,000) will meet in London today to discuss a common course of action. Sir Roy is violently opposed to Africans getting an elected majority in Northern Rhodesia, but the Colonial Secretary, Mr. Iain Macleod, is insisting on a policy of change."
+iam_handwritten_forms_dataset,a01-011u.png,paddleocr+llm,,0.9751022000564262,"Sentence Database
+A01-011
+Delegates from Mr. Kenneth Kaunda's United National Independence Party (280,000 members) and Mr. Harry Nkumbula's African National Congress (400,000) will meet in London today to discuss a common course of action. Sir Roy is violently opposed to Africans getting an elected majority in Northern Rhodesia, but the Colonial Secretary, Mr. Iain Macleod, is insisting on a policy of change.
+Delegates from Mr. Kenneth Kaunda's United National Independence Party (280,000 members) and Mr. Harry Nkumbula's African National Congress (400,000) will meet in London today to discuss a common course of action. Sir Roy is violently opposed to Africans getting an elected majority in Northern Rhodesia, but the Colonial Secretary, Mr. Iain Macleod, is insisting on a policy of change."
+iam_handwritten_forms_dataset,a01-011u.png,paddleocr+llm_reconciled,,0.9992028000415303,"Sentence Database
+A01-011
+Delegates from Mr. Kenneth Kaunda's United National Independence Party (280,000 members) and Mr. Harry Nkumbula's African National Congress (400,000) will meet in London today to discuss a common course of action. Sir Roy is violently opposed to Africans getting an elected majority in Northern Rhodesia, but the Colonial Secretary, Mr. Iain Macleod, is insisting on a policy of change.
+Delegates from Mr. Kenneth Kaunda's United National Independence Party (280,000 members) and Mr. Harry Nkumbula's African National Congress (400,000) will meet in London today to discuss a common course of action. Sir Roy is violently opposed to Africans getting an elected majority in Northern Rhodesia, but the Colonial Secretary, Mr. Iain Macleod, is insisting on a policy of change."
+iam_handwritten_forms_dataset,a01-014u.png,paddleocr,0.8422303568749201,1.1549833999597467,"Sentence Database
+A01-014
+Sir Roy's United Federal Party is boycotting the London talks on the Protectorate's
+future. Said Mr. Nkumbula last night: ""We want to discuss what to do if the British.
+Government gives in to Sir Roy and the talks fall through. There are bound to be
+demonstrations."" Yesterday Sir Roy's chief aide, Mr. Julius Greenfield, telephoned
+his chief a report on his talks with Mr. Macmillan at Chequers..
+c W0y
+Wui4d Tecea\ Pwhy u
+br yoM0q
+dbe Lcud\culchs cu he
+Jolectorae'sfuhve.
+Soicl Mr. Nhbulc
+lasf wiglt: u We wcut to discuo what to
+yc4Z -ony f1 op
+deuucns hahi cus.
+Yseo leday
+Sir Roy's cWief aice, Hr
+JuLiu Gueeufielot1 lelepucued hio cwief
+at
+Name:"
+iam_handwritten_forms_dataset,a01-014u.png,llm_only,,1.4237501999596134,"Sentence Database
+A01-014
+
+Sir Roy's United Federal Party is boycotting the London talks on the Protectorate's future. Said Mr. Nkumbula last night: ""We want to discuss what to do if the British Government gives in to Sir Roy and the talks fall through. There are bound to be demonstrations."" Yesterday Sir Roy's chief aide, Mr. Julius Greenfield, telephoned his chief a report on his talks with Mr. Macmillan at Chequers."
+iam_handwritten_forms_dataset,a01-014u.png,paddleocr+llm,,0.9472940000123344,"Sentence Database
+A01-014
+Sir Roy's United Federal Party is boycotting the London talks on the Protectorate's
+future. Said Mr. Nkumbula last night: ""We want to discuss what to do if the British.
+Government gives in to Sir Roy and the talks fall through. There are bound to be
+demonstrations."" Yesterday Sir Roy's chief aide, Mr. Julius Greenfield, telephoned
+his chief a report on his talks with Mr. Macmillan at Chequers.
+Sir Roy's United Federal Party is boycotting the London talks on the
+Protectorate's future. Said Mr. Nkumbula last night: ""We want to discuss what to
+do if the British demonstrations.""
+Yesterday Sir Roy's chief aide, Mr. Julius Greenfield, telephoned his chief
+a report on his talk with Mr. Macmillan at Chequers.
+Name:"
+iam_handwritten_forms_dataset,a01-014u.png,paddleocr+llm_reconciled,,0.5796054999809712,"Sir Roy's United Federal Party is boycotting the London talks on the Protectorate's future. Said Mr. Nkumbula last night: ""We want to discuss what to do if the British Government gives in to Sir Roy and the talks fall through. There are bound to be demonstrations."" Yesterday Sir Roy's chief aide, Mr. Julius Greenfield, telephoned his chief a report on his talks with Mr. Macmillan at Chequers."
+iam_handwritten_forms_dataset,a01-020u.png,paddleocr,0.8371280694007873,1.2093217000365257,"Sentence Database
+A01-020
+Mr. Macleod went on with the conference at Lancaster House despite the crisis
+which had blown up. He has now revealed his full plans to the Africans and Liberals.
+attending. These plans do not give the Africans the overall majority they are seeking.
+African delegates are studying them today. The conference will meet to discuss the.
+function of a proposed House of Chiefs.
+Mr.
+MacLe od
+wewt a wily uue ccu$eeuce
+laucaoQ Hawoe deopileue cvi si s
+wWicu nac\ Blowu up. Ue has ucw uRuealQd
+Wio fuy p\cus tc he AAiccuo ouCl
+Li beab
+Bmpn&
+Tese p1cwn do uok giue Me
+Afic ceu
+seehing.
+1Rica dQlQqaes oue sHudyiug
+Weu toaay.
+The ccu$eeuce wi U weet
+to dio cwrs
+fuchicu of a nvopcsQol
+Hauoe of Cwief.
+Name:"
+iam_handwritten_forms_dataset,a01-020u.png,llm_only,,1.3231396999908611,"Sentence Database
+A01-020
+
+Mr. Macleod went on with the conference at Lancaster House despite the crisis which had blown up. He has now revealed his full plans to the Africans and Liberals attending. These plans do not give the Africans the overall majority they are seeking. African delegates are studying them today. The conference will meet to discuss the function of a proposed House of Chiefs."
+iam_handwritten_forms_dataset,a01-020u.png,paddleocr+llm,,0.8591247000149451,"Sentence Database
+A01-020
+Mr. Macleod went on with the conference at Lancaster House despite the crisis
+which had blown up. He has now revealed his full plans to the Africans and Liberals.
+attending. These plans do not give the Africans the overall majority they are seeking.
+African delegates are studying them today. The conference will meet to discuss the
+function of a proposed House of Chiefs.
+Mr.
+MacLeod
+went on with the conference
+at Lancaster House despite the crisis
+which had blown up. He has now revealed
+his full plans to the Africans and Liberals
+attending. These plans do not give the
+Africans the overall majority they are
+seeking. African delegates are studying
+them today. The conference will meet
+to discuss the function of a proposed
+House of Chiefs.
+Name:"
+iam_handwritten_forms_dataset,a01-020u.png,paddleocr+llm_reconciled,,0.4927224999992177,Mr. Macleod went on with the conference at Lancaster House despite the crisis which had blown up. He has now revealed his full plans to the Africans and Liberals attending. These plans do not give the Africans the overall majority they are seeking. African delegates are studying them today. The conference will meet to discuss the function of a proposed House of Chiefs.
+iam_handwritten_forms_dataset,a01-026u.png,paddleocr,0.8579268430670103,1.136580699996557,"Sentence Database
+A01-026
+MR. IAIN MACLEOD, the Colonial Secretary, denied in the Commons last night that
+there have been secret negotiations on Northern Rhodesia's future. The Northern
+Rhodesia conference in London has been boycotted by the two main settlers' parties
+- the United Federal Party and the Dominion Party. But representatives of Sir Roy
+Welensky, Prime Minister of the Central African Federation, went to Chequers at the
+week-end for talks with Mr. Macmillan..
+M. IAIN
+MAclEOD, Tue Colcwia1 Secuelay1
+olwieo\ iu kue Ccuuwcus last wight uaf
+hee naue beeu secnet wegohaicws
+Norueu Rhdeoia'o fuhwr. Te Ncrhhesy
+Rhodeoic ccu&e5eucr ~u Lcudcy hao leer
+bay c otte d
+by lue two wau xHQr`pcK0s
+Hue Wikec
+FeoWa1 Pvry aud He Douiuicy
+Pary. But
+Welu hy, Priwe
+Miwae of h Cucl
+Te  weeh-eud
+fcr faVk5 wilu Mv. MacuuUcu
+Name:"
+iam_handwritten_forms_dataset,a01-026u.png,llm_only,,1.7243120000348426,"Sentence Database
+A01-026
+
+MR. IAIN MACLEOD, the Colonial Secretary, denied in the Commons last night that there have been secret negotiations on Northern Rhodesia's future. The Northern Rhodesia conference in London has been boycotted by the two main settlers' parties - the United Federal Party and the Dominion Party. But representatives of Sir Roy Welensky, Prime Minister of the Central African Federation, went to Chequers at the week-end for talks with Mr. Macmillan.
+
+Mr. IAIN MACLEOD, the Colonial Secretary, denied in the Commons last night that there have been secret negotiations on Northern Rhodesia's future. The Northern Rhodesia conference in London has been boycotted by the two main settlers' parties - the United Federal Party and the Dominion Party. But representatives of Sir Roy Welensky, Prime Minister of the Central African Federation, went to Chequers at the week-end for talks with Mr. Macmillan."
+iam_handwritten_forms_dataset,a01-026u.png,paddleocr+llm,,1.053253100020811,"Sentence Database
+A01-026
+MR. IAIN MACLEOD, the Colonial Secretary, denied in the Commons last night that
+there have been secret negotiations on Northern Rhodesia's future. The Northern
+Rhodesia conference in London has been boycotted by the two main settlers' parties
+- the United Federal Party and the Dominion Party. But representatives of Sir Roy
+Welensky, Prime Minister of the Central African Federation, went to Chequers at the
+week-end for talks with Mr. Macmillan.
+Mr. IAIN
+MACLEOD, the Colonial Secretary,
+denied in the Commons last night that
+there have been secret negotiations on
+Northern Rhodesia's future. The Northern
+Rhodesia conference in London has been
+boycotted by the two main settlers' parties-
+the United Federal Party and the Dominion
+Party. But representatives of Sir Roy
+Welensky, Prime Minister of the Central
+African Federation, went to Chequers at
+the week-end for talks with Mr. Macmillan.
+Name:"
+iam_handwritten_forms_dataset,a01-026u.png,paddleocr+llm_reconciled,,0.5900974000105634,"MR. IAIN MACLEOD, the Colonial Secretary, denied in the Commons last night that there have been secret negotiations on Northern Rhodesia's future. The Northern Rhodesia conference in London has been boycotted by the two main settlers' parties - the United Federal Party and the Dominion Party. But representatives of Sir Roy Welensky, Prime Minister of the Central African Federation, went to Chequers at the week-end for talks with Mr. Macmillan."
+iam_handwritten_forms_dataset,a01-030u.png,paddleocr,0.8430520122249922,1.1930169999832287,"Sentence Database
+A01-030
+Northern Rhodesia is a member of the Federation. Mr. Macleod was not at the
+week-end meeting. But he told M Ps yesterday: ""I have no knowledge of secret.
+negotiations."" He said Britain had an obligation to consult the Federal Government.
+But the final decision remained with the British Government. Mr. James Callaghan,
+Labour's Colonial spokesman, said Sir Roy had no right to delay progress in the talks
+by refusing to sit round the conference table..
+NcrhWu Rhoclsic o q weube of te Rdealicu
+Mr. AacLod was ual al ur wReh-eu
+Cnyoom
+Bwthe To\d
+MP s yeoRday: a1
+hawe uo Wuowledge of secnet neg0H'aK'cus.
+He oaio Bntciy hacA ou oBligahcu tc ccuou
+MTeoeal
+CuQnueut.But uq Ainal
+deciaicu
+uewciued wih HeBu4is4 Goouwew
+Mr. Jouweo CauqqGcu,
+Labaw'5 Colcuial
+3pohowcu, 3aia\ Sir Roy had uo rigwt to.
+to ait vouud Hue ccufeeuel tcl.
+Name:"
+iam_handwritten_forms_dataset,a01-030u.png,llm_only,,1.356918899982702,"Sentence Database
+A01-030
+
+Northern Rhodesia is a member of the Federation. Mr. Macleod was not at the week-end meeting. But he told MPs yesterday: ""I have no knowledge of secret negotiations."" He said Britain had an obligation to consult the Federal Government. But the final decision remained with the British Government. Mr. James Callaghan, Labour's Colonial spokesman, said Sir Roy had no right to delay progress in the talks by refusing to sit round the conference table."
+iam_handwritten_forms_dataset,a01-030u.png,paddleocr+llm,,0.5741736000054516,"Northern Rhodesia is a member of the Federation. Mr. Macleod was not at the
+week-end meeting. But he told MPs yesterday: ""I have no knowledge of secret
+negotiations."" He said Britain had an obligation to consult the Federal Government.
+But the final decision remained with the British Government. Mr. James Callaghan,
+Labour's Colonial spokesman, said Sir Roy had no right to delay progress in the talks
+by refusing to sit round the conference table."
+iam_handwritten_forms_dataset,a01-030u.png,paddleocr+llm_reconciled,,0.5678973000030965,"Northern Rhodesia is a member of the Federation. Mr. Macleod was not at the week-end meeting. But he told MPs yesterday: ""I have no knowledge of secret negotiations."" He said Britain had an obligation to consult the Federal Government. But the final decision remained with the British Government. Mr. James Callaghan, Labour's Colonial spokesman, said Sir Roy had no right to delay progress in the talks by refusing to sit round the conference table."
+iam_handwritten_forms_dataset,a01-043u.png,paddleocr,0.8570797187941415,1.129355899989605,"Sentence Database
+A01-043
+Informal talks at Lancaster House will resume today. PRESIDENT KENNEDY today
+defended the appointment of a Negro as his Housing Minister. It has aroused strong.
+opposition from the anti-Negro senators of the Deep South. The negro is Mr. Robert.
+Weaver of New York. One of his tasks will be to see there is no racial discrimination
+in Government and State housing projects.
+hfcrucU taLks aF
+Lacaole Hcuse wiy
+dlfexoQc Mo_ aprcinlweut of q Neqo as
+Opposricm fcu Lw_cwh-Nkqvo seuaIcvs of lue
+d8C
+Sahu. The uegvo io Mr.Robot a
+Weaul of New Yorh.
+Oue of wio lalho wiy.
+to ae
+TueR o uo racia\
+discnniuahicy
+Goueuwewt  cd\
+Shate hououg
+Name:"
+iam_handwritten_forms_dataset,a01-043u.png,llm_only,,1.6293494999990799,"Sentence Database
+A01-043
+
+Informal talks at Lancaster House will resume today. PRESIDENT KENNEDY today defended the appointment of a Negro as his Housing Minister. It has aroused strong opposition from the anti-Negro senators of the Deep South. The negro is Mr. Robert Weaver of New York. One of his tasks will be to see there is no racial discrimination in Government and State housing projects.
+
+Informal talks at Lancaster House will resume today. PRESIDENT KENNEDY today defended the appointment of a Negro as his Housing Minister. It has aroused strong opposition from the anti-Negro senators of the Deep South. The negro is Mr. Robert Weaver of New York. One of his tasks will be to see there is no racial discrimination in Government and State housing projects.
+
+Name:"
+iam_handwritten_forms_dataset,a01-043u.png,paddleocr+llm,,0.916564799961634,"Sentence Database
+A01-043
+Informal talks at Lancaster House will resume today. PRESIDENT KENNEDY today
+defended the appointment of a Negro as his Housing Minister. It has aroused strong
+opposition from the anti-Negro senators of the Deep South. The negro is Mr. Robert
+Weaver of New York. One of his tasks will be to see there is no racial discrimination
+in Government and State housing projects.
+Informal talks at Lancaster House will resume today. PRESIDENT KENNEDY today
+defended the appointment of a Negro as his Housing Minister. It has aroused strong
+opposition from the anti-Negro senators of the Deep South. The negro is Mr. Robert
+Weaver of New York. One of his tasks will be to see there is no racial discrimination
+in Government and State housing projects.
+Name:"
+iam_handwritten_forms_dataset,a01-043u.png,paddleocr+llm_reconciled,,0.5315603999770246,Informal talks at Lancaster House will resume today. PRESIDENT KENNEDY today defended the appointment of a Negro as his Housing Minister. It has aroused strong opposition from the anti-Negro senators of the Deep South. The negro is Mr. Robert Weaver of New York. One of his tasks will be to see there is no racial discrimination in Government and State housing projects.
+iam_handwritten_forms_dataset,a01-049u.png,paddleocr,0.8355549651643505,1.2197930000256747,"Sentence Database
+A01-049
+Senator Allen Ellender, of Louisiana, sparked off the opposition by telling a television
+audience it was ""current Washington gossip"" that Weaver once had Communist affilia-
+tions. The Senate Banking Committee, which is headed by another Southern Senator
+- Willis Robertson, of Virginia - met today in closed session to discuss Weaver's ap-
+saying he had received several complaints about Weaver's loyalty.
+Aueu
+fo' Cpwon3
+Io usi cu0
+Pdy mdc
+ofL lue qp0siHau by lhiug a
+leleuisicue
+audieuce il war u curveut
+CCM
+CwuiHee, wUicu io Leaded bg auohueJ
+nCrmS
+Sudcr - Wiwieur Rolrhau, of
+Virgiuia - wet todcy iu clcsed seoaicu tO
+ce m3C!P
+Weages'5 appcuwtuewt. Seuacv
+RaBe!ou lates di5clcsRc he naa\ aewt a lUe
+Name:"
+iam_handwritten_forms_dataset,a01-049u.png,llm_only,,1.3998399000265636,"Sentence Database
+A01-049
+
+Senator Allen Ellender, of Louisiana, sparked off the opposition by telling a television audience it was ""current Washington gossip"" that Weaver once had Communist affiliations. The Senate Banking Committee, which is headed by another Southern Senator - Willis Robertson, of Virginia - met today in closed session to discuss Weaver's appointment. Senator Robertson later disclosed he had sent a letter to Mr. Kennedy saying he had received several complaints about Weaver's loyalty."
+iam_handwritten_forms_dataset,a01-049u.png,paddleocr+llm,,0.9708649999811314,"Sentence Database
+A01-049
+Senator Allen Ellender, of Louisiana, sparked off the opposition by telling a television
+audience it was ""current Washington gossip"" that Weaver once had Communist affiliations. The Senate Banking Committee, which is headed by another Southern Senator
+- Willis Robertson, of Virginia - met today in closed session to discuss Weaver's ap-
+pointment. Senator Robertson later disclosed he had sent a letter to Mr. Kennedy
+saying he had received several complaints about Weaver's loyalty.
+Senator Allen Ellender, of Louisiana, sparked off the opposition by telling a television
+audience it was ""current Washington gossip"" that Weaver once had Communist affiliations. The Senate Banking Committee, which is headed by another Southern Senator
+- Willis Robertson, of Virginia - met today in closed session to discuss Weaver's ap-
+pointment. Senator Robertson later disclosed he had sent a letter to Mr. Kennedy
+saying he had received several complaints about Weaver's loyalty.
+Name:"
+iam_handwritten_forms_dataset,a01-049u.png,paddleocr+llm_reconciled,,0.6121597000164911,"Sentence Database
+A01-049
+Senator Allen Ellender, of Louisiana, sparked off the opposition by telling a television
+audience it was ""current Washington gossip"" that Weaver once had Communist affiliations. The Senate Banking Committee, which is headed by another Southern Senator
+- Willis Robertson, of Virginia - met today in closed session to discuss Weaver's appointment. Senator Robertson later disclosed he had sent a letter to Mr. Kennedy saying he had received several complaints about Weaver's loyalty.
+Name:"
+iam_handwritten_forms_dataset,a01-049x.png,paddleocr,0.826906052728494,1.2443777000298724,"Sentence Database
+A01-049
+Senator Allen Ellender, of Louisiana, sparked off the opposition by telling a television
+audience it was ""current Washington gossip' that Weaver once had Communist affilia-
+tions. The Senate Banking Committee, which is headed by another Southern Senator
+Willis Robertson, of Virginia - met today in closed session to discuss Weaver's ap.
+pointment. Senator Robertson later disclosed he had sent a letter to Mr. Kennedy
+saying he had received several complaints about Weaver's loyalty.
+Seua!er.
+AVeu EUeuder, of Lowaioua
+Dpcvhd oH le oppOih'cn ey RUuy a
+tel uiaicu
+ayoie ce it wos .""cwrrewt Washigtcy
+'0my
+Seuale Bauhiry Counhee, Wwi
+is wecoQd
+5y oohe
+nronmns
+W:Wio Boletxy, of Virg`uio- wet today u.
+Clcsed sessicu FO duiscwas WeauerJ appciw$wew.
+Seuoler Rgbetcy le oUioclcsed ue Yad oewt q
+ccuplautalswt
+Weave'o loyaihy.
+Name:"
+iam_handwritten_forms_dataset,a01-049x.png,llm_only,,1.4316611000103876,"Sentence Database
+A01-049
+
+Senator Allen Ellender, of Louisiana, sparked off the opposition by telling a television audience it was ""current Washington gossip"" that Weaver once had Communist affiliations. The Senate Banking Committee, which is headed by another Southern Senator - Willis Robertson, of Virginia - met today in closed session to discuss Weaver's appointment. Senator Robertson later disclosed he had sent a letter to Mr. Kennedy saying he had received several complaints about Weaver's loyalty."
+iam_handwritten_forms_dataset,a01-049x.png,paddleocr+llm,,0.9864582999725826,"Sentence Database
+A01-049
+Senator Allen Ellender, of Louisiana, sparked off the opposition by telling a television
+audience it was ""current Washington gossip"" that Weaver once had Communist affiliations. The Senate Banking Committee, which is headed by another Southern Senator
+Willis Robertson, of Virginia - met today in closed session to discuss Weaver's appointment. Senator Robertson later disclosed he had sent a letter to Mr. Kennedy saying he had received several complaints about Weaver's loyalty.
+Senator Allen Ellender, of Louisiana, sparked off the opposition by telling a television audience it was ""current Washington gossip"" that Weaver once had Communist affiliations. The Senate Banking Committee, which is headed by another Southern Senator Willis Robertson, of Virginia - met today in closed session to discuss Weaver's appointment. Senator Robertson later disclosed he had sent a letter to Mr. Kennedy saying he had received several complaints about Weaver's loyalty.
+Name:"
+iam_handwritten_forms_dataset,a01-049x.png,paddleocr+llm_reconciled,,1.003720400040038,"Sentence Database
+A01-049
+Senator Allen Ellender, of Louisiana, sparked off the opposition by telling a television
+audience it was ""current Washington gossip"" that Weaver once had Communist affiliations. The Senate Banking Committee, which is headed by another Southern Senator
+- Willis Robertson, of Virginia - met today in closed session to discuss Weaver's appointment. Senator Robertson later disclosed he had sent a letter to Mr. Kennedy saying he had received several complaints about Weaver's loyalty.
+Senator Allen Ellender, of Louisiana, sparked off the opposition by telling a television audience it was ""current Washington gossip"" that Weaver once had Communist affiliations. The Senate Banking Committee, which is headed by another Southern Senator
+- Willis Robertson, of Virginia - met today in closed session to discuss Weaver's appointment. Senator Robertson later disclosed he had sent a letter to Mr. Kennedy saying he had received several complaints about Weaver's loyalty.
+Name:"
+iam_handwritten_forms_dataset,a01-053u.png,paddleocr,0.855609405040741,1.1927014000248164,"Sentence Database
+A01-053
+He said these concerned Mr. Weaver's alleged association with organisations black-
+listed by the Government. Immediately Mr. Kennedy rushed a letter to Senator
+Robertson saying the Federal Bureau of Investigation had reported on Mr. Weaver
+He believed he would perform ""outstanding service""' in his post. Senator Robertson's
+committee has to pass Mr. Weaver's nomination before it can be considered by the
+full Senate.
+Liec By Le
+Goueu ueut.luecliatlyyHr.
+rugheo\ a lette to Seuacr Robutxu
+6mRc
+Tue TeoQal Bwea ol luueshgahicr had
+nepcnteA on
+Mr.
+WQawe. Le he Lieue
+he wculcL eefcru u ouF5haudiug seuice
+m Wis pot.
+Souaner Roletsau's ccuuuuee
+tO pao3
+Mr. Weawe`o ucuiuat'cu bRfonr i+
+Cau
+Or cansicqed
+by Luq HU Seucte
+Name:"
+iam_handwritten_forms_dataset,a01-053u.png,llm_only,,1.6578082000487484,"Sentence Database
+A01-053
+
+He said these concerned Mr. Weaver's alleged association with organisations blacklisted by the Government. Immediately Mr. Kennedy rushed a letter to Senator Robertson saying the Federal Bureau of Investigation had reported on Mr. Weaver. He believed he would perform ""outstanding service"" in his post. Senator Robertson's committee has to pass Mr. Weaver's nomination before it can be considered by the full Senate.
+
+He said these concerned Mr. Weaver's alleged association with organisations blacklisted by the Government. Immediately Mr. Kennedy rushed a letter to Senator Robertson saying the Federal Bureau of Investigation had reported on Mr. Weaver. He believed he would perform ""outstanding service"" in his post. Senator Robertson's committee has to pass Mr. Weaver's nomination before it can be considered by the full Senate.
+
+Name:"
+iam_handwritten_forms_dataset,a01-053u.png,paddleocr+llm,,1.1225831999909133,"Sentence Database
+A01-053
+He said these concerned Mr. Weaver's alleged association with organisations blacklisted by the Government. Immediately Mr. Kennedy rushed a letter to Senator Robertson saying the Federal Bureau of Investigation had reported on Mr. Weaver. He believed he would perform ""outstanding service"" in his post. Senator Robertson's committee has to pass Mr. Weaver's nomination before it can be considered by the full Senate.
+Liec By Le
+Goueu ueut.luecliatlyyHr.
+rugheo\ a lette to Seuacr Robutxu
+6mRc
+Tue TeoQal Bwea ol luueshgahicr had
+nepcnteA on
+Mr.
+WQawe. Le he Lieue
+he wculcL eefcru u ouF5haudiug seuice
+m Wis pot.
+Souaner Roletsau's ccuuuuee
+tO pao3
+Mr. Weawe`o ucuiuat'cu bRfonr i+
+Cau
+Or cansicqed
+by Luq HU Seucte
+Name:"
+iam_handwritten_forms_dataset,a01-053u.png,paddleocr+llm_reconciled,,0.8330539000453427,"He said these concerned Mr. Weaver's alleged association with organisations blacklisted by the Government. Immediately Mr. Kennedy rushed a letter to Senator Robertson saying the Federal Bureau of Investigation had reported on Mr. Weaver. He believed he would perform ""outstanding service"" in his post. Senator Robertson's committee has to pass Mr. Weaver's nomination before it can be considered by the full Senate.
+
+He said these concerned Mr. Weaver's alleged association with organisations blacklisted by the Government. Immediately Mr. Kennedy rushed a letter to Senator Robertson saying the Federal Bureau of Investigation had reported on Mr. Weaver. He believed he would perform ""outstanding service"" in his post. Senator Robertson's committee has to pass Mr. Weaver's nomination before it can be considered by the full Senate.
+
+Name:"
+iam_handwritten_forms_dataset,a01-058u.png,paddleocr,0.837224600215753,1.1070535999606363,"Sentence Database
+A01-058
+PRESIDENT KENNEDY is ready to get tough over West Germany's cash offer to
+help America's balance of payments position. He said bluntly in Washington yester-
+day that the offer - 357million - was not good enough. And he indicated that his
+Government would try to get Germany to pay more. He did not mention personal
+talks with Dr. Adenauer, the West German Chancellor.
+PRESDENT uENNEDy io ueady to geF Fuough
+O ue
+WQot
+Gouay'2 cash oHle f heLp
+Amesica's
+Ba\ae of payueuts pcsilicu. He
+OWtWy u
+Woohin gcr yeoW day Huat
+p
+he idi ealed Lat hio Goueuwewt
+wwld +y 4o ged
+Geswausto pay wove. 4e
+dio uot
+wewicn pe50ual talhs wilu Dr.
+Aoeuaue, Me Wek
+Ge~ucu CuaceUcr
+Name:"
+iam_handwritten_forms_dataset,a01-058u.png,llm_only,,1.5825855999719352,"PRESIDENT KENNEDY is ready to get tough over West Germany's cash offer to help America's balance of payments position. He said bluntly in Washington yesterday that the offer - 357 million - was not good enough. And he indicated that his Government would try to get Germany to pay more. He did not mention personal talks with Dr. Adenauer, the West German Chancellor.
+
+PRESIDENT KENNEDY is ready to get tough over West Germany's cash offer to help America's balance of payments position. He said bluntly in Washington yesterday that the offer - 357 million - was not good enough. And he indicated that his Government would try to get Germany to pay more. He did not mention personal talks with Dr. Adenauer, the West German Chancellor."
+iam_handwritten_forms_dataset,a01-058u.png,paddleocr+llm,,0.916687400022056,"Sentence Database
+A01-058
+PRESIDENT KENNEDY is ready to get tough over West Germany's cash offer to
+help America's balance of payments position. He said bluntly in Washington yester-
+day that the offer - 357 million - was not good enough. And he indicated that his
+Government would try to get Germany to pay more. He did not mention personal
+talks with Dr. Adenauer, the West German Chancellor.
+PRESIDENT KENNEDY is ready to get tough over
+West Germany's cash offer to help
+America's balance of payments position. He
+said bluntly in Washington yesterday that
+the offer - 357 million - was not good enough.
+And he indicated that his Government
+would try to get Germany to pay more. He
+did not mention personal talks with Dr.
+Adenauer, the West German Chancellor.
+Name:"
+iam_handwritten_forms_dataset,a01-058u.png,paddleocr+llm_reconciled,,0.544922899978701,"PRESIDENT KENNEDY is ready to get tough over West Germany's cash offer to help America's balance of payments position. He said bluntly in Washington yesterday that the offer - 357 million - was not good enough. And he indicated that his Government would try to get Germany to pay more. He did not mention personal talks with Dr. Adenauer, the West German Chancellor."
+iam_handwritten_forms_dataset,a01-063u.png,paddleocr,0.8605685123690853,1.1403610999695957,"Sentence Database
+A01-063
+But he said discussions ""on a higher level than in the past""' might be useful. The
+President will probably discuss the problem with Dr. Brentano, the West German.
+Foreign Minister, who is due in Washington next week. A big slice of Germany's
+""aid' is the early payment of a 210million debt to America. United States officials.
+quickly point out that this is money due to America anyway..
+Bwt
+pmoc -oy
+diocua
+icus u cu q wigheS
+Leuel
+he
+Pueoioewt wil
+pvaba buy oLis cuss MQ
+pvobleu wilh Dr. Bnewouo, He West Geuce
+fcreigu Aiize, who 'b cWe w Wcohigc
+uetl ueeh. T lig sLicr of Ge5ucy's uaici*
+io Le earhy paywewt
+of q 2Xo wuUicy
+dpt to hueicc. Uu#c!
+Skates ofliciab
+quichy pcut out
+Hat tWis io wouey oWe
+to
+.Rmm wokmy
+Name:"
+iam_handwritten_forms_dataset,a01-063u.png,llm_only,,1.3486431999481283,"But he said discussions ""on a higher level than in the past"" might be useful. The President will probably discuss the problem with Dr. Brentano, the West German Foreign Minister, who is due in Washington next week. A big slice of Germany's ""aid"" is the early payment of a 210 million debt to America. United States officials quickly point out that this is money due to America anyway."
+iam_handwritten_forms_dataset,a01-063u.png,paddleocr+llm,,0.9537740999949165,"Sentence Database
+A01-063
+But he said discussions ""on a higher level than in the past"" might be useful. The
+President will probably discuss the problem with Dr. Brentano, the West German
+Foreign Minister, who is due in Washington next week. A big slice of Germany's
+""aid"" is the early payment of a 210 million debt to America. United States officials
+quickly point out that this is money due to America anyway.
+But he said discussions ""on a higher
+level than in the past"" might be useful.
+The President will probably discuss the
+problem with Dr. Brentano, the West German
+Foreign Minister, who is due in Washington
+next week. A big slice of Germany's ""aid""
+is the early payment of a 210 million
+debt to America. United States officials
+quickly point out that this is money due
+to America anyway.
+Name:"
+iam_handwritten_forms_dataset,a01-063u.png,paddleocr+llm_reconciled,,0.6042878000298515,"But he said discussions ""on a higher level than in the past"" might be useful. The President will probably discuss the problem with Dr. Brentano, the West German Foreign Minister, who is due in Washington next week. A big slice of Germany's ""aid"" is the early payment of a 210 million debt to America. United States officials quickly point out that this is money due to America anyway."
+iam_handwritten_forms_dataset,a01-068u.png,paddleocr,0.814805323169345,1.1213649000274017,"Sentence Database
+A01-068
+And they are unimpressed by the Germans' claim that they cannot pay more than.
+357million without upsetting their own economy. The Americans say Germany is
+having it too good and is not paying for the past or for the present. The Adenauer.
+Government flatly rejected attempts by the Eisenhower Government to get them to
+pay a regular sum towards the cost of keeping American troops in Germany.
+widhout up seUiua
+Tueir Owueccnowy:d
+MeiCcu5 ay
+Geswcuy 's habiug if too.
+fcr Tue p0o+
+or fcr Hue puesewf. The Aoeuauer
+YomnCn o9
+f1a+hy nejecled aHewpHs by le
+Comoy moe!?
+6venwewI do get Heuu +o pcy a uegu1cv
+#00p
+m
+RmmoI
+Name:"
+iam_handwritten_forms_dataset,a01-068u.png,llm_only,,1.2915990000474267,And they are unimpressed by the Germans' claim that they cannot pay more than 357 million without upsetting their own economy. The Americans say Germany is having it too good and is not paying for the past or for the present. The Adenauer Government flatly rejected attempts by the Eisenhower Government to get them to pay a regular sum towards the cost of keeping American troops in Germany.
+iam_handwritten_forms_dataset,a01-068u.png,paddleocr+llm,,0.5323867000406608,And they are unimpressed by the Germans' claim that they cannot pay more than 357 million without upsetting their own economy. The Americans say Germany is having it too good and is not paying for the past or for the present. The Adenauer Government flatly rejected attempts by the Eisenhower Government to get them to pay a regular sum towards the cost of keeping American troops in Germany.
+iam_handwritten_forms_dataset,a01-068u.png,paddleocr+llm_reconciled,,0.530568599991966,And they are unimpressed by the Germans' claim that they cannot pay more than 357 million without upsetting their own economy. The Americans say Germany is having it too good and is not paying for the past or for the present. The Adenauer Government flatly rejected attempts by the Eisenhower Government to get them to pay a regular sum towards the cost of keeping American troops in Germany.
+iam_handwritten_forms_dataset,a01-072u.png,paddleocr,0.8494979970984988,1.1437627000268549,"Sentence Database
+A01-072
+These support costs are a big drain on America's dollar reserves. Dr. Adenauer's
+answer is the once-and-for-all cash offer of 357million. President Kennedy's rejection
+of it is a painful blow to the West German Government. It will now have to pay
+more - and increase taxation to do so - or run the obvious risks in upsetting the new
+American administration.
+These ouprrt ccst ae a big dwcuu cu
+Meica'? dohasneoeues. Dr. Adeucue'
+-o 0mcm
+offes of 3f uuWicu.Pnegioewt Keweoy'
+Weot  Geswau
+Goueuweut. If wiu uow  haye
+36 -
+Mom a
+ms8my
+Adwui wshahi cu
+Name:"
+iam_handwritten_forms_dataset,a01-072u.png,llm_only,,1.2981542000197805,"Sentence Database
+A01-072
+
+These support costs are a big drain on America's dollar reserves. Dr. Adenauer's answer is the once-and-for-all cash offer of 357 million. President Kennedy's rejection of it is a painful blow to the West German Government. It will now have to pay more and increase taxation to do so or run the obvious risks in upsetting the new American administration."
+iam_handwritten_forms_dataset,a01-072u.png,paddleocr+llm,,0.8655654999893159,"Sentence Database
+A01-072
+These support costs are a big drain on America's dollar reserves. Dr. Adenauer's
+answer is the once-and-for-all cash offer of 357 million. President Kennedy's rejection
+of it is a painful blow to the West German Government. It will now have to pay
+more - and increase taxation to do so - or run the obvious risks in upsetting the new
+American administration.
+These support costs are a big drain on America's dollar reserves. Dr. Adenauer's
+answer is the once-and-for-all cash offer of 357 million. President Kennedy's rejection
+of it is a painful blow to the West German Government. It will now have to pay
+more - and increase taxation to do so - or run the obvious risks in upsetting the new
+American administration.
+Name:"
+iam_handwritten_forms_dataset,a01-072u.png,paddleocr+llm_reconciled,,0.8333273000316694,"Sentence Database
+A01-072
+
+These support costs are a big drain on America's dollar reserves. Dr. Adenauer's answer is the once-and-for-all cash offer of 357 million. President Kennedy's rejection of it is a painful blow to the West German Government. It will now have to pay more and increase taxation to do so or run the obvious risks in upsetting the new American administration.
+
+These support costs are a big drain on America's dollar reserves. Dr. Adenauer's answer is the once-and-for-all cash offer of 357 million. President Kennedy's rejection of it is a painful blow to the West German Government. It will now have to pay more and increase taxation to do so or run the obvious risks in upsetting the new American administration.
+
+Name:"
+iam_handwritten_forms_dataset,a01-077u.png,paddleocr,0.838580099435953,1.113728300028015,"Sentence Database
+A01-077
+And, since this is election year in West Germany, Dr. Adenauer is in a tough spot.
+Joyce Egginton cables: President Kennedy at his Washington Press conference ad-.
+mitted he did not know whether America was lagging behind Russia in missile power.
+He said he was waiting for his senior military aides to come up with the answer on.
+February 20.
+Mc\,3iCe
+Mio io eechcu yecs u
+West
+-8h oP
+Eg guhcu cab leo : PReoiotewt
+Ap ormr oY
+af ws
+WO5higlcu Pneos caufeeuce acuuHecl
+he oio uot kucw
+Mm b)somy
+laggug
+behol  Rwosic w
+wiasi l
+pc-we
+He oaior he was waiKug
+Fcr wo sewicr
+On febvu0y
+20.
+Name:"
+iam_handwritten_forms_dataset,a01-077u.png,llm_only,,1.2394488000427373,"And, since this is election year in West Germany, Dr. Adenauer is in a tough spot. Joyce Egginton cables: President Kennedy at his Washington Press conference admitted he did not know whether America was lagging behind Russia in missile power. He said he was waiting for his senior military aides to come up with the answer on February 20."
+iam_handwritten_forms_dataset,a01-077u.png,paddleocr+llm,,0.9203526999917813,"And, since this is election year in West Germany, Dr. Adenauer is in a tough spot.
+Joyce Egginton cables: President Kennedy at his Washington Press conference admitted he did not know whether America was lagging behind Russia in missile power.
+He said he was waiting for his senior military aides to come up with the answer on February 20.
+Mc\,3iCe
+Mio io eechcu yecs u
+West
+-8h oP
+Eg guhcu cab leo : PReoiotewt
+Ap ormr oY
+af ws
+WO5higlcu Pneos caufeeuce acuuHecl
+he oio uot kucw
+laggug
+behind Russia in missile power.
+He oaior he was waiKug
+Fcr wo sewicr
+On febvu0y
+20.
+Name:"
+iam_handwritten_forms_dataset,a01-077u.png,paddleocr+llm_reconciled,,0.48200909997103736,"And, since this is election year in West Germany, Dr. Adenauer is in a tough spot. Joyce Egginton cables: President Kennedy at his Washington Press conference admitted he did not know whether America was lagging behind Russia in missile power. He said he was waiting for his senior military aides to come up with the answer on February 20."
+iam_handwritten_forms_dataset,a01-082u.png,paddleocr,0.7937487252056599,1.2523569000186399,"Sentence Database
+A01-082
+This surprising statement was a sharp about-face from his warnings during the Presi-
+dential election campaign. He claimed slackness in the Eisenhower Administration had
+caused America to lag behind Russia in nuclear development. President Kennedy did
+his best to avoid giving Pressmen a direct answer. George Brown*; CHILDREN'*g
+TwO men who are poles apart in personality last night dominated Parliament's
+fiercest battle since the 1959 election - Mr. George Brown and Mr. Enoch Pow-
+ell, the Health Minister..
+3urpioe o+cQuewf was a s4cvp aQauf-
+Aou his
+cBmm Mm
+s1ccLueos iu
+-owt
+Goeu houe souuwolcti'e
+hacr
+Aesica to lag
+le Winl
+o!eomL
+SMJmm
+ceuelop ueul. Puesicewt Veuecly
+oic\ Wio
+lRst to acic\
+giowg
+Mm cP 0mL
+a oUi uQct
+cugwr .
+G e0vqe Bvowu
+Chi lDRen
+TwO
+wko al poLo arwt
+Name:"
+iam_handwritten_forms_dataset,a01-082u.png,llm_only,,1.6453266000025906,"Sentence Database
+A01-082
+
+This surprising statement was a sharp about-face from his warnings during the Presidential election campaign. He claimed slackness in the Eisenhower Administration had caused America to lag behind Russia in nuclear development. President Kennedy did his best to avoid giving Pressmen a direct answer. George Brown*; CHILDREN*; TWO men who are poles apart in personality last night dominated Parliament's fiercest battle since the 1959 election - Mr. George Brown and Mr. Enoch Powell, the Health Minister.
+
+This surprise statement was a sharp about-face from his warnings during the Presidential election campaign. He claimed slackness in the Eisenhower Administration had caused America to lag behind Russia in nuclear development. President Kennedy did his best to avoid giving Pressmen a direct answer. George Brown CHILDREN TWO men who are poles apart in personality last night dominated
+
+Name:"
+iam_handwritten_forms_dataset,a01-082u.png,paddleocr+llm,,0.8846188000170514,"Sentence Database
+A01-082
+This surprising statement was a sharp about-face from his warnings during the Presidential election campaign. He claimed slackness in the Eisenhower Administration had caused America to lag behind Russia in nuclear development. President Kennedy did his best to avoid giving Pressmen a direct answer. George Brown*; CHILDREN'*g
+TWO men who are poles apart in personality last night dominated Parliament's fiercest battle since the 1959 election - Mr. George Brown and Mr. Enoch Powell, the Health Minister.
+This surprise statement was a sharp about-face from his warnings during the Presidential election campaign. He claimed slackness in the Eisenhower Administration had caused America to lag behind Russia in nuclear development. President Kennedy did his best to avoid giving Pressmen a direct answer. George Brown
+CHILDREN Two men who are poles apart in personality last night dominated"
+iam_handwritten_forms_dataset,a01-082u.png,paddleocr+llm_reconciled,,0.9089472999912687,"Sentence Database
+A01-082
+This surprising statement was a sharp about-face from his warnings during the Presidential election campaign. He claimed slackness in the Eisenhower Administration had caused America to lag behind Russia in nuclear development. President Kennedy did his best to avoid giving Pressmen a direct answer. George Brown*; CHILDREN*; TWO men who are poles apart in personality last night dominated Parliament's fiercest battle since the 1959 election - Mr. George Brown and Mr. Enoch Powell, the Health Minister.
+This surprise statement was a sharp about-face from his warnings during the Presidential election campaign. He claimed slackness in the Eisenhower Administration had caused America to lag behind Russia in nuclear development. President Kennedy did his best to avoid giving Pressmen a direct answer. George Brown CHILDREN TWO men who are poles apart in personality last night dominated
+Name:"
+iam_handwritten_forms_dataset,a01-087u.png,paddleocr,0.8053131838639577,1.1448416000348516,"Sentence Database
+A01-087
+Mr. Brown, passionate and warm-hearted, led Labour's attack on the higher health
+charges. Mr. Powell, white-faced and outwardly unemotional, replied with a statis-
+tical statement - and ended by inciting Labour M Ps to angry uproar. One dealt
+with the human issue behind the Health Service; the other tried to show that the
+balance-sheet must always come first.
+Mr.
+Brcuwu ; paosicuale aucl wcu - hecs ked
+Lalcw'sa\taci on DeI
+yNooy Con3m
+hages.
+Mr. Poweu, whiie- faced aud
+m pMm m0
+meuoHcual, nRpLied wi a
+Smxgo7
+MP s to angvy
+upv Gaf.
+Oue deat
+m!3
+Lhe
+Luucus
+dm co
+behina ne healh
+Seuice ;
+oLe hiec to Dhow Huaf fhe.
+ealcuce - o heet
+woF alwag
+Fr at.
+Name:"
+iam_handwritten_forms_dataset,a01-087u.png,llm_only,,1.5772904999903403,"Sentence Database
+A01-087
+
+Mr. Brown, passionate and warm-hearted, led Labour's attack on the higher health charges. Mr. Powell, white-faced and outwardly unemotional, replied with a statistical statement and ended by inciting Labour MPs to angry uproar. One dealt with the human issue behind the Health Service; the other tried to show that the balance sheet must always come first.
+
+Mr. Brown, passionate and warm-hearted, led Labour's attack on the higher health charges. Mr. Powell, white-faced and outwardly unemotional, replied with a statistical statement and ended by inciting Labour MPs to angry uproar. One dealt with the human issue behind the Health Service; the other tried to show that the balance sheet must always come first.
+
+Name:"
+iam_handwritten_forms_dataset,a01-087u.png,paddleocr+llm,,0.8806466000387445,"Sentence Database
+A01-087
+Mr. Brown, passionate and warm-hearted, led Labour's attack on the higher health
+charges. Mr. Powell, white-faced and outwardly unemotional, replied with a statistical
+statement - and ended by inciting Labour MPs to angry uproar. One dealt with the
+human issue behind the Health Service; the other tried to show that the
+balance-sheet must always come first.
+Mr.
+Brown, passionate and warm-hearted,
+led Labour's attack on the higher health
+charges. Mr. Powell, white-faced and
+outwardly unemotional, replied with a
+statistical statement - and ended by inciting
+Labour MPs to angry uproar. One dealt
+with the human issue behind the Health
+Service; the other tried to show that the
+balance-sheet must always come first.
+Name:"
+iam_handwritten_forms_dataset,a01-087u.png,paddleocr+llm_reconciled,,0.8020091000362299,"Mr. Brown, passionate and warm-hearted, led Labour's attack on the higher health charges. Mr. Powell, white-faced and outwardly unemotional, replied with a statistical statement and ended by inciting Labour MPs to angry uproar. One dealt with the human issue behind the Health Service; the other tried to show that the balance sheet must always come first.
+
+Mr. Brown, passionate and warm-hearted, led Labour's attack on the higher health charges. Mr. Powell, white-faced and outwardly unemotional, replied with a statistical statement and ended by inciting Labour MPs to angry uproar. One dealt with the human issue behind the Health Service; the other tried to show that the balance sheet must always come first.
+
+Name:"
+iam_handwritten_forms_dataset,a01-091u.png,paddleocr,0.7875198964719419,1.2352653999696486,"Sentence Database
+A01-091
+The result of the vote was not in doubt. For the Tories were massed in answer to their
+whips to defeat a censure motion on the Gover.
+ment for ""undermining the Health.
+Service' and placing heavy burdens on those least able to bear them. Mr. Brown
+declared that the policy under censure was monstrous. It had offended many people.
+far beyond the ranks of Labour supporters..
+Me nesul of twe ole wao uct w daulf.
+F
+Tes
+CMy
+mm nno9
+for . wdR wi ung
+Yo m
+plackug
+Ruoena
+Om Lucoe Leaod
+aQle do
+Becs Hew.
+Bvowu oecLQnRd
+Yony
+Mne poUicy wdQ
+Ceu5we wao woushows. lT kat offenoQd
+8dOdd Mom
+Labaw su ppcrles.
+Name:"
+iam_handwritten_forms_dataset,a01-091u.png,llm_only,,1.6096234999713488,"Sentence Database
+A01-091
+
+The result of the vote was not in doubt. For the Tories were massed in answer to their whips to defeat a censure motion on the Government for ""undermining the Health Service"" and placing heavy burdens on those least able to bear them. Mr. Brown declared that the policy under censure was monstrous. It had offended many people far beyond the ranks of Labour supporters.
+
+The result of the vote was not in doubt. For the Tories were massed in answer to their whips to defeat a censure motion on the Government for ""undermining the Health Service"" and placing heavy burdens on those least able to bear them. Mr. Brown declared that the policy under censure was monstrous. It had offended many people far beyond the ranks of Labour supporters.
+
+Name:"
+iam_handwritten_forms_dataset,a01-091u.png,paddleocr+llm,,0.5060212000389583,"The result of the vote was not in doubt. For the Tories were massed in answer to their whips to defeat a censure motion on the Government for ""undermining the Health Service"" and placing heavy burdens on those least able to bear them. Mr. Brown declared that the policy under censure was monstrous. It had offended many people far beyond the ranks of Labour supporters."
+iam_handwritten_forms_dataset,a01-091u.png,paddleocr+llm_reconciled,,0.5258695000084117,"The result of the vote was not in doubt. For the Tories were massed in answer to their whips to defeat a censure motion on the Government for ""undermining the Health Service"" and placing heavy burdens on those least able to bear them. Mr. Brown declared that the policy under censure was monstrous. It had offended many people far beyond the ranks of Labour supporters."
+iam_handwritten_forms_dataset,a01-096u.png,paddleocr,0.8608812281959936,1.1971478999475949,"Sentence Database
+A01-096
+The Press, many doctors and public were denouncing the proposals. He quoted from
+this letter which Mr. Gaitskell had received: ""My background is a doctor of 68,
+who has practised medicine for 43 years, chiefly as a panel doctor. ""I am a lifelong
+Conservative. I am horrified and amazed by my party's proposal to prostitute the
+whole principle of the State service and to render that service a hardship to poor
+people.
+-omt
+pvopcoal.Hequoted\fcu
+Hio lUe wWicu Nr. Gaihhey haa ueceiuRa :
+Bacugvcud w q doclcr of 6f,w\o
+Ccu aesuahi ue. I cu
+Loyni fieol cuc cwuq 3ed
+by wy pcvly's pvoPca1 +o pvcshhule lhe
+wh0 pnucipL of Me
+Slcte oebice auo\
+peOp Le
+Name:"
+iam_handwritten_forms_dataset,a01-096u.png,llm_only,,1.391957200015895,"Sentence Database
+A01-096
+
+The Press, many doctors and public were denouncing the proposals. He quoted from this letter which Mr. Gaitskell had received: ""My background is a doctor of 68, who has practised medicine for 43 years, chiefly as a panel doctor."" I am a lifelong Conservative. I am horrified and amazed by my party's proposal to prostitute the whole principle of the State service and to render that service a hardship to poor people."
+iam_handwritten_forms_dataset,a01-096u.png,paddleocr+llm,,0.5659540999913588,"The Press, many doctors and public were denouncing the proposals. He quoted from this letter which Mr. Gaitskell had received: ""My background is a doctor of 68, who has practised medicine for 43 years, chiefly as a panel doctor. ""I am a lifelong Conservative. I am horrified and amazed by my party's proposal to prostitute the whole principle of the State service and to render that service a hardship to poor people."
+iam_handwritten_forms_dataset,a01-096u.png,paddleocr+llm_reconciled,,0.5843341999570839,"The Press, many doctors and public were denouncing the proposals. He quoted from this letter which Mr. Gaitskell had received: ""My background is a doctor of 68, who has practised medicine for 43 years, chiefly as a panel doctor."" I am a lifelong Conservative. I am horrified and amazed by my party's proposal to prostitute the whole principle of the State service and to render that service a hardship to poor people."
+iam_handwritten_forms_dataset,a01-102u.png,paddleocr,0.8553258511755202,1.1303970000008121,"Sentence Database
+A01-102
+"" After a lifetime of helping others and healing the sick, my considered opinion is that
+anybody supporting the increased charges is a wicked, old -.""' Mr. Brown went on.
+""We are dealing with a noble edifice which needs an imaginative architect to improve
+it, but it has got a quantity surveyor. We have descended from the real problems to
+fiddling about with bills of cost..
+4 AAes a lifehwe of helping oWes auo
+Smmoy
+awgR0oy supp0r+wg Ae iuCnea5cd chcvqe ib a
+wicued, old -.1 hr. Brcwu weul cu i u We
+declig wihh a uabQ eaufice whicu
+uaw r
+dQoceudQd fcu lue uRa\ pvceblew5 tO
+fiaaliug
+abcutwil
+liWo af Ccst.
+Name:"
+iam_handwritten_forms_dataset,a01-102u.png,llm_only,,1.614127799984999,"Sentence Database
+A01-102
+
+""After a lifetime of helping others and healing the sick, my considered opinion is that anybody supporting the increased charges is a wicked, old... Mr. Brown went on: 'We are dealing with a noble edifice which needs an imaginative architect to improve it, but it has got a quantity surveyor. We have descended from the real problems to fiddling about with bills of cost.'""
+
+"" After a lifetime of helping others and healing the sick, my considered opinion is that anybody supporting the increased charges is a wicked, old... Mr. Brown went on: 'We are dealing with a noble edifice which needs an imaginative architect to improve it, but it has got a quantity surveyor. We have descended from the real problems to fiddling about with bills of cost.'""
+
+Name:"
+iam_handwritten_forms_dataset,a01-102u.png,paddleocr+llm,,0.8361846000188962,"Sentence Database
+A01-102
+""After a lifetime of helping others and healing the sick, my considered opinion is that anybody supporting the increased charges is a wicked, old -."" Mr. Brown went on.
+""We are dealing with a noble edifice which needs an imaginative architect to improve it, but it has got a quantity surveyor. We have descended from the real problems to fiddling about with bills of cost.
+After a lifetime of helping others and healing the sick, my considered opinion is that anybody supporting the increased charges is a wicked, old -."" Mr. Brown went on: ""We are dealing with a noble edifice which needs an imaginative architect to improve it, but it has got a quantity surveyor. We have descended from the real problems to fiddling about with bills of cost.
+Name:"
+iam_handwritten_forms_dataset,a01-102u.png,paddleocr+llm_reconciled,,0.8555047999834642,"Sentence Database
+A01-102
+""After a lifetime of helping others and healing the sick, my considered opinion is that anybody supporting the increased charges is a wicked, old... Mr. Brown went on: 'We are dealing with a noble edifice which needs an imaginative architect to improve it, but it has got a quantity surveyor. We have descended from the real problems to fiddling about with bills of cost.'""
+
+"" After a lifetime of helping others and healing the sick, my considered opinion is that anybody supporting the increased charges is a wicked, old... Mr. Brown went on: 'We are dealing with a noble edifice which needs an imaginative architect to improve it, but it has got a quantity surveyor. We have descended from the real problems to fiddling about with bills of cost.'""
+
+Name:"
+iam_handwritten_forms_dataset,a01-107u.png,paddleocr,0.8228825085303363,1.1036416999995708,"Sentence Database
+A01-107
+""We believe that a comprehensive medical service, free to the patient at the point of
+for it. But the Tories never were."" Interrupted by angry Tories, Mr. Brown retorted:.
+""The jackals bay when there is nothing better they can do."".
+We Beieue  Huaf a
+Ccu pue hu oiur weouical
+euice
+o& weeo
+w+4 ae 5kcudcol fcr au
+aicL pQ0pQ  1
+i gooo cwa aMaiuabQ
+Wq
+fc it.Bwf le Neres
+Mr. Browu ne-onted: rTe jachabs Bcy
+Whey Lee io uoluig beUe Hey ccu do.
+Name:"
+iam_handwritten_forms_dataset,a01-107u.png,llm_only,,1.2762482999823987,"""We believe that a comprehensive medical service, free to the patient at the point of need and with one standard for all sick people, is good and attainable. We remain for it. But the Tories never were."" Interrupted by angry Tories, Mr. Brown retorted: ""The jackals bay when there is nothing better they can do."""
+iam_handwritten_forms_dataset,a01-107u.png,paddleocr+llm,,0.4596446000505239,"""We believe that a comprehensive medical service, free to the patient at the point of
+need and with one standard for all sick people, is good and attainable. We remain
+for it. But the Tories never were."" Interrupted by angry Tories, Mr. Brown retorted:
+""The jackals bay when there is nothing better they can do."""
+iam_handwritten_forms_dataset,a01-107u.png,paddleocr+llm_reconciled,,0.459448000008706,"""We believe that a comprehensive medical service, free to the patient at the point of need and with one standard for all sick people, is good and attainable. We remain for it. But the Tories never were."" Interrupted by angry Tories, Mr. Brown retorted: ""The jackals bay when there is nothing better they can do."""
+iam_handwritten_forms_dataset,a01-113u.png,paddleocr,0.8528171157836915,1.142818599997554,"Sentence Database
+A01-113
+He told them that their conception of social services was wholly different - funda-
+mentally different from that of Labour. They would provide an ambulance service for
+the absolutely wretched - but it would not be too comfortable nor too easy to get.
+Answering jeers that it was Labour which first put a ceiling on health spending and
+started charges, Mr. Brown reminded the hostile Government benches that was done
+in 1950 because of the financial strain of the Korean war..
+fold Heu Iuat Hewr
+CCuQphicu ol socia\
+se5viCeo wQo w\oWy diffeet - fwdauewaWy
+ufleeut
+fcm tnat of Lalour. Tey would
+wne+cueo\ - ewt`d
+wcuuld uot le tcc ccufclabe
+uOr
+to eaoyto get. Aoweiug jeers Ha.
+it w0o Lalcu
+9mm w md te?y hrm
+healty areuoLig auc\ s+0weo\ chageo, Mr
+Browy neuucled He hcdHle Gorenuewt l
+becawse of Me fiuaucial
+ohain of fhe.
+Yoreau was
+Name:"
+iam_handwritten_forms_dataset,a01-113u.png,llm_only,,1.7032424000208266,"Sentence Database
+A01-113
+
+He told them that their conception of social services was wholly different - fundamentally different from that of Labour. They would provide an ambulance service for the absolutely wretched - but it would not be too comfortable nor too easy to get. Answering jeers that it was Labour which first put a ceiling on health spending and started charges, Mr. Brown reminded the hostile Government benches that was done in 1950 because of the financial strain of the Korean war.
+
+He told them that their conception of social services was wholly different - fundamentally different from that of Labour. They would provide an ambulance service for the absolutely wretched - but it would not be too comfortable nor too easy to get. Answering jeers that it was Labour which first put a ceiling on health spending and started charges, Mr. Brown reminded the hostile Government benches that was done in 1950 because of the financial strain of the Korean war.
+
+Name:"
+iam_handwritten_forms_dataset,a01-113u.png,paddleocr+llm,,0.9593806000193581,"Sentence Database
+A01-113
+He told them that their conception of social services was wholly different - fundamentally different from that of Labour. They would provide an ambulance service for the absolutely wretched - but it would not be too comfortable nor too easy to get. Answering jeers that it was Labour which first put a ceiling on health spending and started charges, Mr. Brown reminded the hostile Government benches that was done in 1950 because of the financial strain of the Korean war.
+He told them that their conception of social services was wholly different - fundamentally different from that of Labour. They would provide an ambulance service for the absolutely wretched - but it would not be too comfortable nor too easy to get. Answering jeers that it was Labour which first put a ceiling on health spending and started charges, Mr. Brown reminded the hostile Government benches that was done in 1950 because of the financial strain of the Korean war.
+Name:"
+iam_handwritten_forms_dataset,a01-113u.png,paddleocr+llm_reconciled,,0.5830754999769852,"He told them that their conception of social services was wholly different - fundamentally different from that of Labour. They would provide an ambulance service for the absolutely wretched - but it would not be too comfortable nor too easy to get. Answering jeers that it was Labour which first put a ceiling on health spending and started charges, Mr. Brown reminded the hostile Government benches that was done in 1950 because of the financial strain of the Korean war."
+iam_handwritten_forms_dataset,a01-117u.png,paddleocr,0.8419613106684252,1.218988599954173,"Sentence Database
+A01-117
+In fact, the Tories made it worse now for the sick and needy than Labour had to make
+it in 1950. And as a percentage of social service expenditure, health had fallen from.
+28.5 to 23.1 per cent. Then Mr. Brown swung his attack directly to the unsmiling.
+Mr. Powell. He demanded that instead of taking it out of the patients Mr. Powell.
+should take ruthless action against the drug making industry, whose profits had risen.
+by up to 400 per cent. in the last eight years.
+Mom
+Mpoom
+mw
+Lalcur had
+Mmd cs a eecew+age
+oS cia aeoicr etpeudui hue, heat4 hao\
+fcu 28.5 to 23.^ pe cewh. Theu
+hr. Bowu 5wwg wis aHaeu oLinectly to
+Nr. Poweu. Le
+deiu cuclq el
+cmmyd
+Mr.  PoweU s4au\o\ Tcwe ruHuleos
+ackcu ageusk te drug maiug wouly1+0
+Name:"
+iam_handwritten_forms_dataset,a01-117u.png,llm_only,,1.4208356000017375,"In fact, the Tories made it worse now for the sick and needy than Labour had to make it in 1950. And as a percentage of social service expenditure, health had fallen from 28.5 to 23.1 per cent. Then Mr. Brown swung his attack directly to the unsmiling Mr. Powell. He demanded that instead of taking it out of the patients Mr. Powell should take ruthless action against the drug making industry, whose profits had risen by up to 400 per cent. in the last eight years.
+
+Name:"
+iam_handwritten_forms_dataset,a01-117u.png,paddleocr+llm,,0.6490934999892488,"In fact, the Tories made it worse now for the sick and needy than Labour had to make it in 1950. And as a percentage of social service expenditure, health had fallen from 28.5 to 23.1 per cent. Then Mr. Brown swung his attack directly to the unsmiling Mr. Powell. He demanded that instead of taking it out of the patients Mr. Powell should take ruthless action against the drug making industry, whose profits had risen by up to 400 per cent. in the last eight years."
+iam_handwritten_forms_dataset,a01-117u.png,paddleocr+llm_reconciled,,0.6826528999954462,"In fact, the Tories made it worse now for the sick and needy than Labour had to make it in 1950. And as a percentage of social service expenditure, health had fallen from 28.5 to 23.1 per cent. Then Mr. Brown swung his attack directly to the unsmiling Mr. Powell. He demanded that instead of taking it out of the patients Mr. Powell should take ruthless action against the drug making industry, whose profits had risen by up to 400 per cent. in the last eight years.
+Name:"
+iam_handwritten_forms_dataset,a01-122u.png,paddleocr,0.8471879444339059,1.129084200016223,"Sentence Databases
+A01-122
+""Mr. Powell finds it easier to take it out of mothers, children and sick people than to
+take on this vast industry,"" Mr. Brown
+ented icily. ""Let us have a full inquiry
+into the cost of drugs and the pharmaceutical industry."" The health of children today
+owed much to the welfare food scheme. It was maintained during the war. Now in
+conditions of Tory affluence it seemed it could not be carried on.
+of uohes, cwilcWer aa xich pe0pQ Hau
+to
+Mr
+Brou cOmweuiec
+icily.a lel us haul a
+Ru uqwiry
+om
+He cost od cwugo auo\
+mo XL ri
+of cWilchueu tocay owed\
+uucy to Fe wefcue
+affWeuce id oeeuec it coutd uot bc
+ca~riec\ m.
+Name:"
+iam_handwritten_forms_dataset,a01-122u.png,llm_only,,1.304955500003416,"""Mr. Powell finds it easier to take it out of mothers, children and sick people than to take on this vast industry,"" Mr. Brown commented icily. ""Let us have a full inquiry into the cost of drugs and the pharmaceutical industry."" The health of children today owed much to the welfare food scheme. It was maintained during the war. Now in conditions of Tory affluence it seemed it could not be carried on."
+iam_handwritten_forms_dataset,a01-122u.png,paddleocr+llm,,0.9411073000519536,"Sentence Databases
+A01-122
+""Mr. Powell finds it easier to take it out of mothers, children and sick people than to
+take on this vast industry,"" Mr. Brown
+commented icily. ""Let us have a full inquiry
+into the cost of drugs and the pharmaceutical industry."" The health of children today
+owed much to the welfare food scheme. It was maintained during the war. Now in
+conditions of Tory affluence it seemed it could not be carried on.
+Mr. Powell finds it easier to take it out of mothers, children and sick people than to
+take on this vast industry, Mr. Brown commented icily. Let us have a full inquiry into the cost of drugs and the pharmaceutical industry. The health of children today owed much to the welfare food scheme. It was maintained during the war. Now in conditions of Tory affluence it seemed it could not be carried on.
+Name:"
+iam_handwritten_forms_dataset,a01-122u.png,paddleocr+llm_reconciled,,0.5592525999527425,"""Mr. Powell finds it easier to take it out of mothers, children and sick people than to take on this vast industry,"" Mr. Brown commented icily. ""Let us have a full inquiry into the cost of drugs and the pharmaceutical industry."" The health of children today owed much to the welfare food scheme. It was maintained during the war. Now in conditions of Tory affluence it seemed it could not be carried on."
+iam_handwritten_forms_dataset,a01-128u.png,paddleocr,0.8465108132362366,1.1777091000112705,"Sentence Database
+A01-128
+When Mr. Brown sat down Labour M Ps cheered for a full minute - and even his.
+bitterest opponents on defence joined in. Mr. Powell devoted half his speech to giving
+details of plans for improving the hospital service, on which indeed the Government
+is making progress. His basic defence of the Health Service cuts was that ""even after
+the proposed changes the net cost of the service to the Exchequer will have increased
+over three years by 20 per cent.
+Wueu
+Mr. Bvcwu XF d\owu
+Laeaw M 7 o
+euem
+Wo
+eileeot
+OpPonewts cm defence jcinec\
+Mr. Pcweu oLeooted half hio neech to givug
+oQtails of plcus fcr irvooiug Le LosnIa]
+2evice, on wWcu iceed le Gououuewt io
+uaug nvogen. Hio
+dQfucd of LLe
+8!nC8<
+to Me Eacuequer wiU haue u cuqaaed
+oue
+twee qear by 2o pe qwf.
+Name:"
+iam_handwritten_forms_dataset,a01-128u.png,llm_only,,1.7175419999985024,"Sentence Database
+A01-128
+
+When Mr. Brown sat down Labour MPs cheered for a full minute - and even his bitterest opponents on defence joined in. Mr. Powell devoted half his speech to giving details of plans for improving the hospital service, on which indeed the Government is making progress. His basic defence of the Health Service cuts was that ""even after the proposed changes the net cost of the service to the Exchequer will have increased over three years by 20 per cent.
+
+When Mr. Brown sat down Labour MPs cheered for a full minute - and even his bitterest opponents on defence joined in. Mr. Powell devoted half his speech to giving details of plans for improving the hospital service, on which indeed the Government is making progress. His basic defence of the Health Service cuts was that ""even after the proposed changes the net cost of the service to the Exchequer will have increased over three years by 20 per cent.
+
+Name:"
+iam_handwritten_forms_dataset,a01-128u.png,paddleocr+llm,,1.0153922000317834,"Sentence Database
+A01-128
+When Mr. Brown sat down Labour MPs cheered for a full minute - and even his
+bitterest opponents on defence joined in. Mr. Powell devoted half his speech to giving
+details of plans for improving the hospital service, on which indeed the Government
+is making progress. His basic defence of the Health Service cuts was that ""even after
+the proposed changes the net cost of the service to the Exchequer will have increased
+over three years by 20 per cent.
+When Mr. Brown sat down Labour MPs cheered for a full minute - and even his
+bitterest opponents on defence joined in. Mr. Powell devoted half his speech to giving
+details of plans for improving the hospital service, on which indeed the Government
+is making progress. His basic defence of the Health Service cuts was that ""even after
+the proposed changes the net cost of the service to the Exchequer will have increased
+over three years by 20 per cent.
+Name:"
+iam_handwritten_forms_dataset,a01-128u.png,paddleocr+llm_reconciled,,0.9383110000053421,"When Mr. Brown sat down Labour MPs cheered for a full minute - and even his bitterest opponents on defence joined in. Mr. Powell devoted half his speech to giving details of plans for improving the hospital service, on which indeed the Government is making progress. His basic defence of the Health Service cuts was that ""even after the proposed changes the net cost of the service to the Exchequer will have increased over three years by 20 per cent.
+
+When Mr. Brown sat down Labour MPs cheered for a full minute - and even his bitterest opponents on defence joined in. Mr. Powell devoted half his speech to giving details of plans for improving the hospital service, on which indeed the Government is making progress. His basic defence of the Health Service cuts was that ""even after the proposed changes the net cost of the service to the Exchequer will have increased over three years by 20 per cent.
+
+Name:"
+iam_handwritten_forms_dataset,a01-132u.png,paddleocr,0.8323690924379561,1.0820428000297397,"Sentence Database
+A01-132
+Mr. Powell claimed was underpinning - not undermining - the service. Answering
+the attack on ""economic charges' for welfare foods, Mr. Powell said that all these
+foods would still be free in families receiving regular National Assistance grants.
+u Thaf caudt OwhiuuQ wihnowt eilue ceueopweul
+heug liwuled Or au adjuswewt
+leig uace
+.Smmny m
+The Goue4uewk dQcioQcl to
+adjust Le fiucuciug - wWicu lr. Powey
+He oeuice
+ecououic cha5ges"" dcr we\fwL fooA5, hr.
+PowRy saicl Hcf au HeaR foods wauic\
+ahu lR Aee i fcuiLes nRcuui9 rRgula
+Nanoua\ Aasio+cuce
+Gu cts
+Name:"
+iam_handwritten_forms_dataset,a01-132u.png,llm_only,,1.2683587999781594,"""That cannot continue without either development being limited or an adjustment being made in financing."" The Government decided to adjust the financing - which Mr. Powell claimed was underpinning - not undermining - the service. Answering the attack on ""economic charges"" for welfare foods, Mr. Powell said that all these foods would still be free in families receiving regular National Assistance grants."
+iam_handwritten_forms_dataset,a01-132u.png,paddleocr+llm,,0.4951528999954462,"""That cannot continue without either development being limited or an adjustment being made in financing."" The Government decided to adjust the financing - which Mr. Powell claimed was underpinning - not undermining - the service. Answering the attack on ""economic charges"" for welfare foods, Mr. Powell said that all these foods would still be free in families receiving regular National Assistance grants."
+iam_handwritten_forms_dataset,a01-132u.png,paddleocr+llm_reconciled,,0.50127639999846,"""That cannot continue without either development being limited or an adjustment being made in financing."" The Government decided to adjust the financing - which Mr. Powell claimed was underpinning - not undermining - the service. Answering the attack on ""economic charges"" for welfare foods, Mr. Powell said that all these foods would still be free in families receiving regular National Assistance grants."
+iam_handwritten_forms_dataset,a01-132x.png,paddleocr,0.8475082069635391,1.191428599995561,"Sentence Database
+A01-132
+""That cannot continue without either development being limited or an adjustment
+being made in financing."" The Government decided to adjust the financing - which
+Mr. Powell claimed was underpinning - not undermining - the service. Answering
+the attack on ""economic charges"" for welfare foods, Mr. Powell said that all these
+foods would still be free in families receiving regular National Assistance grants..
+uThat cawot cawhul wituaus eile olebpnent
+beiug liuited or au adjnstueus
+hiug mo0e
+.Gn rn0my
+He fiuanciug - wwicu Hr. 3oweu olaiwed wos
+wdepiwuing- uod wowiwuing- 1Le zeviee.
+M9wQiug tLe aHac4 0y ""
+*e Con0wuc cUcv qej
+Rs welfae, Mr.Yoweu sic fuat aU 1uese
+_|nbM
+Nahioual
+FsiAouce qr ow
+Name:"
+iam_handwritten_forms_dataset,a01-132x.png,llm_only,,1.649195800011512,"Sentence Database
+A01-132
+
+""That cannot continue without either development being limited or an adjustment being made in financing."" The Government decided to adjust the financing - which Mr. Powell claimed was underpinning - not undermining - the service. Answering the attack on ""economic charges"" for welfare foods, Mr. Powell said that all these foods would still be free in families receiving regular National Assistance grants.
+
+""That cannot continue without either development being limited or an adjustment being made in financing."" The Government decided to adjust the financing - which Mr. Powell claimed was underpinning - not undermining - the service. Answering the attack on ""economic charges"" for welfare foods, Mr. Powell said that all these foods would still be free in families receiving regular National Assistance grants.
+
+Name:"
+iam_handwritten_forms_dataset,a01-132x.png,paddleocr+llm,,0.8853924000286497,"Sentence Database
+A01-132
+""That cannot continue without either development being limited or an adjustment
+being made in financing."" The Government decided to adjust the financing - which
+Mr. Powell claimed was underpinning - not undermining - the service. Answering
+the attack on ""economic charges"" for welfare foods, Mr. Powell said that all these
+foods would still be free in families receiving regular National Assistance grants.
+That cannot continue without either development being limited or an adjustment being made in financing. The Government decided to adjust the financing - which Mr. Powell claimed was underpinning - not undermining - the service. Answering the attack on ""economic charges"" for welfare foods, Mr. Powell said that all these foods would still be free in families receiving regular National Assistance grants.
+Name:"
+iam_handwritten_forms_dataset,a01-132x.png,paddleocr+llm_reconciled,,0.8476194000104442,"""That cannot continue without either development being limited or an adjustment being made in financing."" The Government decided to adjust the financing - which Mr. Powell claimed was underpinning - not undermining - the service. Answering the attack on ""economic charges"" for welfare foods, Mr. Powell said that all these foods would still be free in families receiving regular National Assistance grants.
+
+That cannot continue without either development being limited or an adjustment being made in financing. The Government decided to adjust the financing - which Mr. Powell claimed was underpinning - not undermining - the service. Answering the attack on ""economic charges"" for welfare foods, Mr. Powell said that all these foods would still be free in families receiving regular National Assistance grants.
+
+Name:"
+iam_handwritten_forms_dataset,a03-050.png,paddleocr,0.7507954885562261,1.2446002999786288,"Sentence Database
+A03-050
+On the other hand, Mr. Pearson excels in meeting people informally, but many still.
+regard him ""as some sort of cross between an egghead and a missionary"". His party
+lessons on television techniques and is being coached by speech experts..
+3`u negcvd hu
+toywoc swocv n
+CrC
+Wetweeu cu
+Cqgheaccud awu nicuWy
+Ryd cm
+adoiaes ar now hyuy
+ko
+C CYue c\
+Smnmn nm
+m em
+Tele ui 5iou
+V y commoy
+Coa cLe o\
+Rn
+Srrecu
+L+reh
+Name:
+u. uawi"
+iam_handwritten_forms_dataset,a03-050.png,llm_only,,1.601777099946048,"Sentence Database
+A03-050
+On the other hand, Mr. Pearson excels in meeting people informally, but many still regard him ""as some sort of cross between an egghead and a missionary"". His party advisers are now trying to correct that image. The bow tie has gone; he is having lessons on television techniques and is being coached by speech experts.
+On the other hand, Mr. Pearson excels in meeting people informally, but many still regard him ""as some sort of cross between an egghead and a missionary"". His party advisers are now trying to correct that image. The bow tie has gone; he is having lessons on television techniques and is being coached by speech experts.
+Name: H. Mari"
+iam_handwritten_forms_dataset,a03-050.png,paddleocr+llm,,0.629606100032106,"Sentence Database
+A03-050
+On the other hand, Mr. Pearson excels in meeting people informally, but many still
+regard him ""as some sort of cross between an egghead and a missionary"". His party
+advisers are now trying to correct that image. The bow tie has gone; he is having
+lessons on television techniques and is being coached by speech experts.
+Name:
+U. Mari"
+iam_handwritten_forms_dataset,a03-050.png,paddleocr+llm_reconciled,,0.8463332999963313,"Sentence Database
+A03-050
+On the other hand, Mr. Pearson excels in meeting people informally, but many still regard him ""as some sort of cross between an egghead and a missionary"". His party advisers are now trying to correct that image. The bow tie has gone; he is having lessons on television techniques and is being coached by speech experts.
+On the other hand, Mr. Pearson excels in meeting people informally, but many still regard him ""as some sort of cross between an egghead and a missionary"". His party advisers are now trying to correct that image. The bow tie has gone; he is having lessons on television techniques and is being coached by speech experts.
+Name: H. Mari"
+iam_handwritten_forms_dataset,a03-071.png,paddleocr,0.8713988236018589,1.187855199968908,"Sentence Database
+A03-071
+But, at the same time, there is reason to believe that the Federal Government is not.
+convinced, on the basis of the information it has so far, that such a project would
+be justified from a scientific point of view; and not merely constitute a ""prestige.
+satellite, duplicating to some extent American efforts, as Die Welt suggests today in
+a highly critical editorial article..
+Hwer *  neasou 1O
+Gooerw i ua
+5aueile, dplicalis to soue
+e$fcrh, a Dix Weu suqqeo+s loaayy
+a wiguuy cniLica1 wHce
+Name:
+U. Mawii"
+iam_handwritten_forms_dataset,a03-071.png,llm_only,,1.3786455999943428,"Sentence Database
+A03-071
+
+But, at the same time, there is reason to believe that the Federal Government is not convinced, on the basis of the information it has so far, that such a project would be justified from a scientific point of view; and not merely constitute a ""prestige"" satellite, duplicating to some extent American efforts, as Die Welt suggests today in a highly critical editorial article.
+
+Name: H. Mari"
+iam_handwritten_forms_dataset,a03-071.png,paddleocr+llm,,0.8584543999750167,"Sentence Database
+A03-071
+But, at the same time, there is reason to believe that the Federal Government is not convinced, on the basis of the information it has so far, that such a project would be justified from a scientific point of view; and not merely constitute a ""prestige"" satellite, duplicating to some extent American efforts, as Die Welt suggests today in a highly critical editorial article.
+Hwer * neasou 1O
+Gooerw i ua
+5aueile, dplicalis to soue
+e$fcrh, a Dix Weu suqqeo+s loaayy
+a wiguuy cniLica1 wHce
+Name:
+U. Mawii"
+iam_handwritten_forms_dataset,a03-071.png,paddleocr+llm_reconciled,,0.5953419000143185,"But, at the same time, there is reason to believe that the Federal Government is not convinced, on the basis of the information it has so far, that such a project would be justified from a scientific point of view; and not merely constitute a ""prestige"" satellite, duplicating to some extent American efforts, as Die Welt suggests today in a highly critical editorial article.
+
+Name: H. Mari"
+iam_handwritten_forms_dataset,a03-073.png,paddleocr,0.8328948929196313,1.1698982999660075,"Sentence Database
+A03-073
+On the specific question of the use of Blue Streak, Mr. Thorneycroft's task will be
+easier. He can point out that this is the only rocket and launcher in Europe to have
+reached a sufficient stage of development for adaptation as the first stage in putting
+a heavy satellite into outer space. There has also been some talk of adopting another
+British rocket, Black Knight, for the second stage, but the French have one of their.
+own called Veronique which they would like to see used..
+Cu he sneciHc quehcn of uu wre of BWe
+Sneah, AW. Tcvueycvoft'o tash wiu 5e
+pciwt af Hat His is hn
+ua ua
+ueachacl a auAHciewt :Kaqe of oQue(Opuewl
+acLaphciw co hu9 fnt shaqr i
+Thesr
+Bui`ho4 vOches,Blacu Kuigw, fcr Tue JCccud
+ohag8, Qwt he~+e-cL uaor ce aL kwev
+caurct Vecuiae wuiu Tuees wcw c\
+liw
+Name:
+U.ucuh"
+iam_handwritten_forms_dataset,a03-073.png,llm_only,,1.8515448999824002,"Sentence Database
+A03-073
+
+On the specific question of the use of Blue Streak, Mr. Thorneycroft's task will be easier. He can point out that this is the only rocket and launcher in Europe to have reached a sufficient stage of development for adaptation as the first stage in putting a heavy satellite into outer space. There has also been some talk of adopting another British rocket, Black Knight, for the second stage, but the French have one of their own called Veronique which they would like to see used.
+
+On the specific question of the use of Blue Streak, Mr. Thorneycroft's task will be easier. He can point out that this is the only rocket and launcher in Europe to have reached a sufficient stage of development for adaptation as the first stage in putting a heavy satellite into outer space. There has also been some talk of adopting another British rocket, Black Knight, for the second stage, but the French have one of their own called Veronique which they would like to see used.
+
+Name:"
+iam_handwritten_forms_dataset,a03-073.png,paddleocr+llm,,1.3079127999953926,"Sentence Database
+A03-073
+On the specific question of the use of Blue Streak, Mr. Thorneycroft's task will be
+easier. He can point out that this is the only rocket and launcher in Europe to have
+reached a sufficient stage of development for adaptation as the first stage in putting
+a heavy satellite into outer space. There has also been some talk of adopting another
+British rocket, Black Knight, for the second stage, but the French have one of their.
+own called Veronique which they would like to see used.
+Cu he sneciHc quehcn of uu wre of BWe
+Sneah, AW. Tcvueycvoft'o tash wiu 5e
+pciwt af Hat His is hn
+ua ua
+ueachacl a auAHciewt :Kaqe of oQue(opuewl
+acLaphciw co hu9 fnt shaqr i
+Thesr
+Bui`ho4 vOches,Blacu Kuigw, fcr Tue JCccud
+ohag8, Qwt he~+e-cL uaor ce aL kwev
+caurct Vecuiae wuiu Tuees wcw c\
+liw
+Name:
+U.ucuh"
+iam_handwritten_forms_dataset,a03-073.png,paddleocr+llm_reconciled,,0.7364656000281684,"Sentence Database
+A03-073
+
+On the specific question of the use of Blue Streak, Mr. Thorneycroft's task will be easier. He can point out that this is the only rocket and launcher in Europe to have reached a sufficient stage of development for adaptation as the first stage in putting a heavy satellite into outer space. There has also been some talk of adopting another British rocket, Black Knight, for the second stage, but the French have one of their own called Veronique which they would like to see used.
+
+Name:"
+iam_handwritten_forms_dataset,a03-080.png,paddleocr,0.7910116343271165,1.1819738000049256,"Sentence Database
+A03-080
+The Foreign Ministry spokesman added today, however, that the Brussels Treaty was.
+irrelevant, because research on the various rocket stages had already been concluded,
+and only cooperation on the type of capsule was involved. A lesser obstacle to German.
+participation is the absence of any Ministry or Minister directly responsible for it -.
+and therefore of any budget under which funds could be appropriated.
+TWe Tcvein Niuishs opowo
+acLoleo
+WO
+Yoom?ro
+oS cap*uLe wce `uooloQc\. T Qos oRolacQ
+LO
+mSog
+Miuiohy ar Miwioe
+cLi uQC\WvRpOuni bL
+f i - ad
+w wi m feuc\s
+cCw\cbe arpuOpn`aRCA
+Name:
+U.Mcuh"
+iam_handwritten_forms_dataset,a03-080.png,llm_only,,1.6134217000217177,"Sentence Database
+A03-080
+The Foreign Ministry spokesman added today, however, that the Brussels Treaty was irrelevant, because research on the various rocket stages had already been concluded, and only cooperation on the type of capsule was involved. A lesser obstacle to German participation is the absence of any Ministry or Minister directly responsible for it - and therefore of any budget under which funds could be appropriated.
+The Foreign Ministry spokesman added today, however, that the Brussels Treaty was irrelevant, because research on the various rocket stages had already been concluded, and only cooperation on the type of capsule was involved. A lesser obstacle to German participation is the absence of any Ministry or Minister directly responsible for it - and therefore of any budget under which funds could be appropriated.
+Name: U. Menti"
+iam_handwritten_forms_dataset,a03-080.png,paddleocr+llm,,0.854424899967853,"Sentence Database
+A03-080
+The Foreign Ministry spokesman added today, however, that the Brussels Treaty was irrelevant, because research on the various rocket stages had already been concluded, and only cooperation on the type of capsule was involved. A lesser obstacle to German participation is the absence of any Ministry or Minister directly responsible for it - and therefore of any budget under which funds could be appropriated.
+The Foreign Ministry spokesman added today, however, that the Brussels Treaty was irrelevant, because research on the various rocket stages had already been concluded, and only cooperation on the type of capsule was involved. A lesser obstacle to German participation is the absence of any Ministry or Minister directly responsible for it - and therefore of any budget under which funds could be appropriated.
+Name:
+U. Macht"
+iam_handwritten_forms_dataset,a03-080.png,paddleocr+llm_reconciled,,0.8386177000356838,"The Foreign Ministry spokesman added today, however, that the Brussels Treaty was irrelevant, because research on the various rocket stages had already been concluded, and only cooperation on the type of capsule was involved. A lesser obstacle to German participation is the absence of any Ministry or Minister directly responsible for it - and therefore of any budget under which funds could be appropriated.
+The Foreign Ministry spokesman added today, however, that the Brussels Treaty was irrelevant, because research on the various rocket stages had already been concluded, and only cooperation on the type of capsule was involved. A lesser obstacle to German participation is the absence of any Ministry or Minister directly responsible for it - and therefore of any budget under which funds could be appropriated.
+Name: U. Menti"
+iam_handwritten_forms_dataset,a03-089.png,paddleocr,0.7730169693628947,1.2079573000082746,"Sentence Database
+A03-089
+This is expected eventually to replace the Fiat G-91, and the F 104 Starfighter, the
+backbone of the German Air Force..
+TWsetpecheo
+eURwhally 1O nep1acq Me
+Fw
+ym 1yS-5
+F104
+S1crfi we
+-m fo
+wmmso5
+Teres
+Name:
+U .Mouh"
+iam_handwritten_forms_dataset,a03-089.png,llm_only,,1.3593025999725796,"Sentence Database
+A03-089
+This is expected eventually to replace the Fiat G-91, and the F 104 Starfighter, the backbone of the German Air Force.
+This is expected eventually to replace the
+Fiat G-91, and the F104 Starfighter,
+the backbone of the German Air
+Force.
+Name:
+U. Munch"
+iam_handwritten_forms_dataset,a03-089.png,paddleocr+llm,,0.5644763000309467,"Sentence Database
+A03-089
+This is expected eventually to replace the Fiat G-91, and the F 104 Starfighter, the
+backbone of the German Air Force.
+This is expected eventually to replace the
+Fiat G-91, and the F104 Starfighter,
+the backbone of the German Air
+Force.
+Name:
+U. Mouh"
+iam_handwritten_forms_dataset,a03-089.png,paddleocr+llm_reconciled,,0.577827500004787,"Sentence Database
+A03-089
+This is expected eventually to replace the Fiat G-91, and the F 104 Starfighter, the backbone of the German Air Force.
+This is expected eventually to replace the
+Fiat G-91, and the F104 Starfighter,
+the backbone of the German Air
+Force.
+Name:
+U. Munch"
+iam_handwritten_forms_dataset,a05-000.png,paddleocr,0.7809399366378784,1.1966510999482125,"Sentence Database
+A05-000
+THE next White Paper on defence, to be published in March, is likely to contain a.
+five-year plan for the three Services. Its aim will be to produce superbly equipped,
+all-Regular forces of about 40o,o00 men. The three Services would be ""integrated"" to
+a greater extent than ever before.
+THE uert WwitPape5 ou oelewer, to
+bepweisWa
+is Lineuy to
+oamy ~Mf m1d -8h-8ny b
+lo ci wiu be lo pvooucr ourebuy
+Y~8dd mb D
+au -2equla
+dcvces of
+000,00h
+Seui ce
+7 Y\m0m
+mt
+euq
+'fo.
+Name:
+U.Ma5i"
+iam_handwritten_forms_dataset,a05-000.png,llm_only,,1.5993368999916129,"Sentence Database
+A05-000
+
+THE next White Paper on defence, to be published in March, is likely to contain a five-year plan for the three Services. Its aim will be to produce superbly equipped, all-Regular forces of about 400,000 men. The three Services would be ""integrated"" to a greater extent than ever before.
+
+THE next White Paper on defence, to be published in March, is likely to contain a five-year plan for the three Services. Its aim will be to produce superbly equipped, all-Regular forces of about 400,000 men. The three Services would be ""integrated"" to a greater extent than ever before.
+
+Name:"
+iam_handwritten_forms_dataset,a05-000.png,paddleocr+llm,,0.85083939996548,"Sentence Database
+A05-000
+THE next White Paper on defence, to be published in March, is likely to contain a five-year plan for the three Services. Its aim will be to produce superbly equipped, all-Regular forces of about 400,000 men. The three Services would be ""integrated"" to a greater extent than ever before.
+THE next White Paper on defence, to be published in March, is likely to contain a five-year plan for the three Services. Its aim will be to produce superbly equipped, all-Regular forces of about 400,000 men. The three Services would be ""integrated"" to a greater extent than ever before.
+Name: U. Marsh"
+iam_handwritten_forms_dataset,a05-000.png,paddleocr+llm_reconciled,,0.8534768000245094,"Sentence Database
+A05-000
+THE next White Paper on defence, to be published in March, is likely to contain a five-year plan for the three Services. Its aim will be to produce superbly equipped, all-Regular forces of about 400,000 men. The three Services would be ""integrated"" to a greater extent than ever before.
+THE next White Paper on defence, to be published in March, is likely to contain a five-year plan for the three Services. Its aim will be to produce superbly equipped, all-Regular forces of about 400,000 men. The three Services would be ""integrated"" to a greater extent than ever before.
+Name: U. Marsh"
+iam_handwritten_forms_dataset,a05-013.png,paddleocr,0.7887835825483004,1.2251728999544866,"Sentence Database
+A05-013
+The scheme will be subject to Cabinet approval. Mr. Watkinson remains convinced
+that the policy initiated in 1957, in Mr. Sandys's time as Minister of Defence, is still
+correct. This was to return to the tradition of all-Regular voluntary forces, with the
+last National Serviceman out of uniform by the end of 1962.
+e
+wiu suCt lo Cabiueh
+ar p*oUal.
+M. Watwu
+Cou
+~7
+poLi cuy wui haheclw
+Leni bes
+hacu`hu of au_ Requlcv
+AMtmmon
+1 comf
+hm yy?m
+laot
+mm Y
+S&Jui cx
+Z7bY fo
+Name:
+U. Mah"
+iam_handwritten_forms_dataset,a05-013.png,llm_only,,1.6380851999856532,"Sentence Database
+A05-013
+
+The scheme will be subject to Cabinet approval. Mr. Watkinson remains convinced that the policy initiated in 1957, in Mr. Sandys's time as Minister of Defence, is still correct. This was to return to the tradition of all-Regulerv voluntary forces, with the last National Serviceman out of uniform by the end of 1962.
+
+The scheme will subject to Cabinet approval. Mr. Watkinson remains convinced that the policy initiated in 1957, in Mr. Sandys's time as Minister of Defence, is still correct. This was to return to the tradition of all-Regulerv voluntary forces, with the last National Serviceman out of uniform by the end of 1962.
+
+Name:"
+iam_handwritten_forms_dataset,a05-013.png,paddleocr+llm,,0.8873977999901399,"Sentence Database
+A05-013
+The scheme will be subject to Cabinet approval. Mr. Watkinson remains convinced
+that the policy initiated in 1957, in Mr. Sandys's time as Minister of Defence, is still
+correct. This was to return to the tradition of all-Regular voluntary forces, with the
+last National Serviceman out of uniform by the end of 1962.
+The scheme will be subject to Cabinet approval. Mr. Watkinson remains convinced that the policy initiated in 1957, in Mr. Sandys's time as Minister of Defence, is still correct. This was to return to the tradition of all-Regular voluntary forces, with the last National Serviceman out of uniform by the end of 1962.
+Name: U. Mah"
+iam_handwritten_forms_dataset,a05-013.png,paddleocr+llm_reconciled,,0.9151839999831282,"Sentence Database
+A05-013
+The scheme will be subject to Cabinet approval. Mr. Watkinson remains convinced that the policy initiated in 1957, in Mr. Sandys's time as Minister of Defence, is still correct. This was to return to the tradition of all-Regulerv voluntary forces, with the last National Serviceman out of uniform by the end of 1962.
+The scheme will subject to Cabinet approval. Mr. Watkinson remains convinced that the policy initiated in 1957, in Mr. Sandys's time as Minister of Defence, is still correct. This was to return to the tradition of all-Regulerv voluntary forces, with the last National Serviceman out of uniform by the end of 1962.
+Name: U. Mah"
+iam_handwritten_forms_dataset,a05-017.png,paddleocr,0.753364269222532,1.336477599979844,"Sentence Database
+A05-017
+The Minister regards the recent trend of recruiting figures as encouraging. He is.
+confident the aim can be achieved. While the possibility of an eventual return to
+National Service in some form cannot be entirely discounted, he does not agree that
+the point has been reached where this need even be considered. If National Service is
+ever resorted to, engagement would probably have to be for three years..
+loroyYo ar
+ccuH cet
+ca ee achevecl.
+We ponibiuhy of cu
+hMm Iw~oa7
+mmrm6Y Op
+Seoi ce: u
+mo c
+fcvw
+c awuot
+be  cuhewy
+Yo0p~m1yoamJcy
+-owbo ron
+y~d xm
+uao loeeu
+w uer
+ccusiceed . If
+wcu\c ovecb Ly
+uaoe 1o 6e fw
+Name:
+U.Mcui"
+iam_handwritten_forms_dataset,a05-017.png,llm_only,,1.641970600001514,"Sentence Database
+A05-017
+
+The Minister regards the recent trend of recruiting figures as encouraging. He is confident the aim can be achieved. While the possibility of an eventual return to National Service in some form cannot be entirely discounted, he does not agree that the point has been reached where this need even be considered. If National Service is ever resorted to, engagement would probably have to be for three years.
+
+The Minister regards the recent trend of recruiting figures as encouraging. He is confident the aim can be achieved. While the possibility of an eventual return to National Service in some form cannot be entirely discounted, he does not agree that the point has been reached where this need even be considered. If National Service is ever resorted to, engagement would probably have to be for three years.
+
+Name:"
+iam_handwritten_forms_dataset,a05-017.png,paddleocr+llm,,0.6055293999961577,"Sentence Database
+A05-017
+The Minister regards the recent trend of recruiting figures as encouraging. He is confident the aim can be achieved. While the possibility of an eventual return to National Service in some form cannot be entirely discounted, he does not agree that the point has been reached where this need even be considered. If National Service is ever resorted to, engagement would probably have to be for three years.
+Name: U. Mcui"
+iam_handwritten_forms_dataset,a05-017.png,paddleocr+llm_reconciled,,0.581861500046216,"The Minister regards the recent trend of recruiting figures as encouraging. He is confident the aim can be achieved. While the possibility of an eventual return to National Service in some form cannot be entirely discounted, he does not agree that the point has been reached where this need even be considered. If National Service is ever resorted to, engagement would probably have to be for three years.
+
+Name: U. Mcui"
+iam_handwritten_forms_dataset,a05-022.png,paddleocr,0.7670985987553229,1.181086599943228,"Sentence Database
+A05-022
+It is thought this would be the minimum necessary for the extended training modern
+arms require and to enable each man to serve at least a year overseas. There is no
+truth in suggestions that Mr. Watkinson is at odds with the Service chiefs over the.
+decision to dispense with National Service, or over any other aspect of defence policy.
+4 i
+LWs
+8 Ymmm
+1 w
+Mw oy
+du sq aw
+r~8ConL
+on
+M.
+mmm
+uaoddowi
+Seoi cuet ooe
+crci die
+-ge wecm
+m!m
+Nauicual
+Srouice,
+cefuce policy.
+Name:
+U. M aui"
+iam_handwritten_forms_dataset,a05-022.png,llm_only,,1.632348099956289,"Sentence Database
+A05-022
+
+It is thought this would be the minimum necessary for the extended training modern
+arms require and to enable each man to serve at least a year overseas. There is no
+truth in suggestions that Mr. Watkinson is at odds with the Service chiefs over the
+decision to dispense with National Service, or over any other aspect of defence policy.
+
+It is thought this would be the minimum necessary for the extended training modern
+arms require and to enable each man to serve at least a year overseas. There is
+no truth in suggestions that Mr. Watkinson is at odds with the Service chiefs over
+the decision to dispense with National Service, or over any other aspect of
+defence policy.
+
+Name:
+M. Mari"
+iam_handwritten_forms_dataset,a05-022.png,paddleocr+llm,,0.579249800008256,"Sentence Database
+A05-022
+It is thought this would be the minimum necessary for the extended training modern
+arms require and to enable each man to serve at least a year overseas. There is no
+truth in suggestions that Mr. Watkinson is at odds with the Service chiefs over the.
+decision to dispense with National Service, or over any other aspect of defence policy.
+Name:
+U. M aui"
+iam_handwritten_forms_dataset,a05-022.png,paddleocr+llm_reconciled,,0.5835652999812737,"Sentence Database
+A05-022
+It is thought this would be the minimum necessary for the extended training modern
+arms require and to enable each man to serve at least a year overseas. There is no
+truth in suggestions that Mr. Watkinson is at odds with the Service chiefs over the
+decision to dispense with National Service, or over any other aspect of defence policy.
+Name:
+M. Mari"
+iam_handwritten_forms_dataset,a05-025.png,paddleocr,0.756906322530798,1.2223681000177749,"Sentence Database
+A05-025
+Criticisms about Army manpower appear to have come mainly from retired officers.
+who have held high positions but are out of touch with the existing situation. Mr.
+Watkinson has had the utmost support from the C.I.G.S., Field-Marshal Sir Francis
+Festing, who believes completely in the principle of an all-Regular army. Gen. Sir
+Richard Hull, who is to succeed Sir Francis, is equally convinced Mr. Watkinson is
+right.
+Chlicisus
+Sooodmmm
+M~ddd r
+oAbm Oy
+CC
+Acw ueKed oRhceS
+w ho
+-dQDm
+pesotr
+posilicus Owl
+ae ct of loucu
+wih Lw ctiohug sihuclicu
+M. Wah wi
+hao
+hac\ kWR wfu0st JuprCvt
+Fcur
+C.i.g.s.,
+Fieic\ - Movsha1 Sj
+om
+BrLiQUrs Cc puhq wy
+au-Regulw
+m5~
+GR
+Se
+Mmnbo
+ccuoiuc Mr.
+n`sW\
+Name:
+U. Mcwli"
+iam_handwritten_forms_dataset,a05-025.png,llm_only,,1.761187600030098,"Sentence Database
+A05-025
+
+Criticisms about Army manpower appear to have come mainly from retired officers who have held high positions but are out of touch with the existing situation. Mr. Watkinson has had the utmost support from the C.I.G.S., Field Marshal Sir Francis Festing, who believes completely in the principle of an all-regular army. Gen. Sir Richard Hull, who is to succeed Sir Francis, is equally convinced Mr. Watkinson is right.
+
+Criticisms about Army manpower appear to have come mainly from retired officers who have held high positions but are out of touch with the existing situation. Mr. Watkinson has had the utmost support from the C.I.G.S., Field Marshal Sir Francis Festing, who believes completely in the principle of an all-regular army. Gen. Sir Richard Hull, who is to succeed Sir Francis, is equally convinced Mr. Watkinson is right.
+
+Name:
+U. Marsh"
+iam_handwritten_forms_dataset,a05-025.png,paddleocr+llm,,0.9795691999606788,"Sentence Database
+A05-025
+Criticisms about Army manpower appear to have come mainly from retired officers who have held high positions but are out of touch with the existing situation. Mr. Watkinson has had the utmost support from the C.I.G.S., Field Marshal Sir Francis Festing, who believes completely in the principle of an all-Regular army. Gen. Sir Richard Hull, who is to succeed Sir Francis, is equally convinced Mr. Watkinson is right.
+Criticisms about Army manpower appear to have come mainly from retired officers who have held high positions but are out of touch with the existing situation. Mr. Watkinson has had the utmost support from the C.I.G.S., Field Marshal Sir Francis Festing, who believes completely in the principle of an all-Regular army. Gen. Sir Richard Hull, who is to succeed Sir Francis, is equally convinced Mr. Watkinson is right.
+Name:
+U. McAlli"
+iam_handwritten_forms_dataset,a05-025.png,paddleocr+llm_reconciled,,0.6371266000205651,"Criticisms about Army manpower appear to have come mainly from retired officers who have held high positions but are out of touch with the existing situation. Mr. Watkinson has had the utmost support from the C.I.G.S., Field Marshal Sir Francis Festing, who believes completely in the principle of an all-regular army. Gen. Sir Richard Hull, who is to succeed Sir Francis, is equally convinced Mr. Watkinson is right.
+
+Name:
+U. Marsh"
+iam_handwritten_forms_dataset,a05-029.png,paddleocr,0.7314654753125948,1.1232215000200085,"Sentence Database
+A05-029
+Sir Francis is to hand over to Sir Richard as from Nov. 1. The hand-over, due in
+September, was delayed because of the Berlin crisis. Mr. Watkinson and his advisers
+felt the change would be unwise at a moment when attention had to be concentrated
+on possible need for important military operations. For this reason Sir Francis stayed
+on, and sacrificed his leave.
+Nowcir.
+Pmm 0y 4.
+Frouu
+1_Sooo~pmn -L 'r 'OQY
+Sqphe~Ie5, wcrs
+8my tO 8m5d0
+Bew criais, Mr.
+mrM
+~o8mMf
+Yo mM
+lR wwiaa ck c
+mM g8mC
+aWheuhcu Lact lo Be
+cou couwakeol
+Ou pOoaiQU uI qcfcv ipoAcw
+m a t
+Su
+taucio sl cyRol cu,
+sahis sacv`Ficeo
+Le c or
+Name:
+U.ncuui"
+iam_handwritten_forms_dataset,a05-029.png,llm_only,,1.6416744000161998,"Sentence Database
+A05-029
+
+Sir Francis is to hand over to Sir Richard as from Nov. 1. The hand-over, due in September, was delayed because of the Berlin crisis. Mr. Watkinson and his advisers felt the change would be unwise at a moment when attention had to be concentrated on possible need for important military operations. For this reason Sir Francis stayed on, and sacrificed his leave.
+
+Sir Francis is to hand over to Sir Richard as from Nov. 1. The hand-over, due in September, was delayed because of the Berlin crisis. Mr. Watkinson and his advisers felt the change would be unwise at a moment when attention had to be concentrated on possible need for important military operations. For this reason Sir Francis stayed on, and sacrificed his leave.
+
+Name: H. Hani"
+iam_handwritten_forms_dataset,a05-029.png,paddleocr+llm,,1.181108899996616,"Sentence Database
+A05-029
+Sir Francis is to hand over to Sir Richard as from Nov. 1. The hand-over, due in
+September, was delayed because of the Berlin crisis. Mr. Watkinson and his advisers
+felt the change would be unwise at a moment when attention had to be concentrated
+on possible need for important military operations. For this reason Sir Francis stayed
+on, and sacrificed his leave.
+Nowcir.
+Pmm 0y 4.
+Frouu
+1_Sooo~pmn -L 'r 'OQY
+Sqphe~Ie5, wcrs
+8my tO 8m5d0
+Bew criais, Mr.
+mrM
+~o8mMf
+Yo mM
+lR wwiaa ck c
+mM g8mC
+aWheuhcu Lact lo Be
+cou couwakeol
+Ou pOoaiQU uI qcfcv ipoAcw
+m a t
+Su
+taucio sl cyRol cu,
+sahis sacv`Ficeo
+Le c or
+Name:
+U.Ncuui"
+iam_handwritten_forms_dataset,a05-029.png,paddleocr+llm_reconciled,,0.8783776999916881,"Sir Francis is to hand over to Sir Richard as from Nov. 1. The hand-over, due in September, was delayed because of the Berlin crisis. Mr. Watkinson and his advisers felt the change would be unwise at a moment when attention had to be concentrated on possible need for important military operations. For this reason Sir Francis stayed on, and sacrificed his leave.
+
+Sir Francis is to hand over to Sir Richard as from Nov. 1. The hand-over, due in September, was delayed because of the Berlin crisis. Mr. Watkinson and his advisers felt the change would be unwise at a moment when attention had to be concentrated on possible need for important military operations. For this reason Sir Francis stayed on, and sacrificed his leave.
+
+Name: H. Hani"
+iam_handwritten_forms_dataset,a05-039.png,paddleocr,0.7983443393157079,1.16302119998727,"Sentence Database
+A05-039
+There was a computed 8.4 per cent. swing towards the Nationalist party of Dr.
+Verwoerd, the Prime Minister. This implies the disappearance of the Progressive
+party from the House. Early results in yesterday's general election showed Nationalists
+being returned in their strongholds, like Bloemfontein and the Transvaal, with slightly
+increased majorities. In the Cape, the veteran United Party politician, Mr. Harry
+Lawrence, standing as a Progressive, was defeated in his constituency, Salt River, by
+the United party candidate, Mr. H. M. Timoney.
+Ter
+dowwds Lwe Naucualish pcvhy of Dr. Vewoercl,
+We ?nue Tii ae5.Tiio uuplieo hue
+-y po
+Proquemnvr pc~hy
+fer
+MpCpoh - cYmos.M3
+9eo eRcHw showR Nwuwuaustsbe.
+ehecti
+Ae5 swcuq4oloLs,LweBloeu
+wajcri he5 :
+w Le Cape, hue.
+v eLea
+Pv0queosi uC,
+w co
+Name:
+U.Mcwri"
+iam_handwritten_forms_dataset,a05-039.png,llm_only,,1.9574689000146464,"Sentence Database
+A05-039
+
+There was a computed 8.4 per cent. swing towards the Nationalist party of Dr. Verwoerd, the Prime Minister. This implies the disappearance of the Progressive party from the House. Early results in yesterday's general election showed Nationalists being returned in their strongholds, like Bloemfontein and the Transvaal, with slightly increased majorities. In the Cape, the veteran United Party politician, Mr. Harry Lawrence, standing as a Progressive, was defeated in his constituency, Salt River, by the United party candidate, Mr. H. M. Timoney.
+
+There was a computed 8.4 per cent. swing towards the Nationalists party of Dr. Verwoerd, the Prime Minister. This implies the disappearance of the Progressive party from the House. Early results in yesterday's general election showed Nationalists being returned in their strongholds, like Bloemfontein and the Transvaal, with slightly increased majorities. In the Cape, the veteran United Party politician, Mr. Harry Lawrence, standing as a Progressive, was defeated in his constituency, Salt River, by the United party candidate, Mr. H. M. Timoney.
+
+Name:"
+iam_handwritten_forms_dataset,a05-039.png,paddleocr+llm,,1.1978845000267029,"Sentence Database
+A05-039
+There was a computed 8.4 per cent. swing towards the Nationalist party of Dr. Verwoerd, the Prime Minister. This implies the disappearance of the Progressive party from the House. Early results in yesterday's general election showed Nationalists being returned in their strongholds, like Bloemfontein and the Transvaal, with slightly increased majorities. In the Cape, the veteran United Party politician, Mr. Harry Lawrence, standing as a Progressive, was defeated in his constituency, Salt River, by the United party candidate, Mr. H. M. Timoney.
+There was a computed 8.4 per cent. swing towards the Nationalist party of Dr. Verwoerd, the Prime Minister. This implies the disappearance of the Progressive party from the House. Early results in yesterday's general election showed Nationalists being returned in their strongholds, like Bloemfontein and the Transvaal, with slightly increased majorities. In the Cape, the veteran United Party politician, Mr. Harry Lawrence, standing as a Progressive, was defeated in his constituency, Salt River, by the United party candidate, Mr. H. M. Timoney."
+iam_handwritten_forms_dataset,a05-039.png,paddleocr+llm_reconciled,,1.2325443000299856,"Sentence Database
+A05-039
+
+There was a computed 8.4 per cent. swing towards the Nationalist party of Dr. Verwoerd, the Prime Minister. This implies the disappearance of the Progressive party from the House. Early results in yesterday's general election showed Nationalists being returned in their strongholds, like Bloemfontein and the Transvaal, with slightly increased majorities. In the Cape, the veteran United Party politician, Mr. Harry Lawrence, standing as a Progressive, was defeated in his constituency, Salt River, by the United party candidate, Mr. H. M. Timoney.
+
+There was a computed 8.4 per cent. swing towards the Nationalists party of Dr. Verwoerd, the Prime Minister. This implies the disappearance of the Progressive party from the House. Early results in yesterday's general election showed Nationalists being returned in their strongholds, like Bloemfontein and the Transvaal, with slightly increased majorities. In the Cape, the veteran United Party politician, Mr. Harry Lawrence, standing as a Progressive, was defeated in his constituency, Salt River, by the United party candidate, Mr. H. M. Timoney.
+
+Name: U. Mari"
+iam_handwritten_forms_dataset,a05-044.png,paddleocr,0.8322820040312681,1.174408900027629,"Sentence Database
+A05-044
+The defeat of the leader of the Progressive party, Dr. Steytler, in Port Elizabeth South,
+announced immediately afterwards by the United party candidate, Mr. Plewman, left
+the Progressives deprived of both their chief figures. Dr. Verwoerd and the Leader of
+the Opposition, Sir de Villiers Graaff, have been returned unopposed. The contests
+were for 86 seats as 70 Nationalists and 20 United party candidates are unopposed.
+TWe eLefeat of khe leace of hhe
+pchy,Dr. SLey+W, iAar
+Eui oaeehu Sou,
+of eohu lue cWef figues.Dr. Uwwoerc cuc
+He LadQ5 of
+5Son:O
+Graatf.
+haur OqeunehCol w0ppcaeo1
+Te ccweswrr
+fcr 86 aQw ao 7O
+Nalicuciohs wct
+2O LiLecL pcty
+c ou cli
+Name:
+U.Mcuri"
+iam_handwritten_forms_dataset,a05-044.png,llm_only,,1.823163699998986,"Sentence Database
+A05-044
+
+The defeat of the leader of the Progressive party, Dr. Steytler, in Port Elizabeth South, announced immediately afterwards by the United party candidate, Mr. Plewman, left the Progressives deprived of both their chief figures. Dr. Verwoerd and the Leader of the Opposition, Sir de Villiers Graaff, have been returned unopposed. The contests were for 86 seats as 70 Nationalists and 20 United party candidates are unopposed.
+
+The defeat of the leader of the Progressive party, Dr. Steytler, in Port Elizabeth South, announced immediately afterwards by the United party candidate, Mr. Plewman, left the Progressives deprived of both their chief figures. Dr. Verwoerd and the Leader of the Opposition, Sir de Villiers Graaff, have been returned unopposed. The contests were for 86 seats as 70 Nationalists and 20 United party candidates are unopposed.
+
+Name:"
+iam_handwritten_forms_dataset,a05-044.png,paddleocr+llm,,1.1138435999746434,"Sentence Database
+A05-044
+The defeat of the leader of the Progressive party, Dr. Steytler, in Port Elizabeth South,
+announced immediately afterwards by the United party candidate, Mr. Plewman, left
+the Progressives deprived of both their chief figures. Dr. Verwoerd and the Leader of
+the Opposition, Sir de Villiers Graaff, have been returned unopposed. The contests
+were for 86 seats as 70 Nationalists and 20 United party candidates are unopposed.
+The defeat of the leader of the
+Progressive party, Dr. Steytler, in Port
+Elizabeth South, announced immediately
+afterwards by the United party candidate,
+Mr. Plewman, left the Progressives deprived
+of both their chief figures. Dr. Verwoerd and
+the leader of the Opposition, Sir de
+Villiers Graaff, have been returned unopposed.
+The contests were for 86 seats as 70
+Nationalists and 20 United party candidates are unopposed.
+Name:
+U. Muri"
+iam_handwritten_forms_dataset,a05-044.png,paddleocr+llm_reconciled,,1.3196942000067793,"Sentence Database
+A05-044
+The defeat of the leader of the Progressive party, Dr. Steytler, in Port Elizabeth South, announced immediately afterwards by the United party candidate, Mr. Plewman, left the Progressives deprived of both their chief figures. Dr. Verwoerd and the Leader of the Opposition, Sir de Villiers Graaff, have been returned unopposed. The contests were for 86 seats as 70 Nationalists and 20 United party candidates are unopposed.
+The defeat of the leader of the Progressive party, Dr. Steytler, in Port Elizabeth South, announced immediately afterwards by the United party candidate, Mr. Plewman, left the Progressives deprived of both their chief figures. Dr. Verwoerd and the Leader of the Opposition, Sir de Villiers Graaff, have been returned unopposed. The contests were for 86 seats as 70 Nationalists and 20 United party candidates are unopposed.
+Name: U. Muri"
+iam_handwritten_forms_dataset,a05-048.png,paddleocr,0.7606744885444641,1.2326413000118919,"Sentence Database
+A05-048
+Long before polling closed at 8 p.m. it was evident that voters were bored by the.
+Government's frequent appeals to the electorate. The election was the fourth in four
+years. In most constituencies it may go down as the most apathetic in the country's
+history. THE Prime Minister disclosed in the Commons last night that he had con-
+sidered early in the Parliamentary recess whether to mobilise reserves necessary to
+bring the British Army of the Rhine on to a war footing.
+Lous
+Qefue poWing clcsed af & p.w. it wa
+Ywy
+uoQs wQr 5oxd 5y
+y~nnoy cYmn vSa0y
+T eucliu
+m mmf
+c8A Mmf
+om mp8Wperp SYry ?muL 3hL
+Cc
+Ict ngWtfualwe
+-t
+TO
+m0biLiae uRaQUxo
+bms
+Name:
+u.Mcwi"
+iam_handwritten_forms_dataset,a05-048.png,llm_only,,1.820016100013163,"Sentence Database
+A05-048
+
+Long before polling closed at 8 p.m. it was evident that voters were bored by the Government's frequent appeals to the electorate. The election was the fourth in four years. In most constituencies it may go down as the most apathetic in the country's history. The Prime Minister disclosed in the Commons last night that he had considered early in the Parliamentary recess whether to mobilise reserves necessary to bring the British Army of the Rhine on to a war footing.
+
+Long before polling closed at 8 p.m. it was evident that voters were bored by the Government's frequent appeals to the electorate. The election was the fourth in four years. In most constituencies it may go down as the most apathetic in the country's history. The Prime Minister disclosed in the Commons last night that he had considered early in the Parliamentary recess whether to mobilise reserves necessary to bring the British Army of the Rhine on to a war footing.
+
+Name:
+U. Manci"
+iam_handwritten_forms_dataset,a05-048.png,paddleocr+llm,,1.0845427999738604,"Sentence Database
+A05-048
+Long before polling closed at 8 p.m. it was evident that voters were bored by the
+Government's frequent appeals to the electorate. The election was the fourth in four
+years. In most constituencies it may go down as the most apathetic in the country's
+history. THE Prime Minister disclosed in the Commons last night that he had con-
+sidered early in the Parliamentary recess whether to mobilise reserves necessary to
+bring the British Army of the Rhine on to a war footing.
+Long before polling closed at 8 p.m. it was evident that voters were bored by the
+Government's frequent appeals to the electorate.
+The election was the fourth in four years.
+In most constituencies it may go down as
+the most apathetic in the country's history.
+THE Prime Minister disclosed in the Commons
+last night that he had considered early
+in the Parliamentary recess whether to
+mobilise reserves necessary to bring the
+British Army of the Rhine on to a war footing.
+Name:
+U. Mcnici"
+iam_handwritten_forms_dataset,a05-048.png,paddleocr+llm_reconciled,,1.0599334000144154,"Sentence Database
+A05-048
+Long before polling closed at 8 p.m. it was evident that voters were bored by the Government's frequent appeals to the electorate. The election was the fourth in four years. In most constituencies it may go down as the most apathetic in the country's history. The Prime Minister disclosed in the Commons last night that he had considered early in the Parliamentary recess whether to mobilise reserves necessary to bring the British Army of the Rhine on to a war footing.
+Long before polling closed at 8 p.m. it was evident that voters were bored by the Government's frequent appeals to the electorate. The election was the fourth in four years. In most constituencies it may go down as the most apathetic in the country's history. The Prime Minister disclosed in the Commons last night that he had considered early in the Parliamentary recess whether to mobilise reserves necessary to bring the British Army of the Rhine on to a war footing.
+Name:
+U. Manci"
+iam_handwritten_forms_dataset,a05-053.png,paddleocr,0.7416091909011205,1.2405573999858461,"Sentence Database
+A05-053
+He decided that it would be a great error to do so and to recall Parliament. But.
+there would be no hesitation in mobilising if a further deterioration in the situation
+warranted such a step. It would have to be accompanied by other measures of a
+military, economic and political kind. Mr. Macmillan, who was winding up the foreign.
+affairs debate, said the Government could not be party to accepting as a matter of
+principle the imposed division of Germany..
+he ceciaRc\ kuWft uXw\c\ 5e a qnIWt ervcr
+to do ?o Quca1o u&caU
+M&YmnmE
+f a flues-
+b YY3me
+'Joy
+Ymm t1
+LaoL 1o OQ
+ACCOM
+Somyo
+Yw 5 mw3D
+couucal wia.
+:M
+M ac
+wa wiucins up Le
+forriou
+alan
+YMmw8no9
+Y imo0
+Yom
+G9 pcuhy tc accepWS
+cs a waWQ of
+rmuap Le Te
+CORC
+duiuioic of
+mm 9
+Name:
+U.U cwhi"
+iam_handwritten_forms_dataset,a05-053.png,llm_only,,1.4090095999999903,"Sentence Database
+A05-053
+
+He decided that it would be a great error to do so and to recall Parliament. But there would be no hesitation in mobilising if a further deterioration in the situation warranted such a step. It would have to be accompanied by other measures of a military, economic and political kind. Mr. Macmillan, who was winding up the foreign affairs debate, said the Government could not be party to accepting as a matter of principle the imposed division of Germany.
+
+Name:
+H. Hare"
+iam_handwritten_forms_dataset,a05-053.png,paddleocr+llm,,1.0406968999886885,"Sentence Database
+A05-053
+He decided that it would be a great error to do so and to recall Parliament. But there would be no hesitation in mobilising if a further deterioration in the situation warranted such a step. It would have to be accompanied by other measures of a military, economic and political kind. Mr. Macmillan, who was winding up the foreign affairs debate, said the Government could not be party to accepting as a matter of principle the imposed division of Germany.
+He decided that it would be a great error to do so and to recall Parliament. But there would be no hesitation in mobilising if a further deterioration in the situation warranted such a step. It would have to be accompanied by other measures of a military, economic and political kind. Mr. Macmillan, who was winding up the foreign affairs debate, said the Government could not be party to accepting as a matter of principle the imposed division of Germany.
+Name: U. Hari"
+iam_handwritten_forms_dataset,a05-053.png,paddleocr+llm_reconciled,,0.6582381000043824,"He decided that it would be a great error to do so and to recall Parliament. But there would be no hesitation in mobilising if a further deterioration in the situation warranted such a step. It would have to be accompanied by other measures of a military, economic and political kind. Mr. Macmillan, who was winding up the foreign affairs debate, said the Government could not be party to accepting as a matter of principle the imposed division of Germany.
+Name:
+H. Hare"
+iam_handwritten_forms_dataset,a05-058.png,paddleocr,0.7549698867581107,1.148053000040818,"Sentence Database
+A05-058
+""We must not be rattled into surrender, but we must not - and I am not - be afraid.
+of negotiation. Mr. Godber, Minister of State, Foreign Office, said earlier that the
+Government had asked the Medical Research Council to reassess the fall-out position
+in view of the Russian tests. The Council's findings would be made public..
+WQ ust uol ee xaUQol ulc swnece5
+GwF we wwot uOK -
+Icu uat -
+ajtraucl of wegohwiw.
+M.
+GocQQ5
+NiizR5 of Shate,Tcrrigu
+M w0O9
+on
+et.
+Caucil'?
+Aiaig wcule! ba
+aOL
+Sn md
+Name:
+U. Mai"
+iam_handwritten_forms_dataset,a05-058.png,llm_only,,1.6197549999924377,"Sentence Database
+A05-058
+
+""We must not be rattled into surrender, but we must not - and I am not - be afraid of negotiation."" Mr. Godber, Minister of State, Foreign Office, said earlier that the Government had asked the Medical Research Council to reassess the fallout position in view of the Russian tests. The Council's findings would be made public.
+
+""We must not be rattled into surrender, but we must not - and I am not - be afraid of negotiation."" Mr. Godber, Minister of State, Foreign Office, said earlier that the Government had asked the Medical Research Council to reassess the fallout position in view of the Russian tests. The Council's findings would be made public.
+
+Name: M. Martin"
+iam_handwritten_forms_dataset,a05-058.png,paddleocr+llm,,0.8715848000138067,"Sentence Database
+A05-058
+""We must not be rattled into surrender, but we must not - and I am not - be afraid of negotiation."" Mr. Godber, Minister of State, Foreign Office, said earlier that the Government had asked the Medical Research Council to reassess the fall-out position in view of the Russian tests. The Council's findings would be made public.
+""We must not be rattled into surrender, but we must not - and I am not - be afraid of negotiation."" Mr. Godber, Minister of State, Foreign Office, said earlier that the Government had asked the Medical Research Council to reassess the fall-out position in view of the Russian tests. The Council's findings would be made public.
+Name: U. Mai"
+iam_handwritten_forms_dataset,a05-058.png,paddleocr+llm_reconciled,,0.8373867999762297,"""We must not be rattled into surrender, but we must not - and I am not - be afraid of negotiation."" Mr. Godber, Minister of State, Foreign Office, said earlier that the Government had asked the Medical Research Council to reassess the fall-out position in view of the Russian tests. The Council's findings would be made public.
+
+""We must not be rattled into surrender, but we must not - and I am not - be afraid of negotiation."" Mr. Godber, Minister of State, Foreign Office, said earlier that the Government had asked the Medical Research Council to reassess the fall-out position in view of the Russian tests. The Council's findings would be made public.
+
+Name: M. Martin"
+iam_handwritten_forms_dataset,a05-062.png,paddleocr,0.7715450134770624,1.1711948000011034,"Sentence Database
+A05-062
+With a vigour and authority which delighted old Parliamentary friends and foes alike,
+the Earl of Avon, the former Sir Anthony Eden, in his maiden speech in the House of
+Lords last night, gave a warning that appeasement over Berlin could only lead to war..
+To stand firm, he declared, was not to invite war, but the surest way to avert it..
+Wilu a uiqa wcl c1acrihy wWicu ouiqWkcl
+ob Rrlicueurcry
+Rieuds
+foes
+m nu
+YoP3
+Wooode
+of
+.Lovo,faoh
+wsW,
+Som68m6
+Ou rJ
+Be iccu\c\
+OuWy Lac\ lo wc5.
+To  .hcdl
+ms
+7Ym\3 0)0
+was uat lo uuile
+'sm
+my
+-ot
+Name:
+U. Mcuu"
+iam_handwritten_forms_dataset,a05-062.png,llm_only,,1.6737487000063993,"Sentence Database
+A05-062
+
+With a vigour and authority which delighted old Parliamentary friends and foes alike, the Earl of Avon, the former Sir Anthony Eden, in his maiden speech in the House of Lords last night, gave a warning that appeasement over Berlin could only lead to war. To stand firm, he declared, was not to invite war, but the surest way to avert it.
+
+With a vigour and authority which delighted old Parliamentary friends and foes alike, the Earl of Avon, the former Sir Anthony Eden, in his maiden speech in the House of Lords last night, gave a warning that appeasement over Berlin could only lead to war. To stand firm, he declared, was not to invite war, but the surest way to avert it.
+
+Name:"
+iam_handwritten_forms_dataset,a05-062.png,paddleocr+llm,,0.9345913999713957,"Sentence Database
+A05-062
+With a vigour and authority which delighted old Parliamentary friends and foes alike,
+the Earl of Avon, the former Sir Anthony Eden, in his maiden speech in the House of
+Lords last night, gave a warning that appeasement over Berlin could only lead to war.
+To stand firm, he declared, was not to invite war, but the surest way to avert it.
+With a vigour and authority which delighted old Parliamentary friends and foes alike,
+the Earl of Avon, the former Sir Anthony Eden, in his maiden speech in the House
+of Lords last night, gave a warning that appeasement over Berlin could only lead to war.
+To stand firm, he declared, was not to invite war, but the surest way to avert it.
+Name:
+U. Mculli"
+iam_handwritten_forms_dataset,a05-062.png,paddleocr+llm_reconciled,,0.5793463999871165,"With a vigour and authority which delighted old Parliamentary friends and foes alike, the Earl of Avon, the former Sir Anthony Eden, in his maiden speech in the House of Lords last night, gave a warning that appeasement over Berlin could only lead to war. To stand firm, he declared, was not to invite war, but the surest way to avert it."
+iam_handwritten_forms_dataset,a05-069.png,paddleocr,0.8002622580528259,1.0994418999762274,"Sentence Database
+A05-069
+It was the end of a rather curious speech in which Mr. Macmillan wound up the
+two-day debate on foreign affairs. He began in a low, almost chatty monotone, and
+his voice never rose to any accent of urgency. He passed in rapid review the United
+Nations Secretariat; nuclear tests; the canard about British interference with the
+United Nations in the Congo; Kuwait; and South-East Asia.
+4 wos Te eucl of lhe rahe
+Y sm
+mmMmm5dc
+M. Macuiucu
+yqmom
+ur
+twO- dcy dQD0Je cu fcveigu af1airs
+LRqcu i olcw , aWcst cuah-y ucwo
+of w qeucy.
+Leo+; he
+neyrg mgo
+sm mm
+Lui hea  Nauiw s
+-m
+Sowtu- Eat
+Mia
+Name:
+U.Mcuri"
+iam_handwritten_forms_dataset,a05-069.png,llm_only,,1.7354220999986865,"Sentence Database
+A05-069
+
+It was the end of a rather curious speech in which Mr. Macmillan wound up the two-day debate on foreign affairs. He began in a low, almost chatty monotone, and his voice never rose to any accent of urgency. He passed in rapid review the United Nations Secretariat; nuclear tests; the canard about British interference with the United Nations in the Congo; Kuwait; and South-East Asia.
+
+It was the end of the rather curious speech in which Mr. Macmillan wound up the two-day debate on foreign affairs. He began in a low, almost chatty monotone, and his voice never rose to any accent of urgency. He passed in rapid review the United Nations Secretariat; nuclear tests; the canard about British interference with the United Nations in the Congo; Kuwait; and South-East Asia.
+
+Name:
+W. Macmilli"
+iam_handwritten_forms_dataset,a05-069.png,paddleocr+llm,,1.0900516000110656,"Sentence Database
+A05-069
+It was the end of a rather curious speech in which Mr. Macmillan wound up the
+two-day debate on foreign affairs. He began in a low, almost chatty monotone, and
+his voice never rose to any accent of urgency. He passed in rapid review the United
+Nations Secretariat; nuclear tests; the canard about British interference with the
+United Nations in the Congo; Kuwait; and South-East Asia.
+It was the end of the rather curious
+speech in which Mr. Macmillan wound up
+the two-day debate on foreign affairs.
+He began in a low, almost chatty monotone,
+and his voice never rose to any
+accent of urgency. He passed in rapid
+reviews the United Nations Secretariat;
+nuclear tests; the canard about British
+interference with the United Nations
+in the Congo; Kuwait; and South-East
+Asia.
+Name:
+U. Macmillan"
+iam_handwritten_forms_dataset,a05-069.png,paddleocr+llm_reconciled,,0.9715161999920383,"It was the end of a rather curious speech in which Mr. Macmillan wound up the two-day debate on foreign affairs. He began in a low, almost chatty monotone, and his voice never rose to any accent of urgency. He passed in rapid review the United Nations Secretariat; nuclear tests; the canard about British interference with the United Nations in the Congo; Kuwait; and South-East Asia.
+
+It was the end of the rather curious speech in which Mr. Macmillan wound up the two-day debate on foreign affairs. He began in a low, almost chatty monotone, and his voice never rose to any accent of urgency. He passed in rapid review the United Nations Secretariat; nuclear tests; the canard about British interference with the United Nations in the Congo; Kuwait; and South-East Asia.
+
+Name:
+W. Macmilli"
+iam_handwritten_forms_dataset,a05-073.png,paddleocr,0.7743971439508291,1.1027859000023454,"Sentence Database
+A05-073
+He spent most of his short half-hour on Berlin. He deplored the possibility of some
+know what the Russians want."" But he was certain that they wanted to establish a
+final and irrevocable division of Germany. Britain could not be a party to an imposed
+division. But negotiation, as the debate had shown, could be undertaken on a variety
+of bases.
+He 3pewt wcst of wis shct yalf-ucw ou
+Bo
+dep|cvRcthe
+pCaoibiUi'hy od
+h scuic u alaWy
+LuOwwlatUe
+Nwoias wat.u But we wes
+ceslci puat Auey
+wcec 1o &1 abLi,h cr
+3n1au coula aok lr q pcLy lo cu u pcsee
+OU oiacm
+Bwl ueq0h`Qhcu
+as Te oLQOete haC
+cculol
+Rr woqtaue
+ou q OCWeKy
+of
+Name:
+U. Mcui"
+iam_handwritten_forms_dataset,a05-073.png,llm_only,,1.8349121999926865,"Sentence Database
+A05-073
+
+He spent most of his short half-hour on Berlin. He deplored the possibility of some ""new myth"" about betrayal of Germany by the Allies. ""We do not,"" he said, ""really know what the Russians want."" But he was certain that they wanted to establish a final and irrevocable division of Germany. Britain could not be a party to an imposed division. But negotiation, as the debate had shown, could be undertaken on a variety of bases.
+
+He spent most of his short half-hour on Berlin. He deplored the possibility of some ""new myth"" about betrayal of Germany by the Allies. ""We do not,"" he said, ""really know what the Russians want."" But he was certain that they wanted to establish a final and irrevocable division of Germany. Britain could not be a party to an imposed division. But negotiation, as the debate had shown, could be undertaken on a variety of bases.
+
+Name:
+U. Mori"
+iam_handwritten_forms_dataset,a05-073.png,paddleocr+llm,,1.1371207000338472,"Sentence Database
+A05-073
+He spent most of his short half-hour on Berlin. He deplored the possibility of some
+new myth"" about betrayal of Germany by the Allies. ""We do not,"" he said, ""really
+know what the Russians want."" But he was certain that they wanted to establish a
+final and irrevocable division of Germany. Britain could not be a party to an imposed
+division. But negotiation, as the debate had shown, could be undertaken on a variety
+of bases.
+He spent most of his short half-hour on
+Berlin. He deplored the possibility of
+some ""new myth"" about betrayal of Germany
+by the Allies. ""We do not,"" he said, ""really
+know what the Russians want."" But he was
+certain that they wanted to establish a
+final and irrevocable division of Germany.
+Britain could not be a party to an imposed
+division. But negotiation, as the debate had
+shown, could be undertaken on a variety
+of bases.
+Name:
+U. Mcui"
+iam_handwritten_forms_dataset,a05-073.png,paddleocr+llm_reconciled,,1.0622230000444688,"He spent most of his short half-hour on Berlin. He deplored the possibility of some ""new myth"" about betrayal of Germany by the Allies. ""We do not,"" he said, ""really know what the Russians want."" But he was certain that they wanted to establish a final and irrevocable division of Germany. Britain could not be a party to an imposed division. But negotiation, as the debate had shown, could be undertaken on a variety of bases.
+
+He spent most of his short half-hour on Berlin. He deplored the possibility of some ""new myth"" about betrayal of Germany by the Allies. ""We do not,"" he said, ""really know what the Russians want."" But he was certain that they wanted to establish a final and irrevocable division of Germany. Britain could not be a party to an imposed division. But negotiation, as the debate had shown, could be undertaken on a variety of bases.
+
+Name:
+U. Mori"
+iam_handwritten_forms_dataset,a05-080.png,paddleocr,0.7525425314903259,1.1344621000462212,"Sentence Database
+A05-080
+Mr. Macmillan explained that he had deliberately refrained during the summer from
+recalling Parliament or ordering mobilisation by proclamation, such as would be nec-
+essary to bring the British Army of the Rhine on to a fully active footing. That
+would have created a thoroughly undesirable atmosphere of panic. He thought that
+the situation was rather more hopeful.
+M. Macuiuau explcuue'cl Lucut h nqd oiber
+aleu uedrcunedl
+5n wmo
+somnc om
+ue ccwisPCLi cuet
+cr ordQug wobiu5aucu
+Ry pvoc lcwalieu
+Juc4
+or wcw\cl bq
+cu tc a fuuy achue fcoius. That
+wculol aurCvqaUeclq
+f4ov cw g huy wdQJ -
+of
+dYd
+Luc g wt
+Tuat
++hr sihucliou
+LO CLs
+soor
+fmm
+Infod on
+Name:
+u. Mcuui"
+iam_handwritten_forms_dataset,a05-080.png,llm_only,,1.6041894999798387,"Sentence Database
+A05-080
+
+Mr. Macmillan explained that he had deliberately refrained during the summer from recalling Parliament or ordering mobilisation by proclamation, such as would be necessary to bring the British Army of the Rhine on to a fully active footing. That would have created a thoroughly undesirable atmosphere of panic. He thought that the situation was rather more hopeful.
+
+Mr. Macmillan explained that he had deliberately refrained during the summer from recalling Parliament or ordering mobilisation by proclamation, such as would be necessary to bring the British Army of the Rhine on to a fully active footing. That would have created a thoroughly undesirable atmosphere of panic. He thought that the situation was rather more hopeful.
+
+Name:
+W. Mari"
+iam_handwritten_forms_dataset,a05-080.png,paddleocr+llm,,0.8740626000217162,"Sentence Database
+A05-080
+Mr. Macmillan explained that he had deliberately refrained during the summer from
+recalling Parliament or ordering mobilisation by proclamation, such as would be necessary to bring the British Army of the Rhine on to a fully active footing. That
+would have created a thoroughly undesirable atmosphere of panic. He thought that
+the situation was rather more hopeful.
+Mr. Macmillan explained that he had deliberately refrained during the summer from
+recalling Parliament or ordering mobilisation by proclamation, such as would be necessary to bring the British Army of the Rhine on to a fully active footing. That
+would have created a thoroughly undesirable atmosphere of panic. He thought that
+the situation was rather more hopeful.
+Name:
+M. Macmillan"
+iam_handwritten_forms_dataset,a05-080.png,paddleocr+llm_reconciled,,0.8642326999688521,"Sentence Database
+A05-080
+Mr. Macmillan explained that he had deliberately refrained during the summer from recalling Parliament or ordering mobilisation by proclamation, such as would be necessary to bring the British Army of the Rhine on to a fully active footing. That would have created a thoroughly undesirable atmosphere of panic. He thought that the situation was rather more hopeful.
+Mr. Macmillan explained that he had deliberately refrained during the summer from recalling Parliament or ordering mobilisation by proclamation, such as would be necessary to bring the British Army of the Rhine on to a fully active footing. That would have created a thoroughly undesirable atmosphere of panic. He thought that the situation was rather more hopeful.
+Name:
+W. Mari"
+iam_handwritten_forms_dataset,a05-084.png,paddleocr,0.7829589077404567,1.2301441000308841,"Sentence Database
+A05-084
+The Russians now realised its seriousness. The French doubts were more about pro-.
+cedure than about substance. The Prime Minister's attitude of studied calm brought
+down the temperature of the debate, which never at any time rose to fever pitch, to
+a remarkable degree of sub-normality. Throughout Mr. Macmillan's speech the Earl
+of Home, Foreign Secretary, was listening in the Peers' Gallery..
+Rusni curo
+tLu m
+o\owIF wrr
+abcut rlolcuce. The Nuiu Niiser'.
+oMhc of sHuoieol cauu
+Cvouueut olcwu h
+tewwpeauwr of hu clboke, wwicu ueue
+c oy Hwx vOe b feue pilc4,to a
+1gm3ry Fo
+fov ritu
+eor'
+G auesy.
+Name:
+U. Mculi"
+iam_handwritten_forms_dataset,a05-084.png,llm_only,,1.7278406000114046,"Sentence Database
+A05-084
+
+The Russians now realised its seriousness. The French doubts were more about procedure than about substance. The Prime Minister's attitude of studied calm brought down the temperature of the debate, which never at any time rose to fever pitch, to a remarkable degree of sub-normality. Throughout Mr. Macmillan's speech the Earl of Home, Foreign Secretary, was listening in the Peers' Gallery.
+
+The Russians now realised its seriousness. The French doubts were more about procedure than about substance. The Prime Minister's attitude of studied calm brought down the temperature of the debate, which never at any time rose to fever pitch, to a remarkable degree of sub-normality. Throughout Mr. Macmillan's speech the Earl of Home, Foreign Secretary, was listening in the Peers' Gallery.
+
+Name: W. Macmilli"
+iam_handwritten_forms_dataset,a05-084.png,paddleocr+llm,,1.0314333999995142,"Sentence Database
+A05-084
+The Russians now realised its seriousness. The French doubts were more about procedure than about substance. The Prime Minister's attitude of studied calm brought down the temperature of the debate, which never at any time rose to fever pitch, to a remarkable degree of sub-normality. Throughout Mr. Macmillan's speech the Earl of Home, Foreign Secretary, was listening in the Peers' Gallery.
+Rusni curo
+tLu m
+o\owIF wrr
+abcut rlolcuce. The Nuiu Niiser'.
+oMhc of sHuoieol cauu
+Cvouueut olcwu h
+tewwpeauwr of hu clboke, wwicu ueue
+c oy Hwx vOe b feuer pitch, to a
+1gm3ry Fo
+fov ritu
+eor'
+G auesy.
+Name:
+U. Mculi"
+iam_handwritten_forms_dataset,a05-084.png,paddleocr+llm_reconciled,,0.5938755999668501,"The Russians now realised its seriousness. The French doubts were more about procedure than about substance. The Prime Minister's attitude of studied calm brought down the temperature of the debate, which never at any time rose to fever pitch, to a remarkable degree of sub-normality. Throughout Mr. Macmillan's speech the Earl of Home, Foreign Secretary, was listening in the Peers' Gallery."
+iam_handwritten_forms_dataset,a05-089.png,paddleocr,0.7713745321546283,1.1047265999950469,"Sentence Database
+A05-089
+The early speakers in the debate each severely rated the speech of his predecessor.
+These strictures were all too well justified. We started with the plaintive wailings
+of Mr. Healey, ""Shadow"" Foreign Secretary, described by Mr. Godber, Minister of
+State, Foreign Office, as ""pedantic and obscure on Berlin, damaging and obscure on
+the Congo."" In turn, Mr. Godber was censured by Mr. Shinwell, former Labour
+Defence Minister, for having read the House an ill-prepared essay.
+deeaQeacr
+peUR5 WJ v0R01
+yo8dc
+of wio pneceRoCv
+TWege sHichues wwe ay Aoo weu jwhfed
+Wx ahcrhed wiKu Le pIcuu1iuQ w0iWf
+Mr. HeaUy, n Shadow "" feveigu SRcuelcy
+oocnhect by Nr. Goabe5 1 Aiuoe5 of
+m?~t'-yS
+Bew
+We
+Ccugo.
+W hru Nr.CodWrr ww
+Y7MewO
+by
+N. Suuweu, fcrues LaOour
+Pefeacx
+ucww g uRacl Lq
+Name:
+u.Mcuu"
+iam_handwritten_forms_dataset,a05-089.png,llm_only,,1.5095369999762625,"Sentence Database
+A05-089
+
+The early speakers in the debate each severely rated the speech of his predecessor. These strictures were all too well justified. We started with the plaintive wailings of Mr. Healey, ""Shadow"" Foreign Secretary, described by Mr. Godber, Minister of State, Foreign Office, as ""pedantic and obscure on Berlin, damaging and obscure on the Congo."" In turn, Mr. Godber was censured by Mr. Shinwell, former Labour Defence Minister, for having read the House an ill-prepared essay.
+
+Name: W. Manni"
+iam_handwritten_forms_dataset,a05-089.png,paddleocr+llm,,1.4095913000055589,"Sentence Database
+A05-089
+The early speakers in the debate each severely rated the speech of his predecessor.
+These strictures were all too well justified. We started with the plaintive wailings
+of Mr. Healey, ""Shadow"" Foreign Secretary, described by Mr. Godber, Minister of
+State, Foreign Office, as ""pedantic and obscure on Berlin, damaging and obscure on
+the Congo."" In turn, Mr. Godber was censured by Mr. Shinwell, former Labour
+Defence Minister, for having read the House an ill-prepared essay.
+deeaQeacr
+peUR5 WJ v0R01
+yo8dc
+of wio pneceRoCv
+TWege sHichues wwe ay Aoo weu jwhfed
+Wx ahcrhed wiKu Le pIcuu1iuQ w0iWf
+Mr. HeaUy, n Shadow "" feveigu SRcuelcy
+oocnhect by Nr. Goabe5 1 Aiuoe5 of
+m?~t'-yS
+Bew
+We
+Ccugo.
+W hru Nr.CodWrr ww
+Y7MewO
+by
+N. Suuweu, fcrues LaOour
+Pefeacx
+ucww g uRacl Lq
+Name:
+u.Mcuu"
+iam_handwritten_forms_dataset,a05-089.png,paddleocr+llm_reconciled,,0.7277008999953978,"The early speakers in the debate each severely rated the speech of his predecessor. These strictures were all too well justified. We started with the plaintive wailings of Mr. Healey, ""Shadow"" Foreign Secretary, described by Mr. Godber, Minister of State, Foreign Office, as ""pedantic and obscure on Berlin, damaging and obscure on the Congo."" In turn, Mr. Godber was censured by Mr. Shinwell, former Labour Defence Minister, for having read the House an ill-prepared essay.
+
+Name: W. Manni"
+iam_handwritten_forms_dataset,a05-094.png,paddleocr,0.8302567290223163,1.125597900012508,"Sentence Database
+A05-094
+The trouble about such debates is that they range too widely. They remind one of
+the Rugby match in ""Tom Brown's Schooldays,"" in which all the boys were welcome
+to take part, and only those who 'really meant business' removed their jackets. Not
+many metaphorical braces were visible in the early stages of to-night's debate. Mr.
+Healey had another tilt at the Prime Minister's golf-course Press conference, which
+he described as ""a display of flabby and fatuous complacency which takes us straight
+back to Neville Chamberlain.'
+succ cWas io kucu
+Le Rcuys w9r we\coue to
+po t ,
+Mm0Yr
+Hcre wp uneany wecwt
+we\apucnca\ bvaces w9r UioiRQ w hL8
+Ra4y 5Kaqea cf
+1omigwl`s eeQwt.N.
+heaey uaa cnohuo5 h1t al HeNYnue NuirW's
+8m mmm
+coCi hr cR
+cisrIcuy of fiaIQy auc
+Name:
+h.Mai"
+iam_handwritten_forms_dataset,a05-094.png,llm_only,,1.9526104999822564,"Sentence Database
+A05-094
+The trouble about such debates is that they range too widely. They remind one of the Rugby match in ""Tom Brown's Schooldays,"" in which all the boys were welcome to take part, and only those who ""really meant business"" removed their jackets. Not many metaphorical braces were visible in the early stages of to-night's debate. Mr. Healey had another tilt at the Prime Minister's golf-course Press conference, which he described as ""a display of flabby and fatuous complacency which takes us straight back to Neville Chamberlain.""
+The trouble about such debates is that they range too widely. They remind one of the Rugby match in ""Tom Brown's Schooldays,"" in which all the boys were welcome to take part, and only those who ""really meant business"" removed their jackets. Not many metaphorical braces were visible in the early stages of to-night's debate. Mr. Healey had another tilt at the Prime Minister's golf-course Press conference, which he described as ""a display of flabby and fatuous complacency which takes us straight back to Neville Chamberlain.""
+Name:
+H. Mari"
+iam_handwritten_forms_dataset,a05-094.png,paddleocr+llm,,1.2278446999844164,"Sentence Database
+A05-094
+The trouble about such debates is that they range too widely. They remind one of
+the Rugby match in ""Tom Brown's Schooldays,"" in which all the boys were welcome
+to take part, and only those who 'really meant business' removed their jackets. Not
+many metaphorical braces were visible in the early stages of to-night's debate. Mr.
+Healey had another tilt at the Prime Minister's golf-course Press conference, which
+he described as ""a display of flabby and fatuous complacency which takes us straight
+back to Neville Chamberlain.'
+The trouble about such debates is that they range too widely. They remind one of
+the Rugby match in ""Tom Brown's Schooldays,"" in which all the boys were welcome
+to take part, and only those who 'really meant business' removed their jackets. Not
+many metaphorical braces were visible in the early stages of to-night's debate. Mr.
+Healey had another tilt at the Prime Minister's golf-course Press conference, which
+he described as ""a display of flabby and fatuous complacency which takes us straight
+back to Neville Chamberlain.'
+Name:
+H. Mai"
+iam_handwritten_forms_dataset,a05-094.png,paddleocr+llm_reconciled,,0.7319747000001371,"The trouble about such debates is that they range too widely. They remind one of the Rugby match in ""Tom Brown's Schooldays,"" in which all the boys were welcome to take part, and only those who ""really meant business"" removed their jackets. Not many metaphorical braces were visible in the early stages of to-night's debate. Mr. Healey had another tilt at the Prime Minister's golf-course Press conference, which he described as ""a display of flabby and fatuous complacency which takes us straight back to Neville Chamberlain.""
+
+Name: H. Mari"
+iam_handwritten_forms_dataset,a05-099.png,paddleocr,0.7827551598134248,1.1564481999957934,"Sentence Database
+A05-099
+A reference to the reunification of Germany brought a bark of ""Start another war!""
+from Mr. Ellis Smith (Lab., Stoke on Trent S.). Then Mr. Healey launched out on.
+his pet theme of limitation of armaments in Europe. This could, he suggested, be
+linked with prohibition of the production of atomic weapons in any part of Europe..
+Inspection and control would be much easier to establish in these territories..
+A ue Rr co
+Row
+M. Ewir Suihu (Lab., Sloh auTnewt S.)
+A. healy laucheat cwl cu Wio pet.
+Lo
+of iuilaku of wugwewh u Ewope
+TWis culd, we 5uggeged, lr whcl wiw
+rvOW 5i 5e
+oy fo
+pvoouch'cu ofatowie
+modnom
+wuCLcsw 1e
+ony
+Teritorg
+Name:
+u. Ma"
+iam_handwritten_forms_dataset,a05-099.png,llm_only,,1.7218524000491016,"Sentence Database
+A05-099
+A reference to the reunification of Germany brought a bark of ""Start another war!"" from Mr. Ellis Smith (Lab., Stoke on Trent S.). Then Mr. Healey launched out on his pet theme of limitation of armaments in Europe. This could, he suggested, be linked with prohibition of the production of atomic weapons in any part of Europe. Inspection and control would be much easier to establish in these territories.
+A reference to the reunification of Germany brought a bark of ""Start another war!"" from Mr. Ellis Smith (Lab., Stoke on Trent S.). Then Mr. Healey launched out on his pet theme of limitation of armaments in Europe. This could, he suggested, be linked with prohibition of the production of atomic weapons in any part of Europe. Inspection and control would be much easier to establish in these territories.
+Name: U. Mari"
+iam_handwritten_forms_dataset,a05-099.png,paddleocr+llm,,0.9947999999858439,"Sentence Database
+A05-099
+A reference to the reunification of Germany brought a bark of ""Start another war!""
+from Mr. Ellis Smith (Lab., Stoke on Trent S.). Then Mr. Healey launched out on
+his pet theme of limitation of armaments in Europe. This could, he suggested, be
+linked with prohibition of the production of atomic weapons in any part of Europe.
+Inspection and control would be much easier to establish in these territories.
+A reference to the reunification of Germany brought a bark of ""Start another war!""
+from Mr. Ellis Smith (Lab., Stoke on Trent S.). Then Mr. Healey launched out on
+his pet theme of limitation of armaments in Europe. This could, he suggested, be
+linked with prohibition of the production of atomic weapons in any part of Europe.
+Inspection and control would be much easier to establish in these territories.
+Name:
+M. Mari"
+iam_handwritten_forms_dataset,a05-099.png,paddleocr+llm_reconciled,,0.9954834000091068,"Sentence Database
+A05-099
+A reference to the reunification of Germany brought a bark of ""Start another war!"" from Mr. Ellis Smith (Lab., Stoke on Trent S.). Then Mr. Healey launched out on his pet theme of limitation of armaments in Europe. This could, he suggested, be linked with prohibition of the production of atomic weapons in any part of Europe. Inspection and control would be much easier to establish in these territories.
+A reference to the reunification of Germany brought a bark of ""Start another war!"" from Mr. Ellis Smith (Lab., Stoke on Trent S.). Then Mr. Healey launched out on his pet theme of limitation of armaments in Europe. This could, he suggested, be linked with prohibition of the production of atomic weapons in any part of Europe. Inspection and control would be much easier to establish in these territories.
+
+Name: U. Mari"
+iam_handwritten_forms_dataset,a05-104.png,paddleocr,0.7332150890276983,1.1905619999743067,"Sentence Database
+A05-104
+Mr. Healey denounced the Government for using double standards. Ministers had
+rebuked the unaligned nations for not condemning the new Russian tests, but they
+themselves had no condemnation for events in Angola or Algeria. It was not for the
+Government, said Mr. Healey, to take up moral attitudes, ""especially when the temple
+of their religion is the bingo-parlour.""
+\P0 rm3w 8P
+MmnnO9
+c\ouQ oeuclovds.
+POy csV rmy
+nR Uu heo\Aew aUicud
+u aucwg
+fcs ua
+my
+Mom
+Rwooiau
+Owt
+Hey
+4ad uo ccucleuucicu
+M Mgola cr Algeia. ft woo uat fw
+Gouru wewt , ocuia MLr. healeo, to
+My
+Mm\rd -o5mq
+Name:
+U. Mai"
+iam_handwritten_forms_dataset,a05-104.png,llm_only,,1.7010792000219226,"Sentence Database
+A05-104
+
+Mr. Healey denounced the Government for using double standards. Ministers had rebuked the unaligned nations for not condemning the new Russian tests, but they themselves had no condemnation for events in Angola or Algeria. It was not for the Government, said Mr. Healey, to take up moral attitudes, ""especially when the temple of their religion is the bingo-parlour.""
+
+Mr. Healey denounced the Government for using double standards. Ministers had rebuked the unaligned nations for not condemning the new Russian tests, but they themselves had no condemnation for events in Angola or Algeria. It was not for the Government, said Mr. Healey, to take up moral attitudes, ""especially when the temple of their religion is the bingo-parlour.""
+
+Name: U. Mari"
+iam_handwritten_forms_dataset,a05-104.png,paddleocr+llm,,0.9428839999600314,"Sentence Database
+A05-104
+Mr. Healey denounced the Government for using double standards. Ministers had
+rebuked the unaligned nations for not condemning the new Russian tests, but they
+themselves had no condemnation for events in Angola or Algeria. It was not for the
+Government, said Mr. Healey, to take up moral attitudes, ""especially when the temple
+of their religion is the bingo-parlour.""
+Mr. Healey denounced the Government for using double standards. Ministers had
+rebuked the unaligned nations for not condemning the new Russian tests, but they
+themselves had no condemnation for events in Angola or Algeria. It was not for the
+Government, said Mr. Healey, to take up moral attitudes, ""especially when the temple
+of their religion is the bingo-parlour.""
+Name:
+U. Mai"
+iam_handwritten_forms_dataset,a05-104.png,paddleocr+llm_reconciled,,0.9354606000124477,"Sentence Database
+A05-104
+Mr. Healey denounced the Government for using double standards. Ministers had rebuked the unaligned nations for not condemning the new Russian tests, but they themselves had no condemnation for events in Angola or Algeria. It was not for the Government, said Mr. Healey, to take up moral attitudes, ""especially when the temple of their religion is the bingo-parlour.""
+Mr. Healey denounced the Government for using double standards. Ministers had rebuked the unaligned nations for not condemning the new Russian tests, but they themselves had no condemnation for events in Angola or Algeria. It was not for the Government, said Mr. Healey, to take up moral attitudes, ""especially when the temple of their religion is the bingo-parlour.""
+Name: U. Mari"
+iam_handwritten_forms_dataset,a05-108.png,paddleocr,0.7870443852051444,1.1495625999523327,"Sentence Database
+A05-108
+This puzzled such students of comparative religion as had failed to detect this cult.
+But Mr. Healey had a partial and limited success. He rallied behind him the Left-
+wing opinion so coolly snubbed last night by his leader, Mr. Gaitskell. Mr. Godber's
+performance merited all the mild scorn heaped on it by Mr. Shinwell.
+TWio
+Y0 8 EBn d
+lact failet to dehect Hio cwU
+M&
+W: Lec
+vauec bewuo W
+Lefhwi-q opiuie 30 Co0lky wubbRcr IaoK
+m Ry
+Leaces
+M. Gaih weu. Tr.
+Gooe'?
+nR)d cvwcucR
+we5iLQot cU n wibl
+DCONL
+Leaped c t by Ns. Swn weu
+Name:
+U.MaLi"
+iam_handwritten_forms_dataset,a05-108.png,llm_only,,1.6548537000198849,"Sentence Database
+A05-108
+
+This puzzled such students of comparative religion as had failed to detect this cult. But Mr. Healey had a partial and limited success. He rallied behind him the Left-wing opinion so coolly snubbed last night by his leader, Mr. Gaitskell. Mr. Godber's performance merited all the mild scorn heaped on it by Mr. Shinwell.
+
+This puzzled such students of comparative religion as had failed to detect this cult. But Mr. Healey had a partial and limited success. He rallied behind him the Left-wing opinion so coolly snubbed last night by his leader, Mr. Gaitskell. Mr. Godber's performance merited all the mild scorn heaped on it by Mr. Shinwell.
+
+Name: W. Marli"
+iam_handwritten_forms_dataset,a05-108.png,paddleocr+llm,,0.9400724000297487,"Sentence Database
+A05-108
+This puzzled such students of comparative religion as had failed to detect this cult.
+But Mr. Healey had a partial and limited success. He rallied behind him the Left-
+wing opinion so coolly snubbed last night by his leader, Mr. Gaitskell. Mr. Godber's
+performance merited all the mild scorn heaped on it by Mr. Shinwell.
+This puzzled such students of comparative
+religion as had failed to detect this cult.
+But Mr. Healey had a partial and
+limited success. He rallied behind his
+left-wing opinion so coolly snubbed last
+night by his leader, Mr. Gaitskell. Mr.
+Godber's performance merited all the mild
+scorn heaped on it by Mr. Shinwell.
+Name:
+U. MaLi"
+iam_handwritten_forms_dataset,a05-108.png,paddleocr+llm_reconciled,,0.9251470000017434,"Sentence Database
+A05-108
+This puzzled such students of comparative religion as had failed to detect this cult. But Mr. Healey had a partial and limited success. He rallied behind him the Left-wing opinion so coolly snubbed last night by his leader, Mr. Gaitskell. Mr. Godber's performance merited all the mild scorn heaped on it by Mr. Shinwell.
+This puzzled such students of comparative religion as had failed to detect this cult. But Mr. Healey had a partial and limited success. He rallied behind him the Left-wing opinion so coolly snubbed last night by his leader, Mr. Gaitskell. Mr. Godber's performance merited all the mild scorn heaped on it by Mr. Shinwell.
+Name: W. Marli"
+iam_handwritten_forms_dataset,a05-113.png,paddleocr,0.741426272051675,1.2000621000188403,"Sentence Database
+A05-113
+True, he did tell the House that the Government had asked the Medical Research
+Council to reassess the fall-out position in view of the Russian tests, and said that.
+the council's findings would be published. He was not so happy in his defence of the.
+Government's failure to condemn France for her nuclear tests in the Sahara on the
+grounds that they were only little ones..
+J vwX
+cLi c\
+hey Kwx WMcuue
+Tuct hhe
+GOUru wUt
+LQcLi cc1 Reo&cu c
+CcuciI
+to n&ad3
+1au- cuf p0sih'w in
+oiRw o8 LW RwriaAests
+oud.ouiclTut
+CCwnciI's fiucliug?
+wCwlc\ bR puisWed
+Oc Ym
+uqpry i
+wis deferca af
+rrs 80O I
+Aci we
+m0y0m3 Oy
+far
+he5
+heots u hue
+Saucra
+qu cuuct.
+Huar hes wrr
+hm
+Name:
+u. Maue"
+iam_handwritten_forms_dataset,a05-113.png,llm_only,,1.6284505000221543,"Sentence Database
+A05-113
+
+True, he did tell the House that the Government had asked the Medical Research Council to reassess the fallout position in view of the Russian tests, and said that the council's findings would be published. He was not so happy in his defence of the Government's failure to condemn France for her nuclear tests in the Sahara on the grounds that they were only little ones.
+
+True, he did tell the House that the Government had asked the Medical Research Council to reassess the fallout position in view of the Russian tests, and said that the council's findings would be published. He was not so happy in his defence of the Government's failure to condemn France for her nuclear tests in the Sahara on the grounds that they were only little ones.
+
+Name:
+W. Manni"
+iam_handwritten_forms_dataset,a05-113.png,paddleocr+llm,,0.9186656999518164,"Sentence Database
+A05-113
+True, he did tell the House that the Government had asked the Medical Research
+Council to reassess the fall-out position in view of the Russian tests, and said that.
+the council's findings would be published. He was not so happy in his defence of the.
+Government's failure to condemn France for her nuclear tests in the Sahara on the
+grounds that they were only little ones.
+True, he did tell the House that the Government had asked the Medical Research
+Council to reassess the fall-out position in view of the Russian tests, and said that.
+the council's findings would be published. He was not so happy in his defence of the.
+Government's failure to condemn France for her nuclear tests in the Sahara on the
+grounds that they were only little ones.
+Name:
+W. Manni"
+iam_handwritten_forms_dataset,a05-113.png,paddleocr+llm_reconciled,,0.9602273000054993,"Sentence Database
+A05-113
+True, he did tell the House that the Government had asked the Medical Research Council to reassess the fall-out position in view of the Russian tests, and said that the council's findings would be published. He was not so happy in his defence of the Government's failure to condemn France for her nuclear tests in the Sahara on the grounds that they were only little ones.
+True, he did tell the House that the Government had asked the Medical Research Council to reassess the fall-out position in view of the Russian tests, and said that the council's findings would be published. He was not so happy in his defence of the Government's failure to condemn France for her nuclear tests in the Sahara on the grounds that they were only little ones.
+Name:
+W. Manni"
+iam_handwritten_forms_dataset,a05-116.png,paddleocr,0.7931999921798706,1.151361599972006,"Sentence Database
+A05-116
+This was too reminiscent of the nursemaid and her illegitimate baby. For the most.
+part, Mr. Godber muttered his way through a cliche-ridden Foreign Office brief. He.
+resembles the elephant seal, an otherwise endearing creature whose articulation is.
+limited, we are told, to a series of heavy sighs. Sir Lynn Ungoed-Thomas, M.P. for
+Leicester N.E., a former Labour Solicitor-General, and Mrs. Barbara Castle, M.P.
+for Blackburn, a member of the Labour party National Executive, delivered a letter.
+to Mr. Soldatov, the Russian Ambassador, last night protesting against the Russian.
+nuclear tests.
+Th.
+WM
+Lo
+ao\ we5i ueqil wc
+eaes.
+rm xm Mt
+re~+
+buef.
+oues eUe5Wie&eu0\RCUu g
+anhculauic io
+2eies of Wauy
+gW -
+p85 m mmM
+Thcwcs,H.T.fer
+Leicee N.E. , a fwwes
+_c1
+So uci tr -
+Lus. Bcvowe
+Name:
+U. Mowi"
+iam_handwritten_forms_dataset,a05-116.png,llm_only,,2.082648399984464,"Sentence Database
+A05-116
+
+This was too reminiscent of the nursemaid and her illegitimate baby. For the most part, Mr. Godber muttered his way through a cliche-ridden Foreign Office brief. He resembles the elephant seal, an otherwise endearing creature whose articulation is limited, we are told, to a series of heavy sighs. Sir Lynn Ungoed-Thomas, M.P. for Leicester N.E., a former Labour Solicitor-General, and Mrs. Barbara Castle, M.P. for Blackburn, a member of the Labour party National Executive, delivered a letter to Mr. Soldatov, the Russian Ambassador, last night protesting against the Russian nuclear tests.
+
+This was too reminiscent of the nursemaid and her illegitimate baby. For the most part, Mr. Godber muttered his way through a cliche-ridden Foreign Office brief. He resembles the elephant seal, an otherwise endearing creature whose articulation is limited, we are told, to a series of heavy sighs. Sir Lynn Ungoed-Thomas, M.P. for Leicester N.E., a former Labour Solicitor-General, and Mrs. Barbara Castle, M.P. for Blackburn, a member of the Labour party National Executive, delivered a letter to Mr. Soldatov, the Russian Ambassador, last night protesting against the Russian nuclear tests."
+iam_handwritten_forms_dataset,a05-116.png,paddleocr+llm,,0.8154975000070408,"Sentence Database
+A05-116
+This was too reminiscent of the nursemaid and her illegitimate baby. For the most part, Mr. Godber muttered his way through a cliche-ridden Foreign Office brief. He resembles the elephant seal, an otherwise endearing creature whose articulation is limited, we are told, to a series of heavy sighs. Sir Lynn Ungoed-Thomas, M.P. for Leicester N.E., a former Labour Solicitor-General, and Mrs. Barbara Castle, M.P. for Blackburn, a member of the Labour party National Executive, delivered a letter to Mr. Soldatov, the Russian Ambassador, last night protesting against the Russian nuclear tests."
+iam_handwritten_forms_dataset,a05-116.png,paddleocr+llm_reconciled,,0.86182709998684,"Sentence Database
+A05-116
+
+This was too reminiscent of the nursemaid and her illegitimate baby. For the most part, Mr. Godber muttered his way through a cliche-ridden Foreign Office brief. He resembles the elephant seal, an otherwise endearing creature whose articulation is limited, we are told, to a series of heavy sighs. Sir Lynn Ungoed-Thomas, M.P. for Leicester N.E., a former Labour Solicitor-General, and Mrs. Barbara Castle, M.P. for Blackburn, a member of the Labour party National Executive, delivered a letter to Mr. Soldatov, the Russian Ambassador, last night protesting against the Russian nuclear tests.
+
+Name: U. Mori"
+iam_handwritten_forms_dataset,a05-121.png,paddleocr,0.7595495798371055,1.1702128000324592,"Sentence Database
+A05-121
+It was signed by 60 Labour M.P.s, many of them Left-wing sympathisers. It condemned
+""the pollution of the world's atmosphere as a crime against humanity."" A personal
+letter of protest against the tests from Canon Collins, chairman of the Campaign for
+Nuclear Disarmament, addressed to Mr. Khruschev, was also taken to the Russian
+Embassy.
+wCs a neol
+54
+of
+poWhc af he worla']
+cui
+woucui kes
+Y
+pescnal eUQ of nroeA
+a g wg
+m
+Les
+Ccacu
+c wm0J
+of
+WB v d m0
+f
+MonY
+90LcLuQ re d
+m op
+^y
+nomm?
+vU ajaLoQ
+8 y t
+to he
+P.
+Name:"
+iam_handwritten_forms_dataset,a05-121.png,llm_only,,1.646889400028158,"Sentence Database
+A05-121
+
+It was signed by 60 Labour M.P.s, many of them Left-wing sympathisers. It condemned ""the pollution of the world's atmosphere as a crime against humanity."" A personal letter of protest against the tests from Canon Collins, chairman of the Campaign for Nuclear Disarmament, addressed to Mr. Khruschev, was also taken to the Russian Embassy.
+
+It was signed by 60 Labour M.P.s, many of them left-wing sympathisers. It condemned ""the pollution of the world's atmosphere as a crime against humanity."" A personal letter of protest against the tests from Canon Collins, chairman of the Campaign for Nuclear Disarmament, addressed to Mr. Khruschev, was also taken to the Russian Embassy.
+
+Name:"
+iam_handwritten_forms_dataset,a05-121.png,paddleocr+llm,,0.6193470999714918,"Sentence Database
+A05-121
+It was signed by 60 Labour M.P.s, many of them Left-wing sympathisers. It condemned
+""the pollution of the world's atmosphere as a crime against humanity."" A personal
+letter of protest against the tests from Canon Collins, chairman of the Campaign for
+Nuclear Disarmament, addressed to Mr. Khruschev, was also taken to the Russian
+Embassy.
+Name:"
+iam_handwritten_forms_dataset,a05-121.png,paddleocr+llm_reconciled,,0.9045731000369415,"Sentence Database
+A05-121
+It was signed by 60 Labour M.P.s, many of them Left-wing sympathisers. It condemned ""the pollution of the world's atmosphere as a crime against humanity."" A personal letter of protest against the tests from Canon Collins, chairman of the Campaign for Nuclear Disarmament, addressed to Mr. Khruschev, was also taken to the Russian Embassy.
+It was signed by 60 Labour M.P.s, many of them left-wing sympathisers. It condemned ""the pollution of the world's atmosphere as a crime against humanity."" A personal letter of protest against the tests from Canon Collins, chairman of the Campaign for Nuclear Disarmament, addressed to Mr. Khruschev, was also taken to the Russian Embassy.
+Name:"
+iam_handwritten_forms_dataset,a05-125.png,paddleocr,0.7727211689949036,1.1612619999796152,"Sentence Database
+A05-125
+A POLITICAL CORRESPONDENT writes: Ban-the-bomb demonstrators thronged
+the Central Lobby of the House of Commons last night and formed a queue stretching
+for more than 200 yards outside in Old Palace Yard. About 2,o0o lobbied M.P.s and
+harangued them on disarmament.
+y~q
+oR csLa\ esLhrcu qear
+I om?
+LoLy oI lw ncwe
+Couu cslovoh
+wi g Wt
+Ym
+fcvwlo a qulur ohe lcwng
+Cer
+200
+4 cv oL
+dYrMmo
+oooz y8V
+IalLedl
+M.?.s
+ou oA
+TL
+CYYO
+Name:"
+iam_handwritten_forms_dataset,a05-125.png,llm_only,,1.5863619999727234,"Sentence Database
+A05-125
+A POLITICAL CORRESPONDENT writes: Ban-the-bomb demonstrators thronged the Central Lobby of the House of Commons last night and formed a queue stretching for more than 200 yards outside in Old Palace Yard. About 2,000 lobbied M.P.s and harangued them on disarmament.
+A Political Correspondent writes: Ban-the-bomb demonstrators thronged the Central Lobby of the House of Commons last night and formed a queue stretching for more than 200 yards outside in Old Palace Yard. About 2,000 lobbied M.P.s and harangued them on disarmament.
+Name:"
+iam_handwritten_forms_dataset,a05-125.png,paddleocr+llm,,0.5924689000239596,"Sentence Database
+A05-125
+A POLITICAL CORRESPONDENT writes: Ban-the-bomb demonstrators thronged
+the Central Lobby of the House of Commons last night and formed a queue stretching
+for more than 200 yards outside in Old Palace Yard. About 2,000 lobbied M.P.s and
+harangued them on disarmament.
+Name:"
+iam_handwritten_forms_dataset,a05-125.png,paddleocr+llm_reconciled,,0.8366374999750406,"Sentence Database
+A05-125
+A POLITICAL CORRESPONDENT writes: Ban-the-bomb demonstrators thronged the Central Lobby of the House of Commons last night and formed a queue stretching for more than 200 yards outside in Old Palace Yard. About 2,000 lobbied M.P.s and harangued them on disarmament.
+A Political Correspondent writes: Ban-the-bomb demonstrators thronged the Central Lobby of the House of Commons last night and formed a queue stretching for more than 200 yards outside in Old Palace Yard. About 2,000 lobbied M.P.s and harangued them on disarmament.
+Name:"

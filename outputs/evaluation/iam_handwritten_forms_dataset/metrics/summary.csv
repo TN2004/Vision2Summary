@@ -1,0 +1,5 @@
+﻿dataset,method,images,confidence,avg_time_sec
+iam_handwritten_forms_dataset,paddleocr,59,0.8078084725844463,1.1708199169459137
+iam_handwritten_forms_dataset,llm_only,59,,1.5914446135590217
+iam_handwritten_forms_dataset,paddleocr+llm,59,,0.8867699118672429
+iam_handwritten_forms_dataset,paddleocr+llm_reconciled,59,,0.7600241254273233

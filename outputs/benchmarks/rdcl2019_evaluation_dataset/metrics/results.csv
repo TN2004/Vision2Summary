@@ -1,0 +1,3336 @@
+﻿dataset,image,method,confidence,wer,cer,precision,recall,f1,time_sec,text
+rdcl,00770085.tif,paddleocr,0.991094979079994,0.5483870967741935,0.38986232790988734,0.8204081632653061,0.9262672811059908,0.8701298701298701,1.065288000041619,"David Schuff and Robert St. Louis
+CENTRALIZATION VS.
+DECENTRALIZATION
+OF APPLICATION SOFTWAREI
+Whichever way| Historically, information technology departments have cycled
+the IT department
+between centralized and decentralized application software distribu.
+chooses, the result
+tion, although modular program design and enterprise management
+should never lose
+sight of the user.
+software may break that cycle. Meanwhile, IT departments that want.
+to manage the distribution and configuration of software across theii.
+networks are searching for an acceptable balance of control, reliabil.
+ity, and speed. Distributing application files on individual PCs max
+imizes network performance, but makes it much more difficult to
+enforce configuration standards and maintain control. Placing appli-
+cation files in a few central locations gives an IT department signifi
+cant control over software configuration but may degrade network.
+performance and lead to user dissatisfaction.
+As the components and software in corporate | ing the equipment. These costs can be cut by reduc
+networks become increasingly complex, simplifica-
+ing the number of hours spent on network admin-
+tion of their management and administration
+istration tasks like implementing new software,
+becomes essential. The network-attached PC has a
+distributing new software versions, applying
+high cost of ownership; CIO Magazine has esti-
+patches, and troubleshooting problems with the
+mated the cost to be $10,000 per desktop per year
+individual software applications installed on each
+[3, 4]. The costs of a network-attached PC mostly
+workstation.
+cover maintenance, not installation or actually buy.
+Centralization of application software is one
+88
+June 2001/Vol. 44, No. 6 COMM"
+rdcl,00770085.tif,llm_only,,0.08294930875576037,0.05694618272841051,0.9264069264069265,0.9861751152073732,0.9553571428571429,2.221129400015343,"David Schuff and Robert St. Louis
+CENTRALIZATION VS. DECENTRALIZATION
+OF APPLICATION SOFTWARE
+Whichever way the IT department chooses, the result should never lose sight of the user.
+Historically, information technology departments have cycled between centralized and decentralized application software distribution, although modular program design and enterprise management software may break that cycle. Meanwhile, IT departments that want to manage the distribution and configuration of software across their networks are searching for an acceptable balance of control, reliability, and speed. Distributing application files on individual PCs maximizes network performance, but makes it much more difficult to enforce configuration standards and maintain control. Placing application files in a few central locations gives an IT department significant control over software configuration but may degrade network performance and lead to user dissatisfaction.
+As the components and software in corporate networks become increasingly complex, simplification of their management and administration becomes essential. The network-attached PC has a high cost of ownership; CIO Magazine has estimated the cost to be $10,000 per desktop per year [3, 4]. The costs of a network-attached PC mostly cover maintenance, not installation or actually buying the equipment. These costs can be cut by reducing the number of hours spent on network administration tasks like implementing new software, distributing new software versions, applying patches, and troubleshooting problems with the individual software applications installed on each workstation.
+
+Centralization of application software is one"
+rdcl,00770085.tif,paddleocr+llm,,0.12903225806451613,0.09073842302878599,0.8879668049792531,0.9861751152073732,0.9344978165938864,1.533335900050588,"David Schuff and Robert St. Louis
+CENTRALIZATION VS.
+DECENTRALIZATION
+OF APPLICATION SOFTWARE
+Whichever way the IT department chooses, the result should never lose sight of the user.
+Historically, information technology departments have cycled between centralized and decentralized application software distribution, although modular program design and enterprise management software may break that cycle. Meanwhile, IT departments that want to manage the distribution and configuration of software across their networks are searching for an acceptable balance of control, reliability, and speed. Distributing application files on individual PCs maximizes network performance, but makes it much more difficult to enforce configuration standards and maintain control. Placing application files in a few central locations gives an IT department significant control over software configuration but may degrade network performance and lead to user dissatisfaction.
+As the components and software in corporate networks become increasingly complex, simplification of their management and administration becomes essential. The network-attached PC has a high cost of ownership; CIO Magazine has estimated the cost to be $10,000 per desktop per year [3, 4]. The costs of a network-attached PC mostly cover maintenance, not installation or actually buying the equipment. These costs can be cut by reducing the number of hours spent on network administration tasks like implementing new software, distributing new software versions, applying patches, and troubleshooting problems with the individual software applications installed on each workstation.
+
+Centralization of application software is one
+88
+June 2001/Vol. 44, No. 6 COMMUNICATIONS OF THE ACM"
+rdcl,00770085.tif,paddleocr+llm_reconciled,,0.08294930875576037,0.05694618272841051,0.9264069264069265,0.9861751152073732,0.9553571428571429,1.4440005000215024,"David Schuff and Robert St. Louis
+CENTRALIZATION VS. DECENTRALIZATION
+OF APPLICATION SOFTWARE
+Whichever way the IT department chooses, the result should never lose sight of the user.
+Historically, information technology departments have cycled between centralized and decentralized application software distribution, although modular program design and enterprise management software may break that cycle. Meanwhile, IT departments that want to manage the distribution and configuration of software across their networks are searching for an acceptable balance of control, reliability, and speed. Distributing application files on individual PCs maximizes network performance, but makes it much more difficult to enforce configuration standards and maintain control. Placing application files in a few central locations gives an IT department significant control over software configuration but may degrade network performance and lead to user dissatisfaction.
+As the components and software in corporate networks become increasingly complex, simplification of their management and administration becomes essential. The network-attached PC has a high cost of ownership; CIO Magazine has estimated the cost to be $10,000 per desktop per year [3, 4]. The costs of a network-attached PC mostly cover maintenance, not installation or actually buying the equipment. These costs can be cut by reducing the number of hours spent on network administration tasks like implementing new software, distributing new software versions, applying patches, and troubleshooting problems with the individual software applications installed on each workstation.
+Centralization of application software is one"
+rdcl,00770276.tif,paddleocr,0.9816004032971429,0.8618857901726428,0.675603217158177,0.8641370869033048,0.9375830013280213,0.8993630573248408,1.3280906999716535,"CHESS VS. GO
+THE GOAL OF GO
+The object of Go is to enlarge your
+territory at your opponent's expense..
+One way is by surrounding your
+opponent's stones by putting your
+own stones on the adjacent points,
+which are known as ""liberties."" Once
+surrounded,stones are removedfrom
+the board and become your prisoners,
+each worth a point.
+Another way to claim territory is
+by surrounding empty space-that
+is, unoccupied intersections, each of
+GRID SIZE
+which is also worth a point. Here, for
+8 x 8
+6I x 6I
+instance, the two groups in the corner
+each enclose nine spaces, worth as
+many points. Obviously, it takes fewer
+AVERAGE NUMBER OFMOVE CHOICESPER TURN
+stones to enclose territory at the cor
+35
+200-300
+ners than in the middle of the board.
+LENGTH OF TYPICAL GAME
+CAPTURING STONES
+60 moves
+200 moves
+NUMBER OFPOSSIBLE GAME POSITIONS
+10120
+ou0i
+EXPLOSION OF CHOICES
+(starting from average game position)
+35
+Move I
+200
+Here, with one
+..leaving it ""dead""...
+...so that it may
+If it were white's turn
+1225
+Move 2
+40 000
+more move the
+be taken off the
+to move, however,
+42 875
+Move 3
+8 000000
+white stone will be
+board.
+the player could
+1 500 625
+Move4
+1 600 000000
+surrounded...
+block the above
+maneuver, thus.
+made progress. The reason is that humans are extremely good at.
+tional factors, chosen with the help of human grandmasters.
+recognizing patterns; it is one of the things that we do best.
+The resulting evaluation function probably was no better
+It was only in the late 197os, with the success of Northwestern
+than a middling amateur's ability to grade a single position. But
+University's Chess 4.x program, written by David Slate and Larry
+by grading 2oo million of them, it was able to do very well
+Atkins, that the engineering school of thought became dominant.
+indeed. Just ask Kasparov.
+The idea was to let computers do what they do best, namely, cal-
+This substitution of search for judgment is the essence of the
+culate. A simple legal-move generator finds all the permissible
+brute-force method, and it turned out to have two critical advan-
+moves in a position, considers all the possible responses, and
+tages over selective search. To begin with, the program became
+then repeats the cycle. Each cycle is called a ply, each generation
+easier to write, had far fewer bugs, and did not have so many
+of new possibilities is called a node-that is, a branching point
+blind spots. And crucially, the program played significantly and
+in a rapidly widening tree of analysis. The branches terminate
+measurably better as the processing power increased, once the
+in ""leaf,"" or end positions.
+switch to brute force had been made.
+Carried to its logical extreme, the tree would grow until it
+Slate and Atkins believed their program was playing at only
+exhausted every legal continuation, leaving the program nothing
+Class C level-that is, about the level of the typical avid tourna.
+to do but examine the end positions to see which of them were
+ment player, who is rated between 140o and 16oo on the U.S. Chess
+wins-that is, checkmates-and which were draws, then work
+Federation's rating scale. However, when they moved their program
+backward along the branching structure to choose the line that
+led to the best outcome, assuming that both sides play perfectly.
+among Class A players, with ratings between 18oo and 2ooo. A
+Such exhaustive analysis is impractical, though, because it would
+Class A player is good enough to beat a Class C player 9 times out
+produce a tree containing about 1o6o positions. That's about a
+Of 1o, on average.
+thousand times the number of hydrogen atoms in the sun.
+Moving to a supercomputer made this enormous difference
+There is, however, a course midway between selectivity and
+because it allowed the program to look just a little further ahead.
+exhaustiveness. Instead of analyzing to the end, the program can
+Detailed measurements later showed that when a brute-force
+merely look a few moves further ahead than a human could manage.
+program searched just one ply deeper, its strength improved
+Deep Blue typically looked 12 plies ahead in all variations (and 40
+by between 2oo and 3oo rating points. When two players are
+or more plies in selective lines), generating around 17o million leaf
+separated by that big a gap, the higher-rated player will win, on
+nodes per second. Next, the program would evaluate each of these
+average, 4 out of 5 games.
+positions by counting ""material,"" that is, the standard values of the
+It was this almost linear relationship between search depth
+chess pieces. For example, a pawn is worth one point, a knight or
+and playing strength that first made me believe chess could
+bishop three, and so on. Then it added points for a range of posi-
+be solved. I wondered whether the relationship would continue
+46
+IEEE Spectrum / October 2007 | INT
+www.spectrum.ieee.org"
+rdcl,00770276.tif,llm_only,,0.4940239043824701,0.46492403932082216,0.868421052631579,0.6135458167330677,0.7190661478599222,4.105610900034662,"CHESS VS. GO
+THE GOAL OF GO
+The object of Go is to enlarge your territory at your opponent's expense. One way is by surrounding your opponent's stones by putting your own stones on the adjacent points, which are known as ""liberties."" Once surrounded, stones are removed from the board and become your prisoners, each worth a point.
+Another way to claim territory is by surrounding empty space—that is, unoccupied intersections, each of which is also worth a point. Here, for instance, the two groups in the corner each enclose nine spaces, worth as many points. Obviously, it takes fewer stones to enclose territory at the corners than in the middle of the board.
+GRID SIZE
+8 x 8
+19 x 19
+AVERAGE NUMBER OF MOVE CHOICES PER TURN
+35
+200-300
+LENGTH OF TYPICAL GAME
+60 moves
+200 moves
+NUMBER OF POSSIBLE GAME POSITIONS
+10120
+10170
+EXPLOSION OF CHOICES
+(starting from average game position)
+35 Move 1 200
+1225 Move 2 40 000
+42 875 Move 3 8 000 000
+1500 625 Move 4 1 600 000 000
+Here, with one more move the white stone will be surrounded...
+...leaving it ""dead"" so that it may be taken off the board.
+If it were white's turn to move, however, the player could block the above maneuver, thus.
+made progress. The reason is that humans are extremely good at recognizing patterns; it is one of the things that we do best.
+It was only in the late 1970s, with the success of Northwestern University's Chess 4.x program, written by David Slate and Larry Atkins, that the engineering school of thought became dominant. The idea was to let computers do what they do best, namely, calculate. A simple legal-move generator finds all the permissible moves in a position, considers all the possible responses, and then repeats the cycle. Each cycle is called a ply, each generation of new possibilities is called a node—that is, a branching point in a rapidly widening tree of analysis. The branches terminate in ""leaf,"" or end positions.
+Carried to its logical extreme, the tree would grow until it exhausted every legal continuation, leaving the program nothing to do but examine the end positions to see which of them were wins—that is, checkmates—and which were draws, then work backward along the branching structure to choose the line that led to the best outcome, assuming that both sides play perfectly. Such exhaustive analysis is impractical, though, because it would produce a tree containing about 1066 positions. That's about a thousand times the number of hydrogen atoms in the sun.
+There is, however, a course midway between selectivity and exhaustiveness. Instead of analyzing to the end, the program can merely look a few moves further ahead than a human could manage. Deep Blue typically looked 12 plies ahead in all variations (and 40 or more plies in selective lines), generating around 170 million leaf nodes per second. Next, the program would evaluate each of these positions by counting ""material,"" that is, the standard values of the chess pieces. For example, a pawn is worth one point, a knight or bishop three, and so on. Then it added points for a range of posi-"
+rdcl,00770276.tif,paddleocr+llm,,0.12881806108897742,0.09495084897229669,0.9020807833537332,0.9787516600265604,0.9388535031847134,5.268946000025608,"CHESS VS. GO
+THE GOAL OF GO
+The object of Go is to enlarge your
+territory at your opponent's expense.
+One way is by surrounding your
+opponent's stones by putting your
+own stones on the adjacent points,
+which are known as ""liberties."" Once
+surrounded, stones are removed from
+the board and become your prisoners,
+each worth a point.
+Another way to claim territory is
+by surrounding empty space—that
+is, unoccupied intersections, each of
+which is also worth a point. Here, for
+instance, the two groups in the corner
+each enclose nine spaces, worth as
+many points. Obviously, it takes fewer
+stones to enclose territory at the cor
+ners than in the middle of the board.
+AVERAGE NUMBER OFMOVE CHOICESPER TURN
+35
+200-300
+LENGTH OF TYPICAL GAME
+60 moves
+200 moves
+NUMBER OFPOSSIBLE GAME POSITIONS
+10120
+10170
+EXPLOSION OF CHOICES
+(starting from average game position)
+35
+Move I
+200
+Here, with one
+..leaving it ""dead""...
+...so that it may
+If it were white's turn
+1225
+Move 2
+40 000
+more move the
+be taken off the
+to move, however,
+42 875
+Move 3
+8 000000
+white stone will be
+board.
+the player could
+1 500 625
+Move4
+1 600 000000
+surrounded...
+block the above
+maneuver, thus.
+made progress. The reason is that humans are extremely good at
+recognizing patterns; it is one of the things that we do best.
+It was only in the late 197os, with the success of Northwestern
+University's Chess 4.x program, written by David Slate and Larry
+Atkins, that the engineering school of thought became dominant.
+The idea was to let computers do what they do best, namely, cal-
+culate. A simple legal-move generator finds all the permissible
+moves in a position, considers all the possible responses, and
+then repeats the cycle. Each cycle is called a ply, each generation
+of new possibilities is called a node—that is, a branching point
+in a rapidly widening tree of analysis. The branches terminate
+in ""leaf,"" or end positions.
+Carried to its logical extreme, the tree would grow until it
+exhausted every legal continuation, leaving the program nothing
+to do but examine the end positions to see which of them were
+wins—that is, checkmates—and which were draws, then work
+backward along the branching structure to choose the line that
+led to the best outcome, assuming that both sides play perfectly.
+Such exhaustive analysis is impractical, though, because it would
+produce a tree containing about 1060 positions. That's about a
+thousand times the number of hydrogen atoms in the sun.
+Moving to a supercomputer made this enormous difference
+There is, however, a course midway between selectivity and
+exhaustiveness. Instead of analyzing to the end, the program can
+merely look a few moves further ahead than a human could manage.
+Deep Blue typically looked 12 plies ahead in all variations (and 40
+or more plies in selective lines), generating around 170 million leaf
+nodes per second. Next, the program would evaluate each of these
+positions by counting ""material,"" that is, the standard values of the
+chess pieces. For example, a pawn is worth one point, a knight or
+bishop three, and so on. Then it added points for a range of posi-
+tional factors, chosen with the help of human grandmasters.
+The resulting evaluation function probably was no better
+than a middling amateur's ability to grade a single position. But
+by grading 200 million of them, it was able to do very well
+indeed. Just ask Kasparov.
+This substitution of search for judgment is the essence of the
+brute-force method, and it turned out to have two critical advan-
+tages over selective search. To begin with, the program became
+easier to write, had far fewer bugs, and did not have so many
+blind spots. And crucially, the program played significantly and
+measurably better as the processing power increased, once the
+switch to brute force had been made.
+Slate and Atkins believed their program was playing at only
+Class C level—that is, about the level of the typical avid tourna-
+ment player, who is rated between 1400 and 1600 on the U.S. Chess
+Federation's rating scale. However, when they moved their program
+to a supercomputer, it shocked everyone by winning a tournament
+among Class A players, with ratings between 1800 and 2000. A
+Class A player is good enough to beat a Class C player 9 times out
+of 10, on average.
+Moving to a supercomputer made this enormous difference
+because it allowed the program to look just a little further ahead.
+Detailed measurements later showed that when a brute-force
+program searched just one ply deeper, its strength improved
+by between 200 and 300 rating points. When two players are
+separated by that big a gap, the higher-rated player will win, on
+average, 4 out of 5 games.
+It was this almost linear relationship between search depth
+and playing strength that first made me believe chess could
+be solved. I wondered whether the relationship would continue"
+rdcl,00770276.tif,paddleocr+llm_reconciled,,0.4940239043824701,0.4651474530831099,0.868421052631579,0.6135458167330677,0.7190661478599222,3.4829564999672584,"CHESS VS. GO
+THE GOAL OF GO
+The object of Go is to enlarge your territory at your opponent's expense. One way is by surrounding your opponent's stones by putting your own stones on the adjacent points, which are known as ""liberties."" Once surrounded, stones are removed from the board and become your prisoners, each worth a point.
+Another way to claim territory is by surrounding empty space—that is, unoccupied intersections, each of which is also worth a point. Here, for instance, the two groups in the corner each enclose nine spaces, worth as many points. Obviously, it takes fewer stones to enclose territory at the corners than in the middle of the board.
+GRID SIZE
+8 x 8
+19 x 19
+AVERAGE NUMBER OF MOVE CHOICES PER TURN
+35
+200-300
+LENGTH OF TYPICAL GAME
+60 moves
+200 moves
+NUMBER OF POSSIBLE GAME POSITIONS
+10120
+10170
+EXPLOSION OF CHOICES
+(starting from average game position)
+35 Move 1 200
+1225 Move 2 40 000
+42 875 Move 3 8 000 000
+1500 625 Move 4 1 600 000 000
+Here, with one more move the white stone will be surrounded...
+...leaving it ""dead"" so that it may be taken off the board.
+If it were white's turn to move, however, the player could block the above maneuver, thus.
+made progress. The reason is that humans are extremely good at recognizing patterns; it is one of the things that we do best.
+It was only in the late 1970s, with the success of Northwestern University's Chess 4.x program, written by David Slate and Larry Atkins, that the engineering school of thought became dominant. The idea was to let computers do what they do best, namely, calculate. A simple legal-move generator finds all the permissible moves in a position, considers all the possible responses, and then repeats the cycle. Each cycle is called a ply, each generation of new possibilities is called a node—that is, a branching point in a rapidly widening tree of analysis. The branches terminate in ""leaf,"" or end positions.
+Carried to its logical extreme, the tree would grow until it exhausted every legal continuation, leaving the program nothing to do but examine the end positions to see which of them were wins—that is, checkmates—and which were draws, then work backward along the branching structure to choose the line that led to the best outcome, assuming that both sides play perfectly. Such exhaustive analysis is impractical, though, because it would produce a tree containing about 1066 positions. That's about a thousand times the number of hydrogen atoms in the sun.
+There is, however, a course midway between selectivity and exhaustiveness. Instead of analyzing to the end, the program can merely look a few moves further ahead than a human could manage. Deep Blue typically looked 12 plies ahead in all variations (and 40 or more plies in selective lines), generating around 170 million leaf nodes per second. Next, the program would evaluate each of these positions by counting ""material,"" that is, the standard values of the chess pieces. For example, a pawn is worth one point, a knight or bishop three, and so on. Then it added points for a range of posi"
+rdcl,00770279.tif,paddleocr,0.9867352621937261,1.236331569664903,1.0743575724439585,0.44170771756978655,0.9488536155202821,0.6028011204481792,2.0572431999607943,"Adjusted
+Adjusted
+public imagination was the dispute over the technology of
+Rank Company/Organization, Country
+Impact
+Impact
+eline
+Pipeline Pipeline
+Pipeline
+Pipeline
+the BlackBerry personal communicator-which went on
+for years between Research in Motion, of Waterloo, Ont.,
+Semiconductor Equipment Manufacturing
+Canada and NTP, a patent holding company in McLean, Va.
+Finally, last year RIM paid NTP upward of $6oo million, com-
+1 ASML Holding NV, Netherlands
+297
+1.48
+1.16
+1.92
+1.09
+1897
+1491
+plying with a court judgment.
+2 KLA-Tencor Corp., U.S.
+127
+2.81
+2.45
+2.88
+0.98
+1632
+1427
+3 Applied Materials Inc., U.S.
+369
+1.74
+1.62
+1.91
+1.15
+1397
+1298
+The BlackBerry case drew attention to another much-
+4 ASM International NV,
+96
+3.97
+3.97
+3.03
+1.06
+1060
+1060
+criticized effect of the U.S. patent system: the presence
+Netherlands
+5 FormFactor Inc., U.S.
+36
+5.00
+5.00
+2.87
+1.25
+726
+726
+of ""trolls,"" who allegedly acquire patents, sit on them hop-
+6 Micronic Laser Systems AB,
+14
+5.00
+5.00
+3.68
+1.27
+457
+457
+ing that one or more will turn out to have crucial business
+Sweden
+7 Amberwave Systems Corp., U.S.
+15
+5.00
+4.24
+4.96
+0.99
+426
+362
+applications, and then go to court to obtain what critics call
+8 Tokyo Electron Ltd., Japan
+237
+0.90
+0.90
+1.22
+1.11
+309
+308
+extortionist payouts.
+9 Advanced Semiconductor
+83
+1.44
+1.44
+1.58
+0.88
+306
+306
+Engineering Inc.,Taiwan
+The data on U.S. patent awards for 2oo6 show that the pat-
+10 Aixtron AG, Germany
+13
+5.00
+5.00
+3.72
+1.06
+257
+257
+ents in any given field still go to a few top companies, that there
+is little change from year to year among the dominant firms, and
+Semiconductor Manufacturing
+that big gaps yawn between the leaders and the runners-up. In
+almost all branches of electronics, computing, and telecommu-
+1 Intel Corp., U.S.
+1961
+1.18
+1.18
+1.23
+1.04
+3752
+3752
+nications, awards made to the leading company jumped mightily
+2 Broadcom Corp., U.S.
+661
+1.51
+1.51
+1.47
+1.04
+2410
+2410
+3 Micron Technology Inc., U.S.
+1617
+1.43
+0.93
+1.13
+9698
+2394
+from 2oo5 to 2o06-by as much as 48 percent in semiconductor
+4 Samsung Electronics Co., Korea
+2474
+0.84
+0.84
+002
+2346
+2346
+manufacturing, 6o percent in telecommunications equipment,
+5 Semiconductor Energy
+403
+1.90
+1.16
+2.32
+1.17
+2831
+1728
+and 65 percent in electronics [see table, ""Patent Push'].
+6 Texas Instruments Inc., U.S.
+890
+1.06
+1.06
+1.11
+0.94
+1183
+1183
+Steven J. Frank, a patent lawyer in Boston and author of
+7 Xilinx Inc., U.S.
+261
+1.49
+1.47
+1.87
+1.03
+1106
+1088
+8 SanDisk Corp., U.S.
+116
+2.51
+2.24
+2.47
+755
+the 2oo6 book Intellectual Property for Managers and Investors
+9 Altera Corp., U.S.
+202
+1.42
+1.70
+726
+(Cambridge University Press), cautions that such studies of
+10 Rambus Inc., U.S.
+101
+1.73
+1.61
+1.89
+1.29
+731
+679
+patent concentration and impact should be treated warily.
+""Just looking at the leaders, you have to ask what their game
+Telecom Equipment
+is,"" Frank muses. ""Are they just trying to look like IP dyna
+mos? Are they engaged in a kind of land grab?"".
+1 Cisco Systems Inc.U.S.
+676
+1.41
+1.41
+1.28
+1.00
+1796
+1796
+Of course that goes, too, for smaller companies making
+2 Motorola Inc., U.S.
+798
+1.18
+1.18
+1.18
+0.98
+1484
+1484
+3 Nokia Corp., Finland
+744
+1.04
+1.04
+1.09
+1.03
+1340
+1340
+big jumps in the ranks [for some examples, see table, ""Patent
+4 Qualcomm Inc., U.S.
+415
+1.23
+1.23
+1.30
+1.01
+1285
+1285
+Performers on the Move'], some of which might be emerging
+5 Alcatel-Lucent, France
+885
+0.92
+0.92
+0.96
+0.96
+1002
+1002
+6 Finisar Corp., U.S.
+126
+1.60
+1.59
+2.01
+1.14
+515
+513
+stars, while others might be merely padding their patent port-
+7 Tekelec, U.S.
+44
+1.71
+1.71
+2.19
+1.12
+475
+folios as a public relations exercise. To take the numbers at
+8 Juniper Networks Inc., U.S.
+85
+2.18
+2.18
+1.51
+0.84
+430
+430
+face value, however, and to judge from the fields in which the
+9 Telefonaktiebolaget LM Ericsson,
+390
+0.99
+0.99
+1.04
+0.97
+388
+388
+Sweden
+companies are shifting position most radically and frequently,
+10 Nortel Networks Corp., Canada
+322
+1.17
+1.17
+1.20
+0.99
+374
+374
+computing, semiconductors, and telecommunications appear
+to be among the most dynamic areas in what the patent world
+Telecom Services
+broadly calls information technology (IT). Presumably, some
+chip and telecom companies are being truly innovative, while
+1 AT&T Inc., U.S.
+763
+1.12
+1.12
+1.16
+0.96
+1445
+1445
+others may be acquiring patents mainly to defend themselves
+2 Research in Motion Ltd., Canada
+88
+3.57
+2.56
+1.21
+1.08
+1233
+882
+3 Siemens AG, Germany
+1514
+0.67
+0.67
+0.69
+0.99
+822
+822
+against possible litigation and position themselves to bargain
+4 Sprint Nextel Corp., U.S.
+191
+0.99
+0.99
+0.92
+0.95
+323
+323
+effectively in cross-licensing arrangements.
+237
+0.86
+0.86
+0.96
+0.96
+298
+298
+IEEE Spectrum's compilation of patent awards and patent
+6 Verizon Communications Inc.,
+103
+1.46
+1.46
+1.40
+1.04
+203
+203
+impact was prepared by 179o Analytics, a Haddonfield, N.J.,
+U.S.
+7 InterDigital Communications
+213
+0.84
+0.75
+0.79
+1.01
+225
+201
+company that specializes in evaluating intellectual property
+Corp.,U.S
+This is the second year that the firm, which takes its name
+8 NTT DoCoMo Inc. (subsidiary
+140
+0.69
+0.69
+0.60
+0.95
+102
+102
+of NTT),Japan
+from the year the first U.S. patent was awarded, has provided
+9 BenQ Corp., Taiwan
+138
+0.53
+0.53
+0.87
+0.96
+85
+8%
+its data to us.
+10 Qwest Communications
+39
+0.94
+0.94
+1.23
+1.05
+68
+International Inc., U.S.
+The methodology this year is essentially the same as
+Source: 1790 Analytics
+last year's [see ""Patent Power,"" Spectrum, November 2oo6 at
+http://spectrum.ieee.org/nov06/4699]. This year, however,
+The number for 2o06 u.s. Patents is a proxy for relative patent prowess worldwide
+The Pipeline Power score is derived by multiplying the company's patent count by
+1790 added a measure to account for self-citation, which pro-
+the product of four other variables. Pipeline Growth (not shown here) represents
+duces lower Pipeline Impact ratings for companies whose
+the firm's 2006 patent activity, relative to its average performance in the five
+patents are referenced mainly internally.
+previous years. For the other three variables, a score above 1.00 indicates that
+Take Boeing as an example, suggests 179o's director of
+the company performed better than average in its technology class; below
+research, Anthony Breitzman: its raw Pipeline Impact value
+1.00 indicates worse than average performance. Pipeline Impact indicates how
+frequently all 2006 patents cited a company's patents from the previous five
+of o.84 drops to o.78 when adjusted for self-citation. Largely
+years. Pipeline Generality is a measure of the variety of technologies drawing on a
+because of the self-citation penalty, Micron Technology, a
+company's patents. Pipeline Originality measures the variety of the technologies
+semiconductor maker in Boise, Idaho, falls sharply from being
+upon which an organization's patents build. Adjusted Pipeline Impact eliminates
+last year's overall patent winner and is replaced at the top of
+self-citation. The final score, Adjusted Pipeline Power, is an estimate of a
+the heap by Microsoft.
+company's overall patent power. For the complete data, which include all of the top
+20 companies in each category, as well as the Pipeline Growth and percentage of
+Looking at the compilation as a whole, the impression is
+self-citation numbers, see http://spectrum.ieee.org/nov07/scorecard.
+more one of stability than of change. In almost every major
+36IEEE Spectrum / November 2007!INT
+www.spectrum.ieee.org"
+rdcl,00770279.tif,llm_only,,1.1216931216931216,0.8367960634226354,0.15781487101669195,0.18342151675485008,0.1696574225122349,8.562481599976309,"Semiconductor Equipment Manufacturing
+
+1 ASML Holding NV, Netherlands 297 1.48 1.16 1.92 1.09 1.897 1.491
+2 KLA-Tencor Corp., U.S. 127 2.81 2.45 2.88 0.98 1.632 1.427
+3 Applied Materials Inc., U.S. 369 1.74 1.62 1.91 1.15 1.397 1.298
+4 ASM International NV, Netherlands 95 3.97 3.97 3.03 1.06 1.060 1.060
+5 FormFactor Inc., U.S. 36 5.00 5.00 2.87 1.25 726 726
+6 Micron Laser Systems AB, Sweden 14 5.00 5.00 3.68 1.27 457 457
+7 Amberwave Systems Corp., U.S. 15 5.00 4.24 4.96 0.99 426 362
+8 Tokyo Electron Ltd., Japan 237 0.90 0.90 1.22 1.11 309 309
+9 Advanced Semiconductor Engineering Inc., Taiwan 83 1.44 1.44 1.58 0.88 306 306
+10 Aixtron AG, Germany 13 5.00 5.00 3.72 1.06 257 257
+
+Semiconductor Manufacturing
+
+1 Intel Corp., U.S. 1961 1.18 1.18 1.23 1.04 3752 3752
+2 Broadcom Corp., U.S. 661 1.51 1.51 1.47 1.04 2410 2410
+3 Micron Technology Inc., U.S. 1617 1.43 0.93 1.38 1.13 3696 2394
+4 Samsung Electronics Co., Korea 2474 0.84 0.84 0.84 0.92 2346 2346
+5 Semiconductor Energy Laboratory Co., Japan 403 1.90 1.16 2.32 1.17 2831 1728
+6 Texas Instruments Inc., U.S. 890 1.06 1.06 1.11 0.94 1183 1183
+7 Xilinx Inc., U.S. 261 1.49 1.47 1.87 1.03 1106 1088
+8 SanDisk Corp., U.S. 116 2.51 2.24 2.47 1.04 845 755
+9 Altera Corp., U.S. 202 1.42 1.25 1.70 0.98 822 726
+10 Rambus Inc., U.S. 101 1.73 1.61 1.89 1.29 731 679
+
+Telecom Equipment
+
+1 Cisco Systems Inc., U.S. 676 1.41 1.41 1.28 1.00 1796 1796
+2 Motorola Inc., U.S. 798 1.18 1.18 1.18 0.98 1484 1484
+3 Nokia Corp., Finland 744 1.04 1.04 1.09 1.03 1340 1340
+4 Qualcomm Inc., U.S. 415 1.23 1.23 1.30 1.01 1285 1285
+5 Alcatel-Lucent, France 885 0.92 0.92 0.96 0.96 1002 1002
+6 Finisar Corp., U.S. 126 1.60 1.59 2.01 1.14 515 513
+7 Tekelec, U.S. 44 1.71 1.71 2.19 1.12 475 475
+8 Juniper Networks Inc., U.S. 85 2.18 2.18 1.51 0.84 430 430
+9 Telefonaktiebolaget LM Ericsson, Sweden 390 0.99 0.99 1.04 0.97 388 388
+10 Nortel Networks Corp., Canada 322 1.17 1.17 1.20 0.99 374 374
+
+Telecom Services
+
+1 AT&T Inc., U.S. 763 1.12 1.12 1.16 0.96 1445 1445
+2 Research in Motion Ltd., Canada 88 3.57 2.56 1.21 1.08 1233 882
+3 Siemens AG, Germany 1514 0.67 0.67 0.69 0.99 822 822
+4 Sprint Nextel Corp., U.S. 191 0.99 0.99 0.92 0.95 323 323
+5 Nippon Telegraph & Telephone Corp. (NTT), Japan 237 0.86 0.86 0.96 0.96 298 298
+6 Verizon Communications Inc., U.S. 103 1.46 1.46 1.40 1.04 203 203
+7 InterDigital Communications Corp., U.S. 213 0.84 0.75 0.79 1.01 225 201
+8 NTT DoCoMo Inc. (subsidiary of NTT), Japan 140 0.69 0.69 0.60 0.95 102 102
+9 BenQ Corp., Taiwan 138 0.53 0.53 0.87 0.96 85 85
+10 Qwest Communications International Inc., U.S. 39 0.94 0.94 1.23 1.05 68 68
+
+Source: 1790 Analytics
+
+The number for 2006 U.S. Patents is a proxy for relative patent prowess worldwide. The Pipeline Power score is derived by multiplying the company's patent count by the product of four other variables. Pipeline Growth (not shown here) represents the firm's 2006 patent activity, relative to its average performance in the five previous years. For the other three variables, a score above 1.00 indicates that the company performed better than average in its technology class; below 1.00 indicates worse than average performance. Pipeline Impact indicates how frequently all 2006 patents cited a company's patents from the previous five years. Pipeline Generality is a measure of the variety of technologies drawing on a company's patents. Pipeline Originality measures the variety of the technologies upon which an organization's patents build. Adjusted Pipeline Impact eliminates self-citation. The final score, Adjusted Pipeline Power, is an estimate of a company's overall patent power. For the complete data, which include all of the top 20 companies in each category, as well as the Pipeline Growth and percentage of self-citation numbers, see http://spectrum.ieee.org/nov07/scorecard."
+rdcl,00770279.tif,paddleocr+llm,,1.1410934744268078,0.848824494259158,0.20933521923620935,0.26102292768959434,0.23233908948194662,8.52928369998699,"Adjusted
+Adjusted
+public imagination was the dispute over the technology of
+Rank Company/Organization, Country
+Impact
+Impact
+Pipeline
+Pipeline
+Pipeline
+Pipeline
+Pipeline
+Pipeline
+the BlackBerry personal communicator—which went on
+for years between Research in Motion, of Waterloo, Ont.,
+Semiconductor Equipment Manufacturing
+Canada and NTP, a patent holding company in McLean, Va.
+Finally, last year RIM paid NTP upward of $600 million, com-
+1 ASML Holding NV, Netherlands
+297
+1.48
+1.16
+1.92
+1.09
+1897
+1491
+plying with a court judgment.
+2 KLA-Tencor Corp., U.S.
+127
+2.81
+2.45
+2.88
+0.98
+1632
+1427
+3 Applied Materials Inc., U.S.
+369
+1.74
+1.62
+1.91
+1.15
+1397
+1298
+4 ASM International NV,
+95
+3.97
+3.97
+3.03
+1.06
+1060
+1060
+Netherlands
+5 FormFactor Inc., U.S.
+36
+5.00
+5.00
+2.87
+1.25
+726
+726
+6 Micronic Laser Systems AB,
+14
+5.00
+5.00
+3.68
+1.27
+457
+457
+Sweden
+7 Amberwave Systems Corp., U.S.
+15
+5.00
+4.24
+4.96
+0.99
+426
+362
+8 Tokyo Electron Ltd., Japan
+237
+0.90
+0.90
+1.22
+1.11
+309
+309
+9 Advanced Semiconductor
+83
+1.44
+1.44
+1.58
+0.88
+306
+306
+Engineering Inc., Taiwan
+10 Aixtron AG, Germany
+13
+5.00
+5.00
+3.72
+1.06
+257
+257
+Semiconductor Manufacturing
+1 Intel Corp., U.S.
+1961
+1.18
+1.18
+1.23
+1.04
+3752
+3752
+2 Broadcom Corp., U.S.
+661
+1.51
+1.51
+1.47
+1.04
+2410
+2410
+3 Micron Technology Inc., U.S.
+1617
+1.43
+0.93
+1.13
+9698
+2394
+4 Samsung Electronics Co., Korea
+2474
+0.84
+0.84
+0.92
+2346
+2346
+5 Semiconductor Energy
+403
+1.90
+1.16
+2.32
+1.17
+2831
+1728
+Laboratory Co., Japan
+6 Texas Instruments Inc., U.S.
+890
+1.06
+1.06
+1.11
+0.94
+1183
+1183
+7 Xilinx Inc., U.S.
+261
+1.49
+1.47
+1.87
+1.03
+1106
+1088
+8 SanDisk Corp., U.S.
+116
+2.51
+2.24
+2.47
+755
+9 Altera Corp., U.S.
+202
+1.42
+1.70
+726
+10 Rambus Inc., U.S.
+101
+1.73
+1.61
+1.89
+1.29
+731
+679
+Telecom Equipment
+1 Cisco Systems Inc., U.S.
+676
+1.41
+1.41
+1.28
+1.00
+1796
+1796
+2 Motorola Inc., U.S.
+798
+1.18
+1.18
+1.18
+0.98
+1484
+1484
+3 Nokia Corp., Finland
+744
+1.04
+1.04
+1.09
+1.03
+1340
+1340
+4 Qualcomm Inc., U.S.
+415
+1.23
+1.23
+1.30
+1.01
+1285
+1285
+5 Alcatel-Lucent, France
+885
+0.92
+0.92
+0.96
+0.96
+1002
+1002
+6 Finisar Corp., U.S.
+126
+1.60
+1.59
+2.01
+1.14
+515
+513
+7 Tekelec, U.S.
+44
+1.71
+1.71
+2.19
+1.12
+475
+475
+8 Juniper Networks Inc., U.S.
+85
+2.18
+2.18
+1.51
+0.84
+430
+430
+9 Telefonaktiebolaget LM Ericsson,
+390
+0.99
+0.99
+1.04
+0.97
+388
+388
+Sweden
+10 Nortel Networks Corp., Canada
+322
+1.17
+1.17
+1.20
+0.99
+374
+374
+Telecom Services
+1 AT&T Inc., U.S.
+763
+1.12
+1.12
+1.16
+0.96
+1445
+1445
+2 Research in Motion Ltd., Canada
+88
+3.57
+2.56
+1.21
+1.08
+1233
+882
+3 Siemens AG, Germany
+1514
+0.67
+0.67
+0.69
+0.99
+822
+822
+4 Sprint Nextel Corp., U.S.
+191
+0.99
+0.99
+0.92
+0.95
+323
+323
+5 Nippon Telegraph & Telephone
+237
+0.86
+0.86
+0.96
+0.96
+298
+298
+Corp. (NTT), Japan
+6 Verizon Communications Inc.,
+103
+1.46
+1.46
+1.40
+1.04
+203
+203
+U.S.
+7 InterDigital Communications
+213
+0.84
+0.75
+0.79
+1.01
+225
+201
+Corp.,U.S
+8 NTT DoCoMo Inc. (subsidiary
+140
+0.69
+0.69
+0.60
+0.95
+102
+102
+of NTT),Japan
+9 BenQ Corp., Taiwan
+138
+0.53
+0.53
+0.87
+0.96
+85
+85
+10 Qwest Communications
+39
+0.94
+0.94
+1.23
+1.05
+68
+68
+The number for 2006 U.S. Patents is a proxy for relative patent prowess worldwide.
+The Pipeline Power score is derived by multiplying the company's patent count by
+the product of four other variables. Pipeline Growth (not shown here) represents
+the firm's 2006 patent activity, relative to its average performance in the five
+previous years. For the other three variables, a score above 1.00 indicates that
+the company performed better than average in its technology class; below
+1.00 indicates worse than average performance. Pipeline Impact indicates how
+frequently all 2006 patents cited a company's patents from the previous five
+years. Pipeline Generality is a measure of the variety of technologies drawing on a
+company's patents. Pipeline Originality measures the variety of the technologies
+upon which an organization's patents build. Adjusted Pipeline Impact eliminates
+self-citation. The final score, Adjusted Pipeline Power, is an estimate of a
+company's overall patent power. For the complete data, which include all of the top
+20 companies in each category, as well as the Pipeline Growth and percentage of
+self-citation numbers, see http://spectrum.ieee.org/nov07/scorecard."
+rdcl,00770279.tif,paddleocr+llm_reconciled,,1.1216931216931216,0.8367960634226354,0.15781487101669195,0.18342151675485008,0.1696574225122349,8.617677600006573,"Semiconductor Equipment Manufacturing
+
+1 ASML Holding NV, Netherlands 297 1.48 1.16 1.92 1.09 1.897 1.491
+2 KLA-Tencor Corp., U.S. 127 2.81 2.45 2.88 0.98 1.632 1.427
+3 Applied Materials Inc., U.S. 369 1.74 1.62 1.91 1.15 1.397 1.298
+4 ASM International NV, Netherlands 95 3.97 3.97 3.03 1.06 1.060 1.060
+5 FormFactor Inc., U.S. 36 5.00 5.00 2.87 1.25 726 726
+6 Micron Laser Systems AB, Sweden 14 5.00 5.00 3.68 1.27 457 457
+7 Amberwave Systems Corp., U.S. 15 5.00 4.24 4.96 0.99 426 362
+8 Tokyo Electron Ltd., Japan 237 0.90 0.90 1.22 1.11 309 309
+9 Advanced Semiconductor Engineering Inc., Taiwan 83 1.44 1.44 1.58 0.88 306 306
+10 Aixtron AG, Germany 13 5.00 5.00 3.72 1.06 257 257
+
+Semiconductor Manufacturing
+
+1 Intel Corp., U.S. 1961 1.18 1.18 1.23 1.04 3752 3752
+2 Broadcom Corp., U.S. 661 1.51 1.51 1.47 1.04 2410 2410
+3 Micron Technology Inc., U.S. 1617 1.43 0.93 1.13 1.13 3696 2394
+4 Samsung Electronics Co., Korea 2474 0.84 0.84 0.84 0.92 2346 2346
+5 Semiconductor Energy Laboratory Co., Japan 403 1.90 1.16 2.32 1.17 2831 1728
+6 Texas Instruments Inc., U.S. 890 1.06 1.06 1.11 0.94 1183 1183
+7 Xilinx Inc., U.S. 261 1.49 1.47 1.87 1.03 1106 1088
+8 SanDisk Corp., U.S. 116 2.51 2.24 2.47 1.04 845 755
+9 Altera Corp., U.S. 202 1.42 1.25 1.70 0.98 822 726
+10 Rambus Inc., U.S. 101 1.73 1.61 1.89 1.29 731 679
+
+Telecom Equipment
+
+1 Cisco Systems Inc., U.S. 676 1.41 1.41 1.28 1.00 1796 1796
+2 Motorola Inc., U.S. 798 1.18 1.18 1.18 0.98 1484 1484
+3 Nokia Corp., Finland 744 1.04 1.04 1.09 1.03 1340 1340
+4 Qualcomm Inc., U.S. 415 1.23 1.23 1.30 1.01 1285 1285
+5 Alcatel-Lucent, France 885 0.92 0.92 0.96 0.96 1002 1002
+6 Finisar Corp., U.S. 126 1.60 1.59 2.01 1.14 515 513
+7 Tekelec, U.S. 44 1.71 1.71 2.19 1.12 475 475
+8 Juniper Networks Inc., U.S. 85 2.18 2.18 1.51 0.84 430 430
+9 Telefonaktiebolaget LM Ericsson, Sweden 390 0.99 0.99 1.04 0.97 388 388
+10 Nortel Networks Corp., Canada 322 1.17 1.17 1.20 0.99 374 374
+
+Telecom Services
+
+1 AT&T Inc., U.S. 763 1.12 1.12 1.16 0.96 1445 1445
+2 Research in Motion Ltd., Canada 88 3.57 2.56 1.21 1.08 1233 882
+3 Siemens AG, Germany 1514 0.67 0.67 0.69 0.99 822 822
+4 Sprint Nextel Corp., U.S. 191 0.99 0.99 0.92 0.95 323 323
+5 Nippon Telegraph & Telephone Corp. (NTT), Japan 237 0.86 0.86 0.96 0.96 298 298
+6 Verizon Communications Inc., U.S. 103 1.46 1.46 1.40 1.04 203 203
+7 InterDigital Communications Corp., U.S. 213 0.84 0.75 0.79 1.01 225 201
+8 NTT DoCoMo Inc. (subsidiary of NTT), Japan 140 0.69 0.69 0.60 0.95 102 102
+9 BenQ Corp., Taiwan 138 0.53 0.53 0.87 0.96 85 85
+10 Qwest Communications International Inc., U.S. 39 0.94 0.94 1.23 1.05 68 68
+
+Source: 1790 Analytics
+
+The number for 2006 U.S. Patents is a proxy for relative patent prowess worldwide. The Pipeline Power score is derived by multiplying the company's patent count by the product of four other variables. Pipeline Growth (not shown here) represents the firm's 2006 patent activity, relative to its average performance in the five previous years. For the other three variables, a score above 1.00 indicates that the company performed better than average in its technology class; below 1.00 indicates worse than average performance. Pipeline Impact indicates how frequently all 2006 patents cited a company's patents from the previous five years. Pipeline Generality is a measure of the variety of technologies drawing on a company's patents. Pipeline Originality measures the variety of the technologies upon which an organization's patents build. Adjusted Pipeline Impact eliminates self-citation. The final score, Adjusted Pipeline Power, is an estimate of a company's overall patent power. For the complete data, which include all of the top 20 companies in each category, as well as the Pipeline Growth and percentage of self-citation numbers, see http://spectrum.ieee.org/nov07/scorecard."
+rdcl,00770357.tif,paddleocr,0.9839767447437149,0.7579185520361991,0.6604438182458612,0.899103139013453,0.9072398190045249,0.9031531531531533,1.171781099983491,"Briefing
+NUMBERS
+Verbatim
+CASINOS
+19,078
+'Chill out, and let everybody have
+Residents per sq km in Macau, which has
+passed Monaco as the world's most crowded
+their say. We're going to win
+gambling enclave
+this election.
+$36,357
+BILL cLINToN, urging Democrats to allow the
+U.S. primary process to play out, in a speech at
+Per capita GDP of Macau, making it Asia's
+California's Democratic Party convention
+richest place
+IMMIGRATION
+'For the first time in history, we.
+304.000
+are no longer on top..
+Number of immigrant criminals currently in
+U.S. jails who are eligible for deportation.
+MONSIGNOR VITTORIO FORMENTI, on
+Immigration and Customs Enforcement
+new Vatican data indicating that Catholics
+officials estimate that figure could rise as
+are no longer the world's largest religious
+high as 455,000 in coming years.
+group. Muslims now make up 19.2% of the
+population, while Catholics constitute 17.4%
+21.8million
+Estimated number of non-naturalized
+immigrants, both legal and illegal, currently
+living in the U.S. Immigrants make up roughly
+Everything will be in ashes, not just a sea of fire, if our
+7% of the country's population.
+advanced pre-emptive strike once begins.'
+AIRPORTS
+NORTH KOREAN STATE NEWS AGENCY, threatening South Korea with destruction.
+Relations between the countries have soured due to North Korea's continuing.
+28,000
+intransigence over its nuclear program and the South's tougher negotiating tactics
+Number of bags put into temporary storage
+when an automated baggage-handling
+system malfunctioned during the launch
+of a modern new terminal at London's
+I think boycotting the opening
+Heathrow airport
+ceremony, which really gives respect to
+the Chinese government, is something
+that should be kept on the table.'
+NANcy PELosI, U.S. Speaker of the House, recommending
+that the U.S. consider not attending the Games' premiere
+to protest the Chinese crackdown in Tibet
+Something is better than nothing.
+KYAw HsAn, Burma's Information Minister, on the
+junta's proposed new constitution, which would
+$8.56aillion
+establish a civilian government but allows the
+military to maintain effective control of the country
+Cost of the new terminal at Heathrow. During
+a glitch-filled first four days of operation
+nearly 250 flights in and out of the new
+facility were canceled
+The interests of Ireland demand that the
+FOOD
+national dialogue not be deflected by ...
+$360
+my life, my lifestyle and my finances.
+Price per metric ton of rice in late 2007
+BERTIE AHERN, Irish Prime Minister, resigning amid
+controversy over his financial affairs
+$760
+Price on March 27. Spiking prices have
+raised fears across Asia and Africa of food
+MORE AT TIME.COM
+shortages, hoarding and social unrest
+Sources: Los Angeles Times; Reuters; Korean Central News Agency; A.P.; Reuters; A.P.
+Wall Street Journal(2)
+: South China Morning Post(2); Wall Street Journal(2); BBC (2);
+12
+TIME April 14,2008"
+rdcl,00770357.tif,llm_only,,0.09049773755656108,0.04966537513208876,0.9128540305010894,0.9479638009049773,0.9300776914539401,6.59666229999857,"Verbatim
+
+'Chill out, and let everybody have their say. We're going to win this election.'
+
+BILL CLINTON, urging Democrats to allow the U.S. primary process to play out, in a speech at California's Democratic Party convention
+
+'For the first time in history, we are no longer on top.'
+
+MONSIGNOR VITTORIO FORMENTI, on new Vatican data indicating that Catholics are no longer the world's largest religious group. Muslims now make up 19.2% of the population, while Catholics constitute 17.4%
+
+'Everything will be in ashes, not just a sea of fire, if our advanced pre-emptive strike once begins.'
+
+NORTH KOREAN STATE NEWS AGENCY, threatening South Korea with destruction. Relations between the countries have soured due to North Korea's continuing intransigence over its nuclear program and the South's tougher negotiating tactics
+
+'I think boycotting the opening ceremony, which really gives respect to the Chinese government, is something that should be kept on the table.'
+
+NANCY PELOSI, U.S. Speaker of the House, recommending that the U.S. consider not attending the Games' premiere to protest the Chinese crackdown in Tibet
+
+'Something is better than nothing.'
+
+KYAW HSAN, Burma's Information Minister, on the junta's proposed new constitution, which would establish a civilian government but allows the military to maintain effective control of the country
+
+'The interests of Ireland demand that the national dialogue not be deflected by ... my life, my lifestyle and my finances.'
+
+BERTIE AHERN, Irish Prime Minister, resigning amid controversy over his financial affairs
+
+NUMBERS
+
+CASINOS
+19,078
+Residents per sq km in Macau, which has passed Monaco as the world's most crowded gambling enclave
+$36,357
+Per capita GDP of Macau, making it Asia's richest place
+
+IMMIGRATION
+304,000
+Number of immigrant criminals currently in U.S. jails who are eligible for deportation. Immigration and Customs Enforcement officials estimate that figure could rise as high as 455,000 in coming years
+21.8 million
+Estimated number of non-naturalized immigrants, both legal and illegal, currently living in the U.S. Immigrants make up roughly 7% of the country's population
+
+AIRPORTS
+28,000
+Number of bags put into temporary storage when an automated baggage-handling system malfunctioned during the launch of a modern new terminal at London's Heathrow airport
+
+$8.56 billion
+Cost of the new terminal at Heathrow. During a glitch-filled first four days of operation, nearly 250 flights in and out of the new facility were canceled
+
+FOOD
+$360
+Price per metric ton of rice in late 2007
+$760
+Price on March 27. Spiking prices have raised fears across Asia and Africa of food shortages, hoarding and social unrest
+
+Sources: South China Morning Post (2); Wall Street Journal (2); BBC (2); Wall Street Journal (2)
+
+LEFT COLUMN, FROM TOP: JAMIE LIECHT, THE NEW YORK TIMES; EPP, PAUL J. RICHARDS, GETTY IMAGES; HAN HUATAN, REUTERS; NIALL CROSBY, PA; RIGHT COLUMN, PA PHOTOS, LADYD"
+rdcl,00770357.tif,paddleocr+llm,,0.7579185520361991,0.6604438182458612,0.899103139013453,0.9072398190045249,0.9031531531531533,3.214020299958065,"Briefing
+NUMBERS
+Verbatim
+CASINOS
+19,078
+'Chill out, and let everybody have
+Residents per sq km in Macau, which has
+passed Monaco as the world's most crowded
+their say. We're going to win
+gambling enclave
+this election.
+$36,357
+BILL cLINToN, urging Democrats to allow the
+U.S. primary process to play out, in a speech at
+Per capita GDP of Macau, making it Asia's
+California's Democratic Party convention
+richest place
+IMMIGRATION
+'For the first time in history, we.
+304.000
+are no longer on top..
+Number of immigrant criminals currently in
+U.S. jails who are eligible for deportation.
+MONSIGNOR VITTORIO FORMENTI, on
+Immigration and Customs Enforcement
+new Vatican data indicating that Catholics
+officials estimate that figure could rise as
+are no longer the world's largest religious
+high as 455,000 in coming years.
+group. Muslims now make up 19.2% of the
+population, while Catholics constitute 17.4%
+21.8million
+Estimated number of non-naturalized
+immigrants, both legal and illegal, currently
+living in the U.S. Immigrants make up roughly
+Everything will be in ashes, not just a sea of fire, if our
+7% of the country's population.
+advanced pre-emptive strike once begins.'
+AIRPORTS
+NORTH KOREAN STATE NEWS AGENCY, threatening South Korea with destruction.
+Relations between the countries have soured due to North Korea's continuing.
+28,000
+intransigence over its nuclear program and the South's tougher negotiating tactics
+Number of bags put into temporary storage
+when an automated baggage-handling
+system malfunctioned during the launch
+of a modern new terminal at London's
+I think boycotting the opening
+Heathrow airport
+ceremony, which really gives respect to
+the Chinese government, is something
+that should be kept on the table.'
+NANcy PELosI, U.S. Speaker of the House, recommending
+that the U.S. consider not attending the Games' premiere
+to protest the Chinese crackdown in Tibet
+Something is better than nothing.
+KYAw HsAn, Burma's Information Minister, on the
+junta's proposed new constitution, which would
+$8.56aillion
+establish a civilian government but allows the
+military to maintain effective control of the country
+Cost of the new terminal at Heathrow. During
+a glitch-filled first four days of operation
+nearly 250 flights in and out of the new
+facility were canceled
+The interests of Ireland demand that the
+FOOD
+national dialogue not be deflected by ...
+$360
+my life, my lifestyle and my finances.
+Price per metric ton of rice in late 2007
+BERTIE AHERN, Irish Prime Minister, resigning amid
+controversy over his financial affairs
+$760
+Price on March 27. Spiking prices have
+raised fears across Asia and Africa of food
+MORE AT TIME.COM
+shortages, hoarding and social unrest
+Sources: Los Angeles Times; Reuters; Korean Central News Agency; A.P.; Reuters; A.P.
+Wall Street Journal(2)
+: South China Morning Post(2); Wall Street Journal(2); BBC (2);
+12
+TIME April 14,2008"
+rdcl,00770357.tif,paddleocr+llm_reconciled,,0.1515837104072398,0.09827404015498414,0.870020964360587,0.9389140271493213,0.9031556039173013,3.2708600999903865,"'Chill out, and let everybody have their say. We're going to win this election.'
+
+BILL CLINTON, urging Democrats to allow the U.S. primary process to play out, in a speech at California's Democratic Party convention
+
+'For the first time in history, we are no longer on top.'
+
+MONSIGNOR VITTORIO FORMENTI, on new Vatican data indicating that Catholics are no longer the world's largest religious group. Muslims now make up 19.2% of the population, while Catholics constitute 17.4%
+
+'Everything will be in ashes, not just a sea of fire, if our advanced pre-emptive strike once begins.'
+
+NORTH KOREAN STATE NEWS AGENCY, threatening South Korea with destruction. Relations between the countries have soured due to North Korea's continuing intransigence over its nuclear program and the South's tougher negotiating tactics
+
+'I think boycotting the opening ceremony, which really gives respect to the Chinese government, is something that should be kept on the table.'
+
+NANCY PELOSI, U.S. Speaker of the House, recommending that the U.S. consider not attending the Games' premiere to protest the Chinese crackdown in Tibet
+
+'Something is better than nothing.'
+
+KYAW HSAN, Burma's Information Minister, on the junta's proposed new constitution, which would establish a civilian government but allows the military to maintain effective control of the country
+
+'The interests of Ireland demand that the national dialogue not be deflected by ... my life, my lifestyle and my finances.'
+
+BERTIE AHERN, Irish Prime Minister, resigning amid controversy over his financial affairs
+
+NUMBERS
+
+CASINOS
+19,078
+Residents per sq km in Macau, which has passed Monaco as the world's most crowded gambling enclave
+$36,357
+Per capita GDP of Macau, making it Asia's richest place
+
+IMMIGRATION
+304,000
+Number of immigrant criminals currently in U.S. jails who are eligible for deportation. Immigration and Customs Enforcement officials estimate that figure could rise as high as 455,000 in coming years
+21.8 million
+Estimated number of non-naturalized immigrants, both legal and illegal, currently living in the U.S. Immigrants make up roughly 7% of the country's population
+
+AIRPORTS
+28,000
+Number of bags put into temporary storage when an automated baggage-handling system malfunctioned during the launch of a modern new terminal at London's Heathrow airport
+
+$8.56 billion
+Cost of the new terminal at Heathrow. During a glitch-filled first four days of operation, nearly 250 flights in and out of the new facility were canceled
+
+FOOD
+$360
+Price per metric ton of rice in late 2007
+$760
+Price on March 27. Spiking prices have raised fears across Asia and Africa of food shortages, hoarding and social unrest
+
+Sources: Los Angeles Times; Reuters; Korean Central News Agency; A.P.; Reuters; A.P.
+Wall Street Journal (2)
+BBC (2)
+South China Morning Post (2)
+Wall Street Journal (2)
+
+LEFT COLUMN, FROM TOP: JAMIE LIECHT, THE NEW YORK TIMES; EPP, PAUL J. RICHARDS, GETTY IMAGES; HAN HUATAN, REUTERS; NIALL CROSBY, PA; RIGHT COLUMN, PA PHOTOS, LADYD
+
+The IMAGE is the ultimate source of truth"
+rdcl,00770395.tif,paddleocr,0.9832270574569703,0.06493506493506493,0.010638297872340425,0.935064935064935,0.935064935064935,0.935064935064935,0.8954149999772198,"Mr.
+Tough
+Talk
+He knows how to lead after
+a terrorist attack. But the
+key is preventing one in the
+first place. Does Giuliani
+really have what it takes?
+BY AMANDA RIPLEY
+'We haven't been
+attacked because
+we've been strong,
+because we've been
+on offense.'
+GIULIANI, MAY 20, 2007
+But
+retired Lieut. General
+William Odom of the
+conservative Hudson
+Institute counters, 'We're
+fighting them over there,
+and the consequence
+has been that we have
+essentially revived
+al-Qaeda'"
+rdcl,00770395.tif,llm_only,,0.09090909090909091,0.014893617021276596,0.9090909090909091,0.9090909090909091,0.9090909090909091,1.5908377000014298,"Mr. Tough Talk
+He knows how to lead after a terrorist attack. But the key is preventing one in the first place. Does Giuliani really have what it takes?
+BY AMANDA RIPLEY
+‘We haven’t been attacked because we’ve been strong, because we’ve been on offense.’
+—GIULIANI, MAY 20, 2007
+But
+retired Lieut. General William Odom of the conservative Hudson Institute counters, ‘We’re fighting them over there, and the consequence has been that we have essentially revived al-Qaeda.’"
+rdcl,00770395.tif,paddleocr+llm,,0.06493506493506493,0.010638297872340425,0.935064935064935,0.935064935064935,0.935064935064935,0.7802768999827094,"Mr.
+Tough
+Talk
+He knows how to lead after
+a terrorist attack. But the
+key is preventing one in the
+first place. Does Giuliani
+really have what it takes?
+BY AMANDA RIPLEY
+'We haven't been
+attacked because
+we've been strong,
+because we've been
+on offense.'
+GIULIANI, MAY 20, 2007
+But
+retired Lieut. General
+William Odom of the
+conservative Hudson
+Institute counters, 'We're
+fighting them over there,
+and the consequence
+has been that we have
+essentially revived
+al-Qaeda'"
+rdcl,00770395.tif,paddleocr+llm_reconciled,,0.05194805194805195,0.010638297872340425,0.948051948051948,0.948051948051948,0.948051948051948,0.7236404999857768,"Mr. Tough Talk
+He knows how to lead after a terrorist attack. But the key is preventing one in the first place. Does Giuliani really have what it takes?
+BY AMANDA RIPLEY
+'We haven’t been attacked because we’ve been strong, because we’ve been on offense.'
+—GIULIANI, MAY 20, 2007
+But
+retired Lieut. General William Odom of the conservative Hudson Institute counters, 'We’re fighting them over there, and the consequence has been that we have essentially revived al-Qaeda.'"
+rdcl,00770637.tif,paddleocr,0.9878249262508593,0.8900928792569659,0.699435318275154,0.8942307692307693,0.8637770897832817,0.8787401574803149,1.3233880999614485,"THE VAST AND VARIED WORLD of advanced
+military technology, the U.S. Army's proposed
+biggest northe sexiest. Butit was veryimportant.
+to the U.S. Army. The Army desperately needed.
+the ACS to replace its Guardrails, a fleet of small, piloteo
+The Army was so keen on the ACs,  Army canceled the program 18 months
+as the mid-199os, the largest of these cost
+in fact, that it showcased the program to after it formally began, paying Lockheed
+tens of billions of dollars. Today, some, like
+Congress and the American public as an
+$20o million for its trouble. The Army
+the Army's Future Combat Systems, now
+example of cost-efficient and timely pro-  is now faced with spending $462 million
+range in the hundreds of billions. Topping
+curement. The service was still smarting
+over the next eight years to keep those
+the charts is the F-35 jet fighter, which is
+from several high-profile failures, includ-
+old Guardrails flying.
+expected to cost taxpayers an astounding
+ing the cancellations of the Crusader how-
+To summarize: a big, basic technolog-
+$1 trillion to develop, purchase, and oper-
+itzer and the Comanche helicopter. And so,
+ical problem emerged long after such an
+ate. That sum is close to what the United
+in August 2oo4, when the Army awarded
+obstacle should have been spotted and
+States spent to fight both the Korean and
+a US$879 million five-year contract for the
+resolved, in a program that would have
+Vietnam wars.
+ACS to a team from Lockheed Martin and
+been hugely over budget and behind
+The spiraling costs are linked to sched-
+the Brazilian aircraft company Embraer, it
+schedule had it been left to run its course.
+ule delays that are equally troubling. In
+had high hopes. Lockheed did too: it stood
+But those factors aren't what made the ACS
+2007, the GAO estimated that current pro-
+to earn an additional $7 billion once the
+unusual. The Government Accountability
+grams in development were experiencing
+plane entered production.
+Office, the U.S. Congress's investigative
+an average delay of 21 months, with a few
+Almost immediately, things started
+arm, recently scrutinized 72 major defense
+programs nearly a decade behind sched-
+to go wrong. Barely four months after
+programs and found that only 11 of them
+ule. A 2007 GAO report to Congress noted
+signing the paperwork, the contractors
+were on time, on budget, and meeting per-
+that because of such delays and cost over-
+revealed that their aircraft, based on an
+formance criteria. No, what set the ACS
+runs, ""not only is the buying power of the
+Embraer commercial jet, was rated for
+apart was that it was not allowed to lin-
+government reduced and opportunities
+only 9 gs of force, not the 16 that the Army
+ger for years, racking up more costs and
+to make other investments lost, but the
+wanted. Fixing the problem drove up the
+delays-it was actually canceled. Less
+warfighter receives less than promised.""
+plane's weight, putting it 140o kilograms
+than 5 percent of major defense programs
+Behind the deterioration is a conver-
+over its safety threshold.
+ever suffer that fate, the GAO says.
+gence of factors, say analysts both inside
+A panel brought in to assess the ACS
+Problems in defense acquisitions have
+and outside the Defense Department. New
+concluded that the program was ""un-
+existed for decades. What's new is the eco-
+military systems are more technologi-
+executable"" and estimated it would cost
+nomic scale. The Pentagon now spends
+cally complex than ever before, and they
+at least another $9oo million and two
+about $21 million every hour to develop and
+rely increasingly on unproven technolo-
+more years to get it back on track. So the
+procure new defense systems. As recently
+gies. Defense programs are now ""so mas-
+TOTALCOSTOFF35FIGHTERPROGRAM
+$1 TRILLION
+WILLEOUALTHECOMBINEDOUTLAYS
+FOR FIGHTING THE KOREAN AND VIETNAM WARS
+28 INT : IEEE SPECTRUM : NOVEMBER 2008
+WWW.SPECTRUM.IEEE.ORG"
+rdcl,00770637.tif,llm_only,,0.05572755417956656,0.044661190965092405,0.9854604200323102,0.9442724458204335,0.9644268774703557,4.557880999986082,"THE VAST AND VARIED WORLD of advanced
+military technology, the U.S. Army’s proposed
+Aerial Common Sensor aircraft was neither the
+biggest nor the sexiest. But it was very important
+to the U.S. Army. The Army desperately needed
+the ACS to replace its Guardrails, a fleet of small, piloted
+reconnaissance aircraft that first began flying in the mid-1970s.
+The Army was so keen on the ACS,
+in fact, that it showcased the program to
+Congress and the American public as an
+example of cost-efficient and timely procurement. The service was still smarting
+from several high-profile failures, including
+the cancellations of the Crusader howitzer and the Comanche helicopter. And so,
+in August 2004, when the Army awarded
+a US $879 million five-year contract for the
+ACS to a team from Lockheed Martin and
+the Brazilian aircraft company Embraer, it
+had high hopes. Lockheed did too: it stood
+to earn an additional $7 billion once the
+plane entered production.
+Almost immediately, things started
+to go wrong. Barely four months after
+signing the paperwork, the contractors
+revealed that their aircraft, based on an
+Embraer commercial jet, was rated for
+only 9 gs of force, not the 16 that the Army
+wanted. Fixing the problem drove up the
+plane’s weight, putting it 1400 kilograms
+over its safety threshold.
+A panel brought in to assess the ACS
+concluded that the program was “un-
+executable” and estimated it would cost
+at least another $900 million and two
+more years to get it back on track. So the
+Army canceled the program 18 months
+after it formally began, paying Lockheed
+$200 million for its trouble. The Army
+is now faced with spending $462 million
+over the next eight years to keep those
+old Guardrails flying.
+To summarize: a big, basic technological
+obstacle should have been spotted and
+resolved, in a program that would have
+been hugely over budget and behind
+schedule had it been left to run its course.
+But those factors aren’t what made the ACS
+unusual. The Government Accountability
+Office, the U.S. Congress’s investigative
+arm, recently scrutinized 72 major defense
+programs and found that only 11 of them
+were on time, on budget, and meeting
+performance criteria. No, what set the ACS
+apart was that it was not allowed to linger
+for years, racking up more costs and
+delays—it was actually canceled. Less
+than 5 percent of major defense programs
+ever suffer that fate, the GAO says.
+Problems in defense acquisitions have
+existed for decades. What’s new is the economic scale. The Pentagon now spends
+about $21 million every hour to develop and
+procure new defense systems. As recently
+as the mid-1990s, the largest of these cost
+tens of billions of dollars. Today, some, like
+the Army’s Future Combat Systems, now
+range in the hundreds of billions. Topping
+the charts is the F-35 jet fighter, which is
+expected to cost taxpayers an astounding
+$1 trillion to develop, purchase, and operate.
+That sum is close to what the United
+States spent to fight both the Korean and
+Vietnam wars.
+The spiraling costs are linked to schedule
+delays that are equally troubling. In
+2007, the GAO estimated that current programs in development were experiencing
+an average delay of 21 months, with a few
+programs nearly a decade behind schedule. A 2007 GAO report to Congress noted
+that because of such delays and cost overruns, “not only is the buying power of the
+government reduced and opportunities
+to make other investments lost, but the
+warfighter receives less than promised.”
+Behind the deterioration is a convergence of factors, say analysts both inside
+and outside the Defense Department. New
+military systems are more technologically
+complex than ever before, and they
+rely increasingly on unproven technologies. Defense programs are now “so mas-"
+rdcl,00770637.tif,paddleocr+llm,,0.33746130030959753,0.30544147843942504,0.9584245076586433,0.6780185758513931,0.7941976427923843,3.0217248999979347,"THE VAST AND VARIED WORLD of advanced
+military technology, the U.S. Army's proposed
+biggest nor the sexiest. But it was very important
+to the U.S. Army. The Army desperately needed
+the ACS to replace its Guardrails, a fleet of small, piloted
+reconnaissance aircraft that first began flying in the mid-1970s.
+The Army was so keen on the ACS, in fact, that it showcased the program to
+Congress and the American public as an example of cost-efficient and timely pro-
+urement. The service was still smarting from several high-profile failures, including
+the cancellations of the Crusader howitzer and the Comanche helicopter. And so,
+in August 2004, when the Army awarded a US$879 million five-year contract for the
+ACS to a team from Lockheed Martin and the Brazilian aircraft company Embraer, it
+had high hopes. Lockheed did too: it stood to earn an additional $7 billion once the
+plane entered production.
+Almost immediately, things started to go wrong. Barely four months after signing the
+paperwork, the contractors revealed that their aircraft, based on an Embraer commercial
+jet, was rated for only 9 gs of force, not the 16 that the Army wanted. Fixing the problem
+drove up the plane's weight, putting it 1400 kilograms over its safety threshold.
+A panel brought in to assess the ACS concluded that the program was ""un-
+executable"" and estimated it would cost at least another $900 million and two more
+years to get it back on track. So the Army canceled the program 18 months after it for-
+mally began, paying Lockheed $200 million for its trouble. The Army is now faced with
+spending $462 million over the next eight years to keep those old Guardrails flying.
+To summarize: a big, basic technological problem emerged long after such an obstacle
+should have been spotted and resolved, in a program that would have been hugely over
+budget and behind schedule had it been left to run its course. But those factors aren't what
+made the ACS unusual. The Government Accountability Office, the U.S. Congress's inves-
+tigative arm, recently scrutinized 72 major defense programs and found that only 11 of
+them were on time, on budget, and meeting performance criteria. No, what set the ACS
+apart was that it was not allowed to linger for years, racking up more costs and delays—it
+was actually canceled. Less than 5 percent of major defense programs ever suffer that fate,
+the GAO says.
+Problems in defense acquisitions have existed for decades. What's new is the eco-
+nomic scale. The Pentagon now spends about $21 million every hour to develop and
+procure new defense systems. As recently
+TOTAL COST OF F-35 FIGHTER PROGRAM
+$1 TRILLION
+WILL EQUAL THE COMBINED OUTLAYS
+FOR FIGHTING THE KOREAN AND VIETNAM WARS
+28 INT : IEEE SPECTRUM : NOVEMBER 2008
+WWW.SPECTRUM.IEEE.ORG"
+rdcl,00770637.tif,paddleocr+llm_reconciled,,0.05727554179566564,0.04491786447638604,0.9838449111470113,0.9427244582043344,0.9628458498023716,3.977344000013545,"THE VAST AND VARIED WORLD of advanced
+military technology, the U.S. Army’s proposed
+Aerial Common Sensor aircraft was neither the
+biggest nor the sexiest. But it was very important
+to the U.S. Army. The Army desperately needed
+the ACS to replace its Guardrails, a fleet of small, piloted
+reconnaissance aircraft that first began flying in the mid-1970s.
+The Army was so keen on the ACS,
+in fact, that it showcased the program to
+Congress and the American public as an
+example of cost-efficient and timely procurement. The service was still smarting
+from several high-profile failures, including
+the cancellations of the Crusader howitzer and the Comanche helicopter. And so,
+in August 2004, when the Army awarded
+a US $879 million five-year contract for the
+ACS to a team from Lockheed Martin and
+the Brazilian aircraft company Embraer, it
+had high hopes. Lockheed did too: it stood
+to earn an additional $7 billion once the
+plane entered production.
+Almost immediately, things started
+to go wrong. Barely four months after
+signing the paperwork, the contractors
+revealed that their aircraft, based on an
+Embraer commercial jet, was rated for
+only 9 gs of force, not the 16 that the Army
+wanted. Fixing the problem drove up the
+plane’s weight, putting it 1400 kilograms
+over its safety threshold.
+A panel brought in to assess the ACS
+concluded that the program was “un-
+executable” and estimated it would cost
+at least another $900 million and two
+more years to get it back on track. So the
+Army canceled the program 18 months
+after it formally began, paying Lockheed
+$200 million for its trouble. The Army
+is now faced with spending $462 million
+over the next eight years to keep those
+old Guardrails flying.
+To summarize: a big, basic technological
+obstacle should have been spotted and
+resolved, in a program that would have
+been hugely over budget and behind
+schedule had it been left to run its course.
+But those factors aren’t what made the ACS
+unusual. The Government Accountability
+Office, the U.S. Congress’s investigative
+arm, recently scrutinized 72 major defense
+programs and found that only 11 of them
+were on time, on budget, and meeting
+performance criteria. No, what set the ACS
+apart was that it was not allowed to linger
+for years, racking up more costs and
+delays—it was actually canceled. Less
+than 5 percent of major defense programs
+ever suffer that fate, the GAO says.
+Problems in defense acquisitions have
+existed for decades. What’s new is the economic scale. The Pentagon now spends
+about $21 million every hour to develop and
+procure new defense systems. As recently
+as the mid-1990s, the largest of these cost
+tens of billions of dollars. Today, some, like
+the Army’s Future Combat Systems, now
+range in the hundreds of billions. Topping
+the charts is the F-35 jet fighter, which is
+expected to cost taxpayers an astounding
+$1 trillion to develop, purchase, and operate.
+That sum is close to what the United
+States spent to fight both the Korean and
+Vietnam wars.
+The spiraling costs are linked to schedule
+delays that are equally troubling. In
+2007, the GAO estimated that current programs in development were experiencing
+an average delay of 21 months, with a few
+programs nearly a decade behind schedule. A 2007 GAO report to Congress noted
+that because of such delays and cost overruns, “not only is the buying power of the
+government reduced and opportunities
+to make other investments lost, but the
+warfighter receives less than promised.”
+Behind the deterioration is a convergence of factors, say analysts both inside
+and outside the Defense Department. New
+military systems are more technologically
+complex than ever before, and they
+rely increasingly on unproven technologies. Defense programs are now “so mas"
+rdcl,00770644.tif,paddleocr,0.9830927445608026,0.9171171171171171,0.808641975308642,0.7760968229954615,0.9243243243243243,0.84375,1.3246478000073694,"along with larger-than-life portraits of
+ICELAND
+Qaddafi, the ""Great Leader."".
+Although he as much as anyone is
+responsible for the country's sorry state,
+UNITED
+Qaddafi now perceives Libyans' power-
+KINGDOM
+ful yearning to make up for lost time. In
+IRELAND
+NETHERLANDS
+POLAND
+BELARUS
+RUSSIA
+March, he criticized his government for
+BELGIM GERMANY CZECH
+UKRAINE
+moving too slowly to translate Libya's
+AUSTRIA
+SLOVAKIA
+KAZAKHSTAN
+recent oil and gas windfalls into improve
+FRANCE
+WITZERLAN
+HUNGARY
+ROMANIA
+ments in the average person's quality of
+ITALY
+BOSNIAOVINA
+SERBIA
+BULGARIA
+life, saying that the nation was ""para-
+lyzed by bureaucracy and corruption.""
+PORTUGAL
+SPAIN
+TURKEY
+AZERBAUA!
+Unfortunately, his proposed solution-to
+IRAN
+privatize the ministries by the end of this
+TUNISIA
+year and redistribute oil wealth directly
+ALGERIA
+LEBANON
+RAQ
+to the citizenry--threw government plan-
+MOROCCO
+ISRAEL
+ning into disarray..
+LIBYA
+EGYPT
+The ferment is evident in Faraj al-
+WESEN
+SRUBIA
+Ammari's office at the electric-power
+ministry, the General Electric Company
+NIGER
+CHAD
+of Libya, where the phone seems to ring
+SUDAN
+constantly. ""For the past two years, I've
+BUILDING BLOcs: The electrical grids of Europe, North Africa, and the Middle East form
+been working from, maybe, 8:3o until
+different synchronous blocs. Western North Africa is already tied to Europe's Union for the
+12 at night,' laments the mild-mannered
+Co-ordination of Transmission of Electricity [yellow]. In 2009, Libya, Egypt, Jordan, Syria, and
+engineer. Ammari is preparing his min-
+Lebanon [green] may join that bloc. Energizing existing linkages to Turkey [brown] would ther
+close the Mediterranean Electricity Ring.
+istry for privatization while simultane-
+ously overseeing a massive expansion of
+the Libyan power system. Peak demand
+has been increasing by about 7 percent
+a year, but that rate could soon double
+because of the electricity needed to run
+the massive pumps of Libya's ambitious
+Great Man-Made River, a megaproject of
+wells and aqueducts designed to transport
+water from deep aquifers in the Sahara
+Desert to coastal population centers.
+To meet this challenge, Ammari's
+ministry commissioned a national cen-
+ter to control the country's transmission
+grid; the ministry claims to have more
+than 500o km of 400-kV lines, 25 new
+400-kV substations, and 6ooo Mw of
+natural gas-fired generation under con-
+tract or construction. When that work is
+finished, power transfer across the grid's
+ScUDS TO PLOwsHARES: A new 400-kilovolt substation, located in the sparsely populated
+weakest link-a key east-west connector
+Bir Osta Milad district on the outskirts of Tripoli, Libya, was built on the site of a former Scud
+that failed during the April blackout--will
+missile factory. PHOTo: PETER FAIRLEY
+jump from a few hundred to 2ooo MW.
+""We will be the strongest network south of
+eration capacity within a decade to meet
+up the value chain, by exporting elec-
+the Mediterranean, boasts Ammari.
+projected demand. But generating capac-
+tricity instead of gas. And above all, it
+ity isn't enough, as Libyan leaders were
+yearns to end decades of isolation from
+KEy TEsT of North Africa's
+reminded last April when a blackout
+the international community..
+upgraded power infrastructure
+knocked out power in the eastern half of
+The impact of that history lingers.
+will comein early 2oo9, when Libya
+the country, including its second-largest
+Libya's social infrastructure, including
+is scheduled to try once again to connect
+city, Benghazi, for more than four hours.
+hospitals, educational institutions, and
+with Tunisia. A first attempt in 2005 was
+Subsequent analysis zeroed in on the
+transit systems, remains outdated and
+cut short after just 7 minutes, when slight
+aging 22o-kV lines connecting Libya's
+inadequate. The problems are obvious
+mismatches in North Afriea's ac frequency,
+population centers, which are dispersed
+even to the casual traveler. The roads
+compensated for by the might of the UCTE,
+along the Mediterranean coast.
+between Tripoli and its 197os-era air-
+caused larger-than-expected power flows
+Libya clearly needs a more robust
+port, for example, are run-down and
+in and out of the UCTE that overtaxed
+and stable grid. It also wants to move
+lined with unfinished housing blocks--
+the North African lines. This time around
+5O INT : IEEE SPECTRUM : NOVEMBER 2008
+WWW.SPECTRUM.IEEE.ORG"
+rdcl,00770644.tif,llm_only,,0.8072072072072072,0.8005050505050505,0.8599348534201955,0.9513513513513514,0.9033361847733106,4.860064700013027,"along with larger-than-life portraits of
+Qaddafi, the ""Great Leader.""
+Although he as much as anyone is
+responsible for the country's sorry state,
+Qaddafi now perceives Libyans' powerful
+yearning to make up for lost time. In
+March, he criticized his government for
+moving too slowly to translate Libya's
+recent oil and gas windfalls into improve-
+ments in the average person's quality of
+life, saying that the nation was ""para-
+lyzed by bureaucracy and corruption.""
+Unfortunately, his proposed solution—to
+privatize the ministries by the end of this
+year and redistribute oil wealth directly
+to the citizenry—threw government plan-
+ning into disarray.
+The ferment is evident in Faraj al-
+Ammari's office at the electric-power
+ministry, the General Electric Company
+of Libya, where the phone seems to ring
+constantly. ""For the past two years, I've
+been working from, maybe, 8:30 until
+12 at night,"" laments the mild-mannered
+engineer. Ammari is preparing his min-
+istry for privatization while simultane-
+ously overseeing a massive expansion of
+the Libyan power system. Peak demand
+has been increasing by about 7 percent
+a year, but that rate could soon double
+because of the electricity needed to run
+the massive pumps of Libya's ambitious
+Great Man-Made River, a megaproject of
+wells and aqueducts designed to transport
+water from deep aquifers in the Sahara
+Desert to coastal population centers.
+To meet this challenge, Ammari's
+ministry commissioned a national cen-
+ter to control the country's transmission
+grid; the ministry claims to have more
+than 5000 km of 400-kV lines, 25 new
+400-kV substations, and 6000 MW of
+natural gas-fired generation under con-
+tract or construction. When that work is
+finished, power transfer across the grid's
+weakest link—a key east-west connector
+that failed during the April blackout—will
+jump from a few hundred to 2000 MW.
+""We will be the strongest network south
+of the Mediterranean,"" boasts Ammari.
+A
+KEY TEST of North Africa's
+upgraded power infrastructure
+will come in early 2009, when Libya
+is scheduled to try once again to connect
+with Tunisia. A first attempt in 2005 was
+cut short after just 7 minutes, when slight
+mismatches in North Africa's ac frequency,
+compensated for by the might of the UCTE,
+caused larger-than-expected power flows
+in and out of the UCTE that overtaxed
+the North African lines. This time around
+BUILDING BLOCS: The electrical grids of Europe, North Africa, and the Middle East form
+different synchronous blocs. Western North Africa is already tied to Europe's Union for the
+Co-ordination of Transmission of Electricity [yellow]. In 2009, Libya, Egypt, Jordan, Syria, and
+Lebanon [green] may join that bloc. Energizing existing linkages to Turkey [brown] would then
+close the Mediterranean Electricity Ring.
+SCUDS TO PLOWSHARES: A new 400-kilovolt substation, located in the sparsely populated
+Bir Osta Milad district on the outskirts of Tripoli, Libya, was built on the site of a former Scud
+missile factory. PHOTO: PETER FAIRLEY
+eration capacity within a decade to meet
+projected demand. But generating capac-
+ity isn't enough, as Libyan leaders were
+reminded last April when a blackout
+knocked out power in the eastern half of
+the country, including its second-largest
+city, Benghazi, for more than four hours.
+Subsequent analysis zeroed in on the
+aging 220-kV lines connecting Libya's
+population centers, which are dispersed
+along the Mediterranean coast.
+Libya clearly needs a more robust
+and stable grid. It also wants to move
+up the value chain, by exporting elec-
+tricity instead of gas. And above all, it
+years to end decades of isolation from
+the international community.
+The impact of that history lingers.
+Libya's social infrastructure, including
+hospitals, educational institutions, and
+transit systems, remains outdated and
+inadequate. The problems are obvious
+even to the casual traveler. The roads
+between Tripoli and its 1970s-era air-
+port, for example, are run-down and
+lined with unfinished housing blocks—"
+rdcl,00770644.tif,paddleocr+llm,,0.3855855855855856,0.3627946127946128,0.925531914893617,0.6270270270270271,0.7475832438238453,2.7503777000238188,"along with larger-than-life portraits of
+Qaddafi, the ""Great Leader.""
+Although he as much as anyone is
+responsible for the country's sorry state,
+Qaddafi now perceives Libyans' powerful
+yearning to make up for lost time. In
+March, he criticized his government for
+moving too slowly to translate Libya's
+recent oil and gas windfalls into improve-
+ments in the average person's quality of
+life, saying that the nation was ""para-
+lyzed by bureaucracy and corruption.""
+Unfortunately, his proposed solution-to
+privatize the ministries by the end of this
+year and redistribute oil wealth directly
+to the citizenry--threw government plan-
+ning into disarray.
+The ferment is evident in Faraj al-
+Ammari's office at the electric-power
+ministry, the General Electric Company
+of Libya, where the phone seems to ring
+constantly. ""For the past two years, I've
+been working from, maybe, 8:30 until
+12 at night,"" laments the mild-mannered
+engineer. Ammari is preparing his min-
+istry for privatization while simultane-
+ously overseeing a massive expansion of
+the Libyan power system. Peak demand
+has been increasing by about 7 percent
+a year, but that rate could soon double
+because of the electricity needed to run
+the massive pumps of Libya's ambitious
+Great Man-Made River, a megaproject of
+wells and aqueducts designed to transport
+water from deep aquifers in the Sahara
+Desert to coastal population centers.
+To meet this challenge, Ammari's
+ministry commissioned a national cen-
+ter to control the country's transmission
+grid; the ministry claims to have more
+than 5000 km of 400-kV lines, 25 new
+400-kV substations, and 6000 MW of
+natural gas-fired generation under con-
+tract or construction. When that work is
+finished, power transfer across the grid's
+weakest link-a key east-west connector
+that failed during the April blackout--will
+jump from a few hundred to 2000 MW.
+""We will be the strongest network south of
+the Mediterranean,"" boasts Ammari.
+A
+KEY TEST of North Africa's
+upgraded power infrastructure
+will come in early 2009, when Libya
+is scheduled to try once again to connect
+with Tunisia. A first attempt in 2005 was
+cut short after just 7 minutes, when slight
+mismatches in North Africa's ac frequency,
+compensated for by the might of the UCTE,
+caused larger-than-expected power flows
+in and out of the UCTE that overtaxed
+the North African lines. This time around
+50 INT : IEEE SPECTRUM : NOVEMBER 2008
+WWW.SPECTRUM.IEEE.ORG"
+rdcl,00770644.tif,paddleocr+llm_reconciled,,0.8072072072072072,0.8007856341189674,0.8599348534201955,0.9513513513513514,0.9033361847733106,4.363460699969437,"along with larger-than-life portraits of
+Qaddafi, the ""Great Leader.""
+Although he as much as anyone is
+responsible for the country's sorry state,
+Qaddafi now perceives Libyans' powerful
+yearning to make up for lost time. In
+March, he criticized his government for
+moving too slowly to translate Libya's
+recent oil and gas windfalls into improve-
+ments in the average person's quality of
+life, saying that the nation was ""para-
+lyzed by bureaucracy and corruption.""
+Unfortunately, his proposed solution—to
+privatize the ministries by the end of this
+year and redistribute oil wealth directly
+to the citizenry—threw government plan-
+ning into disarray.
+The ferment is evident in Faraj al-
+Ammari's office at the electric-power
+ministry, the General Electric Company
+of Libya, where the phone seems to ring
+constantly. ""For the past two years, I've
+been working from, maybe, 8:30 until
+12 at night,"" laments the mild-mannered
+engineer. Ammari is preparing his min-
+istry for privatization while simultane-
+ously overseeing a massive expansion of
+the Libyan power system. Peak demand
+has been increasing by about 7 percent
+a year, but that rate could soon double
+because of the electricity needed to run
+the massive pumps of Libya's ambitious
+Great Man-Made River, a megaproject of
+wells and aqueducts designed to transport
+water from deep aquifers in the Sahara
+Desert to coastal population centers.
+To meet this challenge, Ammari's
+ministry commissioned a national cen-
+ter to control the country's transmission
+grid; the ministry claims to have more
+than 5000 km of 400-kV lines, 25 new
+400-kV substations, and 6000 MW of
+natural gas-fired generation under con-
+tract or construction. When that work is
+finished, power transfer across the grid's
+weakest link—a key east-west connector
+that failed during the April blackout—will
+jump from a few hundred to 2000 MW.
+""We will be the strongest network south
+of the Mediterranean,"" boasts Ammari.
+A
+KEY TEST of North Africa's
+upgraded power infrastructure
+will come in early 2009, when Libya
+is scheduled to try once again to connect
+with Tunisia. A first attempt in 2005 was
+cut short after just 7 minutes, when slight
+mismatches in North Africa's ac frequency,
+compensated for by the might of the UCTE,
+caused larger-than-expected power flows
+in and out of the UCTE that overtaxed
+the North African lines. This time around
+BUILDING BLOCS: The electrical grids of Europe, North Africa, and the Middle East form
+different synchronous blocs. Western North Africa is already tied to Europe's Union for the
+Co-ordination of Transmission of Electricity [yellow]. In 2009, Libya, Egypt, Jordan, Syria, and
+Lebanon [green] may join that bloc. Energizing existing linkages to Turkey [brown] would then
+close the Mediterranean Electricity Ring.
+SCUDS TO PLOWSHARES: A new 400-kilovolt substation, located in the sparsely populated
+Bir Osta Milad district on the outskirts of Tripoli, Libya, was built on the site of a former Scud
+missile factory. PHOTO: PETER FAIRLEY
+eration capacity within a decade to meet
+projected demand. But generating capac-
+ity isn't enough, as Libyan leaders were
+reminded last April when a blackout
+knocked out power in the eastern half of
+the country, including its second-largest
+city, Benghazi, for more than four hours.
+Subsequent analysis zeroed in on the
+aging 220-kV lines connecting Libya's
+population centers, which are dispersed
+along the Mediterranean coast.
+Libya clearly needs a more robust
+and stable grid. It also wants to move
+up the value chain, by exporting elec-
+tricity instead of gas. And above all, it
+years to end decades of isolation from
+the international community.
+The impact of that history lingers.
+Libya's social infrastructure, including
+hospitals, educational institutions, and
+transit systems, remains outdated and
+inadequate. The problems are obvious
+even to the casual traveler. The roads
+between Tripoli and its 1970s-era air-
+port, for example, are run-down and
+lined with unfinished housing blocks--"
+rdcl,00771097.tif,paddleocr,0.9878532950826686,0.9581589958158996,0.7599809885931559,0.894808743169399,0.9135285913528591,0.904071773636991,1.3751344999764115,"The Business of Software
+meet a deadline, we get it. Soft-
+approach drains a company's
+MAKIng MOney
+ware developers are able to decode
+commitment batteries faster than
+Some time ago, while conducting a
+this situation quite correctly. We
+anything. It also demonstrates a
+seminar series on the nature of a
+learn that what people say is what
+lack of understanding about the
+software business, I asked the
+people say, but what people do is
+nature of commitment.
+assembled executives: ""...what is
+what is important to them.
+the ultimate goal of your business?
+Doing What You Don't Want
+The almost universal response was
+Committed to Commitment
+to Do
+""to make money."" Now making
+One of my personal favorite ruses
+Commitment is not doing what
+money is a good thing; I am not
+in process change is the ""com-
+you want to do. Doing what you
+against it in any way and candidly
+mitment"" ploy. Without, hope-
+want to do is, well, doing what
+I wouldn't mind being a little bet-
+fully, appearing too cynical I
+you want to do. Commitment is
+ter at it myself. However, if the
+would describe the commitment
+doing what you don't want to
+core goal and purpose of a business
+ploy as follows. A senior execu-
+do--because it is difficult,
+is simply to make money, then the
+tive makes a highly public state-
+expensive, or inconvenient. In
+organization should be a bank or a
+ment about commitment to
+fact, the more you don't want to
+casino. These are the only busi-
+some facet of the business. It
+do something, but continue
+nesses where money is the busi-
+may be quality, customer focus,
+doing it because you believe it to
+ness; all other enterprises have
+technology investment, appropri-
+be the right thing to do, the
+other reasons to exist. It is quite
+ate resourcing of projects, or
+more you are committed to it.
+dangerous for companies to inten-
+attention to the human needs of
+We could actually measure our
+tionally or accidentally get into this
+the work force. It may simply be
+commitment by the quantity of
+mode. When the focus of the exec-
+whatever the current fad is, or
+pain we are willing to endure
+utive management becomes
+the subject of the most popular
+while doing whatever we are
+directed entirely at the making of
+business self-help book. This
+committed to doing. If we really,
+money they may completely abdi.
+public statement is intended to
+really don't want to stick to our
+cate the real purpose of the busi-
+generate enthusiasm on the part
+quality gate process because it is
+ness, to the detriment of all.
+of those affected and who will be
+costly, it slows us down, it is dif-
+When companies do this, the
+tasked to make, participate in, or
+ficult and tedious, or is simply
+leadership may spend its time and
+endure the change. But it often
+inconvenient some of the time,
+energy buying and selling other
+has the reverse effect. Sometimes
+but we continue doing it any-
+businesses hoping to come out
+the statement is simply window
+way, then we are really, really
+ahead financially. The company is
+dressing and nothing is done to
+committed to it.
+gambling; it is playing the market
+implement it. Sometimes, the
+People are very good at detect-
+and acting like a casino. Some-
+commitment does actually
+ing this and separating the com-
+times at the same time, the com-
+receive close attention and per-
+mitted wheat from the rhetorical
+pany may attempt to leverage its
+haps even its share of resources.
+chaff. Too much of the latter and
+asset value by devices such as sell-
+That is, until fulfilling the com-
+people stop believing and invest-
+ing debt. This is, of course, a
+mitment becomes difficult. Or
+ing in change initiatives of any
+company acting like a bank. And
+expensive. Or a less popular fad.
+sort. They adopt compliant behav-
+these are just the legitimate busi-
+Or simply inconvenient. At this
+iors and work on the window-
+nesses---we have seen recently that
+point, the commitment is
+dressing aspects while continuing
+companies can also get into ille-
+shelved, or maybe just fades
+to attempt to provide the organi-
+gally ""making money' by, say,
+away, to be replaced by the next
+zation with what they think it
+cooking the books.
+trendy initiative or the next fad.
+really wants as evidenced by its
+The fate of process change ini-
+This is unfortunate, since the
+actions.
+tiatives in companies behaving
+16
+March 2006/Vol. 49, No. 3 COMMUNICATIONS OF THE ACM"
+rdcl,00771097.tif,llm_only,,0.026499302649930265,0.010456273764258554,0.9736842105263158,0.9804741980474198,0.9770674079221682,4.335953600006178,"The Business of Software
+
+meet a deadline, we get it. Software developers are able to decode this situation quite correctly. We learn that what people say is what people say, but what people do is what is important to them.
+
+COMMITTED TO COMMITMENT
+
+One of my personal favorite ruses in process change is the ""commitment"" ploy. Without, hopefully, appearing too cynical I would describe the commitment ploy as follows. A senior executive makes a highly public statement about commitment to some facet of the business. It may be quality, customer focus, technology investment, appropriate resourcing of projects, or attention to the human needs of the work force. It may simply be whatever the current fad is, or the subject of the most popular business self-help book. This public statement is intended to generate enthusiasm on the part of those affected and who will be tasked to make, participate in, or endure the change. But it often has the reverse effect. Sometimes the statement is simply window dressing and nothing is done to implement it. Sometimes, the commitment does actually receive close attention and perhaps even its share of resources. That is, until fulfilling the commitment becomes difficult. Or expensive. Or a less popular fad. Or simply inconvenient. At this point, the commitment is shelved, or maybe just fades away, to be replaced by the next trendy initiative or the next fad. This is unfortunate, since the
+
+ approach drains a company's commitment batteries faster than anything. It also demonstrates a lack of understanding about the nature of commitment.
+
+ Doing What You Don't Want to Do
+
+Commitment is not doing what you want to do. Doing what you want to do is, well, doing what you want to do. Commitment is doing what you don't want to do—because it is difficult, expensive, or inconvenient. In fact, the more you don't want to do something, but continue doing it because you believe it to be the right thing to do, the more you are committed to it. We could actually measure our commitment by the quantity of pain we are willing to endure while doing whatever we are committed to doing. If we really, really don't want to stick to our quality gate process because it is costly, it slows us down, it is difficult and tedious, or is simply inconvenient some of the time, but we continue doing it anyway, then we are really, really committed to it.
+
+
+
+ People are very good at detecting this and separating the committed wheat from the rhetorical chaff. Too much of the latter and people stop believing and investing in change initiatives of any sort. They adopt compliant behaviors and work on the window dressing aspects while continuing to attempt to provide the organization with what they think it really wants as evidenced by its actions.
+
+ MAKING MONEY
+
+Some time ago, while conducting a seminar series on the nature of a software business, I asked the assembled executives: ""What is the ultimate goal of your business?"" The almost universal response was ""to make money."" Now making money is a good thing; I am not against it in any way and candidly I wouldn't mind being a little better at it myself. However, if the core goal and purpose of a business is simply to make money, then the organization should be a bank or a casino. These are the only businesses where money is the business; all other enterprises have other reasons to exist. It is quite dangerous for companies to intentionally or accidentally get into this mode. When the focus of the executive management becomes directed entirely at the making of money they may completely abdicate the real purpose of the business, to the detriment of all.
+
+ When companies do this, the leadership may spend its time and energy buying and selling other businesses hoping to come out ahead financially. The company is gambling; it is playing the market and acting like a casino. Sometimes at the same time, the company may attempt to leverage its asset value by devices such as selling debt. This is, of course, a company acting like a bank. And these are just the legitimate businesses—we have seen recently that companies can also get into illegally ""making money"" by, say, cooking the books. The fate of process change initiatives in companies behaving"
+rdcl,00771097.tif,paddleocr+llm,,0.31520223152022314,0.2908745247148289,0.9764243614931237,0.6931659693165969,0.8107667210440456,2.707507200015243,"The Business of Software
+meet a deadline, we get it. Software developers are able to decode this situation quite correctly. We learn that what people say is what people say, but what people do is what is important to them.
+
+COMMITTED TO COMMITMENT
+One of my personal favorite ruses in process change is the ""commitment"" ploy. Without, hopefully, appearing too cynical I would describe the commitment ploy as follows. A senior executive makes a highly public statement about commitment to some facet of the business. It may be quality, customer focus, technology investment, appropriate resourcing of projects, or attention to the human needs of the work force. It may simply be whatever the current fad is, or the subject of the most popular business self-help book. This public statement is intended to generate enthusiasm on the part of those affected and who will be tasked to make, participate in, or endure the change. But it often has the reverse effect. Sometimes the statement is simply window dressing and nothing is done to implement it. Sometimes, the commitment does actually receive close attention and perhaps even its share of resources. That is, until fulfilling the commitment becomes difficult. Or expensive. Or a less popular fad. Or simply inconvenient. At this point, the commitment is shelved, or maybe just fades away, to be replaced by the next trendy initiative or the next fad. This is unfortunate, since the approach drains a company's commitment batteries faster than anything. It also demonstrates a lack of understanding about the nature of commitment.
+
+ MAKING MONEY Some time ago, while conducting a seminar series on the nature of a software business, I asked the assembled executives: ""...what is the ultimate goal of your business?"" The almost universal response was ""to make money."" Now making money is a good thing; I am not against it in any way and candidly I wouldn't mind being a little better at it myself. However, if the core goal and purpose of a business is simply to make money, then the organization should be a bank or a casino. These are the only businesses where money is the business; all other enterprises have other reasons to exist. It is quite dangerous for companies to intentionally or accidentally get into this mode. When the focus of the executive management becomes directed entirely at the making of money they may completely abdicate the real purpose of the business, to the detriment of all. When companies do this, the leadership may spend its time and energy buying and selling other businesses hoping to come out ahead financially. The company is gambling; it is playing the market and acting like a casino. Sometimes at the same time, the company may attempt to leverage its asset value by devices such as selling debt. This is, of course, a company acting like a bank. And these are just the legitimate businesses---we have seen recently that companies can also get into illegally ""making money"" by, say, cooking the books. The fate of process change initiatives in companies behaving"
+rdcl,00771097.tif,paddleocr+llm_reconciled,,0.3138075313807531,0.2901615969581749,0.9783889980353635,0.694560669456067,0.8123980424143556,2.8338048000005074,"The Business of Software
+
+meet a deadline, we get it. Software developers are able to decode this situation quite correctly. We learn that what people say is what people say, but what people do is what is important to them.
+
+COMMITTED TO COMMITMENT
+
+One of my personal favorite ruses in process change is the ""commitment"" ploy. Without, hopefully, appearing too cynical I would describe the commitment ploy as follows. A senior executive makes a highly public statement about commitment to some facet of the business. It may be quality, customer focus, technology investment, appropriate resourcing of projects, or attention to the human needs of the work force. It may simply be whatever the current fad is, or the subject of the most popular business self-help book. This public statement is intended to generate enthusiasm on the part of those affected and who will be tasked to make, participate in, or endure the change. But it often has the reverse effect. Sometimes the statement is simply window dressing and nothing is done to implement it. Sometimes, the commitment does actually receive close attention and perhaps even its share of resources. That is, until fulfilling the commitment becomes difficult. Or expensive. Or a less popular fad. Or simply inconvenient. At this point, the commitment is shelved, or maybe just fades away, to be replaced by the next trendy initiative or the next fad. This is unfortunate, since the
+
+ approach drains a company's commitment batteries faster than anything. It also demonstrates a lack of understanding about the nature of commitment.
+
+
+
+Making Money
+
+Some time ago, while conducting a seminar series on the nature of a software business, I asked the assembled executives: ""...what is the ultimate goal of your business?"" The almost universal response was ""to make money."" Now making money is a good thing; I am not against it in any way and candidly I wouldn't mind being a little better at it myself. However, if the core goal and purpose of a business is simply to make money, then the organization should be a bank or a casino. These are the only businesses where money is the business; all other enterprises have other reasons to exist. It is quite dangerous for companies to intentionally or accidentally get into this mode. When the focus of the executive management becomes directed entirely at the making of money they may completely abdicate the real purpose of the business, to the detriment of all. When companies do this, the leadership may spend its time and energy buying and selling other businesses hoping to come out ahead financially. The company is gambling; it is playing the market and acting like a casino. Sometimes at the same time, the company may attempt to leverage its asset value by devices such as selling debt. This is, of course, a company acting like a bank. And these are just the legitimate businesses—we have seen recently that companies can also get into illegally ""making money"" by, say, cooking the books. The fate of process change initiatives in companies behaving"
+rdcl,00771128.tif,paddleocr,0.9830974991931472,0.9412955465587044,0.7971153846153847,0.7579298831385642,0.9190283400809717,0.8307410795974383,1.3920781000051647,"The results confirm the generality of the Universal
+in terms of display resolution, color capability, oper-
+Law of Web Surfing. As WAP is a precursor of future
+ating system features, and browser functionality com-
+3G telecom systems (from which we will be able to
+pared to the standardized world of PC-based Internet
+access Web content from mobile devices with
+access. Mobile phones also have limited input capa-
+restricted interface features), these results have impor-
+bility; their numeric keypads allow only minimal text
+tant implications for our understanding of future
+entry compared to the mouse/keyboard entry on PCs.
+mobile Web surfing behavior, as well as how to design
+In addition to these device differences, the content
+Web-content-access interfaces.
+base of the mobile Web is much more limited in
+Today, most mobile
+scope and diversity.
+phone users readily access
+1.2
+Moreover, mobile Web
+Internet-provided services
+users must also contend
+from their handsets. But this
+1.0
+with slow download
+mobile Web revolution has
+0.8
+times and incremental
+had a slow start, largely due
+Probability 0.6
+billing costs [8].
+to such problems as unsta-
+These
+differences
+ble handsets, limited con-
+0.4
+Inverse Gaussiane
+have led to differences
+tent, low bandwidth, and
+0.2 -
+Experimental
+between the way users
+high cost to the end user.
+access information on
+However, significant device-,
+the mobile Web and the
+bandwidth-, and charging
+1111111111111111111111
+way they access informa-
+model improvements have
+Clicks
+tion on the regular Web.
+led to a dramatic increase in
+For example, mobile
+use over the past 12-18 months. Here, we consider.
+Figure 1. Cumulative distribution
+frequency for WAP users as a
+users generally adopt a
+the underlying characteristics of the mobile Web and
+function of the number of surfing
+browsing model of infor-
+its usage patterns, comparing them to those of the reg-
+clicks. The observed data was
+mation access [1, 2, 4, 6
+collected in a four-week period in
+ular Web.
+September 2o02 from a sample of
+12], locating informa-
+The mobile Web represents a fundamentally dif-
+350,635 users representing
+tion
+and
+services
+ferent information medium from the traditional Web
+3,006,385 sessions. The inverse
+through the menu hier-
+Gaussian distribution has a mean
+in terms of access devices used, content availability,.
+of m = 3.6576 and I = 2.69
+archies of operator por-
+bandwidth, and cost to the end
+user. These differences suggest
+there may be little to learn about
+1,000,0000
+mobile Web usage from observa-
+1,000,000
+tions of regular Web use. In fact,
+the reverse is the case; irrespective
+100,000
+of these differences, the same
+Log
+10,000
+Universal Law of Web Surfing
+(Frequency)
+applies in both Web and mobile
+1,000
+Web surfing.
+100 -
+10 -
+One obvious difference
+between the mobile Web and the
+regular Web concerns the devices
+10
+100
+1,000
+10,000
+employed by end users. There are
+Log(Clicks)
+fundamental differences between
+the WAP phones designed to
+tals, a type of access for which mobile phones are well
+tribution of surfing on
+adapted. In contrast, the primary mode of access on
+Web. Screen real estate is an obvi- the same data set as in
+the Web today is via search engines. However, the
+ous difference, with PCs offering
+Figure 1 for the calcula-
+input and output limitations of mobile handsets
+tions and the plot.
+display sizes many orders of mag-
+make it difficult for users to specify queries or sift
+nitude larger than a typical
+through long lists of results.
+mobile phone screen. In addition, there is much
+Several recent studies [1, 2, 4, 6, 12] have identi-
+greater diversity in the capabilities of mobile phones
+fied several universal laws that appear to characterize
+78  March 2006/Vol. 49,No. 3 COMMUNICATIONS OF THE ACM"
+rdcl,00771128.tif,llm_only,,0.15789473684210525,0.10544871794871795,0.8673076923076923,0.9129554655870445,0.8895463510848125,3.5822985999984667,"The results confirm the generality of the Universal Law of Web Surfing. As WAP is a precursor of future 3G telecom systems (from which we will be able to access Web content from mobile devices with restricted interface features), these results have important implications for our understanding of future mobile Web surfing behavior, as well as how to design Web-content-access interfaces.
+
+Today, most mobile phone users readily access Internet-provided services from their handsets. But this mobile Web revolution has had a slow start, largely due to such problems as unstable handsets, limited content, low bandwidth, and high cost to the end user. However, significant device-, bandwidth-, and charging-model improvements have led to a dramatic increase in use over the past 12-18 months. Here, we consider the underlying characteristics of the mobile Web and its usage patterns, comparing them to those of the regular Web.
+
+The mobile Web represents a fundamentally different information medium from the traditional Web in terms of access devices used, content availability, bandwidth, and cost to the end user. These differences suggest there may be little to learn about mobile Web usage from observations of regular Web use. In fact, the reverse is the case; irrespective of these differences, the same Universal Law of Web Surfing applies in both Web and mobile Web surfing.
+
+One obvious difference between the mobile Web and the regular Web concerns the devices employed by end users. There are fundamental differences between the WAP phones designed to access the mobile Web and PCs designed to access the regular Web. Screen real estate is an obvious difference, with PCs offering display sizes many orders of magnitude larger than a typical mobile phone screen. In addition, there is much greater diversity in the capabilities of mobile phones in terms of display resolution, color capability, operating system features, and browser functionality compared to the standardized world of PC-based Internet access. Mobile phones also have limited input capability; their numeric keypads allow only minimal text entry compared to the mouse/keyboard entry on PCs. In addition to these device differences, the content base of the mobile Web is much more limited in scope and diversity. Moreover, mobile Web users must also contend with slow download times and incremental billing costs [8].
+
+
+
+Figure 1. Cumulative distribution frequency for WAP users as a function of the number of surfing clicks. The observed data was collected in a four-week period in September 2002 from a sample of 350,635 users representing 3,006,385 sessions. The inverse Gaussian distribution has a mean of m = 3.676 and l = 2.69.
+
+Figure 2. Frequency distribution of surfing on log-log scales. We used the same data set as in Figure 1 for the calculations and the plot.
+
+Tal, a type of access for which mobile phones are well adapted. In contrast, the primary mode of access on the Web today is via search engines. However, the input and output limitations of mobile handsets make it difficult for users to specify queries or sift through long lists of results.
+
+Several recent studies [1, 2, 4, 6, 12] have identified several universal laws that appear to characterize"
+rdcl,00771128.tif,paddleocr+llm,,0.15789473684210525,0.10576923076923077,0.8673076923076923,0.9129554655870445,0.8895463510848125,2.8821857000002638,"The results confirm the generality of the Universal Law of Web Surfing. As WAP is a precursor of future 3G telecom systems (from which we will be able to access Web content from mobile devices with restricted interface features), these results have important implications for our understanding of future mobile Web surfing behavior, as well as how to design Web-content-access interfaces.
+
+Today, most mobile phone users readily access Internet-provided services from their handsets. But this mobile Web revolution has had a slow start, largely due to such problems as unstable handsets, limited content, low bandwidth, and high cost to the end user. However, significant device-, bandwidth-, and charging-model improvements have led to a dramatic increase in use over the past 12-18 months. Here, we consider the underlying characteristics of the mobile Web and its usage patterns, comparing them to those of the regular Web.
+
+The mobile Web represents a fundamentally different information medium from the traditional Web in terms of access devices used, content availability, bandwidth, and cost to the end user. These differences suggest there may be little to learn about mobile Web usage from observations of regular Web use. In fact, the reverse is the case; irrespective of these differences, the same Universal Law of Web Surfing applies in both Web and mobile Web surfing.
+
+One obvious difference between the mobile Web and the regular Web concerns the devices employed by end users. There are fundamental differences between the WAP phones designed to access the mobile Web and PCs designed to access the regular Web. Screen real estate is an obvious difference, with PCs offering display sizes many orders of magnitude larger than a typical mobile phone screen. In addition, there is much greater diversity in the capabilities of mobile phones in terms of display resolution, color capability, operating system features, and browser functionality compared to the standardized world of PC-based Internet access. Mobile phones also have limited input capability; their numeric keypads allow only minimal text entry compared to the mouse/keyboard entry on PCs. In addition to these device differences, the content base of the mobile Web is much more limited in scope and diversity. Moreover, mobile Web users must also contend with slow download times and incremental billing costs [8].
+
+
+
+Figure 1. Cumulative distribution frequency for WAP users as a function of the number of surfing clicks. The observed data was collected in a four-week period in September 2002 from a sample of 350,635 users representing 3,006,385 sessions. The inverse Gaussian distribution has a mean of m = 3.6576 and I = 2.69.
+
+Figure 2. Frequency distribution of surfing on log-log scales. We used the same data set as in Figure 1 for the calculations and the plot.
+
+Tal, a type of access for which mobile phones are well adapted. In contrast, the primary mode of access on the Web today is via search engines. However, the input and output limitations of mobile handsets make it difficult for users to specify queries or sift through long lists of results.
+
+Several recent studies [1, 2, 4, 6, 12] have identified several universal laws that appear to characterize"
+rdcl,00771128.tif,paddleocr+llm_reconciled,,0.15789473684210525,0.10544871794871795,0.8673076923076923,0.9129554655870445,0.8895463510848125,2.945424300036393,"The results confirm the generality of the Universal Law of Web Surfing. As WAP is a precursor of future 3G telecom systems (from which we will be able to access Web content from mobile devices with restricted interface features), these results have important implications for our understanding of future mobile Web surfing behavior, as well as how to design Web-content-access interfaces.
+
+Today, most mobile phone users readily access Internet-provided services from their handsets. But this mobile Web revolution has had a slow start, largely due to such problems as unstable handsets, limited content, low bandwidth, and high cost to the end user. However, significant device-, bandwidth-, and charging-model improvements have led to a dramatic increase in use over the past 12-18 months. Here, we consider the underlying characteristics of the mobile Web and its usage patterns, comparing them to those of the regular Web.
+
+The mobile Web represents a fundamentally different information medium from the traditional Web in terms of access devices used, content availability, bandwidth, and cost to the end user. These differences suggest there may be little to learn about mobile Web usage from observations of regular Web use. In fact, the reverse is the case; irrespective of these differences, the same Universal Law of Web Surfing applies in both Web and mobile Web surfing.
+
+One obvious difference between the mobile Web and the regular Web concerns the devices employed by end users. There are fundamental differences between the WAP phones designed to access the mobile Web and PCs designed to access the regular Web. Screen real estate is an obvious difference, with PCs offering display sizes many orders of magnitude larger than a typical mobile phone screen. In addition, there is much greater diversity in the capabilities of mobile phones in terms of display resolution, color capability, operating system features, and browser functionality compared to the standardized world of PC-based Internet access. Mobile phones also have limited input capability; their numeric keypads allow only minimal text entry compared to the mouse/keyboard entry on PCs. In addition to these device differences, the content base of the mobile Web is much more limited in scope and diversity. Moreover, mobile Web users must also contend with slow download times and incremental billing costs [8].
+
+
+
+Figure 1. Cumulative distribution frequency for WAP users as a function of the number of surfing clicks. The observed data was collected in a four-week period in September 2002 from a sample of 350,635 users representing 3,006,385 sessions. The inverse Gaussian distribution has a mean of m = 3.676 and l = 2.69.
+
+Figure 2. Frequency distribution of surfing on log-log scales. We used the same data set as in Figure 1 for the calculations and the plot.
+
+Tal, a type of access for which mobile phones are well adapted. In contrast, the primary mode of access on the Web today is via search engines. However, the input and output limitations of mobile handsets make it difficult for users to specify queries or sift through long lists of results.
+
+Several recent studies [1, 2, 4, 6, 12] have identified several universal laws that appear to characterize"
+rdcl,00771226.tif,paddleocr,0.9859624818751687,0.8626760563380281,0.6848364717542121,0.8241379310344827,0.8415492957746479,0.832752613240418,1.2109671999933198,"DISCOVERY OF
+KNOWLEDGE
+FLOW
+By HA1 ZHUGE
+IN SCIENCE
+Recognizing and understanding knowledge flow between
+scientists is valuable for science. Discovering, managing, and
+utilizing such knowledge are advanced services of the.
+e-science knowledge grid environment.
+hether we are aware of it | scientists, scientific articles, and journals [5]
+W
+or not, knowledge flows
+Statistics from ISI shows that top scientists are
+within human society and
+always most-cited..
+in the Internet-mediated
+Scientific articles' citations follow a power-
+interconnection environ-
+law distribution [9], which is coincidentally
+ment scientists increasingly
+similar to the distribution of the hyperlinks of
+rely on for research. Knowl-
+the Web [1, 2]. Neither the citation nor the
+edge flows influence the evolution of culture
+hyperlink relationship is transitive; that is, ""A.
+and language, promote international collabo-
+cites/links to B"" and ""B cites/links to C"" does
+ration, and hasten the development of sci-.
+not imply ""A cites/links to C.
+ence.
+Hyperlinking is arbitrary--anything can
+Scientists have developed many approaches
+link to anything' [3]-but citation is not.
+to the static representation of knowledge, and.
+Citations among scientific documents form a.
+to extracting, discovering, learning, and rea-
+time-constrained non-redundant content net
+soning about it. However, knowledge is
+with the following characteristics:
+dynamic-it goes through human brains for
+knowing, invention, propagation, fusion, gen-.
+. The content of published papers is fixed.
+eralization, and problem solving. Scientific
+: Citations between published papers are
+articles are the major medium that carries.
+fixed.
+knowledge between scientists.
+: Published articles cannot cite those not yet
+The Citation Network. The citations in
+completed.
+scientific articles are objective data used, for
+. No two scientific papers may be com-
+example, by the Institute for Scientific Infor-.
+pletely identical..
+mation's Journal Citation Report, for assessing
+. Authors who cited each other share some
+THE ACM May 2006/Vol. 49, No. 51O1"
+rdcl,00771226.tif,llm_only,,0.08098591549295775,0.01288404360753221,0.9222614840989399,0.9190140845070423,0.9206349206349206,2.5917239999980666,"DISCOVERY OF KNOWLEDGE FLOW IN SCIENCE
+By HAI ZHUGE
+Recognizing and understanding knowledge flow between scientists is valuable for science. Discovering, managing, and utilizing such knowledge are advanced services of the e-science knowledge grid environment.
+Whether we are aware of it or not, knowledge flows within human society and in the Internet-mediated interconnection environment scientists increasingly rely on for research. Knowledge flows influence the evolution of culture and language, promote international collaboration, and hasten the development of science.
+Scientists have developed many approaches to the static representation of knowledge, and to extracting, discovering, learning, and reasoning about it. However, knowledge is dynamic—it goes through human brains for knowing, invention, propagation, fusion, generalization, and problem solving. Scientific articles are the major medium that carries knowledge between scientists.
+The Citation Network. The citations in scientific articles are objective data used, for example, by the Institute for Scientific Information's Journal Citation Report, for assessing scientists, scientific articles, and journals [5]. Statistics from ISI shows that top scientists are always most-cited.
+Scientific articles' citations follow a power-law distribution [9], which is coincidentally similar to the distribution of the hyperlinks of the Web [1, 2]. Neither the citation nor the hyperlink relationship is transitive; that is, ""A cites/links to B"" and ""B cites/links to C"" does not imply ""A cites/links to C.""
+Hyperlinking is arbitrary—""anything can link to anything"" [3]—but citation is not. Citations among scientific documents form a time-constrained non-redundant content net with the following characteristics:
+- The content of published papers is fixed.
+- Citations between published papers are fixed.
+- Published articles cannot cite those not yet completed.
+- No two scientific papers may be completely identical.
+- Authors who cited each other share some"
+rdcl,00771226.tif,paddleocr+llm,,0.8098591549295775,0.6293359762140733,0.8120300751879699,0.7605633802816901,0.7854545454545454,2.018448700022418,"DISCOVERY OF
+KNOWLEDGE FLOW
+By HAI ZHUGE
+IN SCIENCE
+Recognizing and understanding knowledge flow between
+scientists is valuable for science. Discovering, managing, and
+utilizing such knowledge are advanced services of the.
+e-science knowledge grid environment.
+Whether we are aware of it | scientists, scientific articles, and journals [5]
+W
+or not, knowledge flows
+Statistics from ISI shows that top scientists are
+within human society and
+always most-cited..
+in the Internet-mediated
+Scientific articles' citations follow a power-
+interconnection environ-
+law distribution [9], which is coincidentally
+ment scientists increasingly
+similar to the distribution of the hyperlinks of
+rely on for research. Knowl-
+the Web [1, 2]. Neither the citation nor the
+edge flows influence the evolution of culture
+hyperlink relationship is transitive; that is, ""A.
+and language, promote international collabo-
+cites/links to B"" and ""B cites/links to C"" does
+ration, and hasten the development of sci-.
+not imply ""A cites/links to C.
+ence.
+Hyperlinking is arbitrary--anything can
+Scientists have developed many approaches
+link to anything' [3]-but citation is not.
+to the static representation of knowledge, and.
+Citations among scientific documents form a.
+to extracting, discovering, learning, and rea-
+time-constrained non-redundant content net
+soning about it. However, knowledge is
+dynamic-it goes through human brains for
+knowing, invention, propagation, fusion, gen-.
+. The content of published papers is fixed.
+eralization, and problem solving. Scientific
+. Citations between published papers are
+articles are the major medium that carries
+fixed.
+knowledge between scientists.
+. Published articles cannot cite those not yet
+. No two scientific papers may be com-
+completed.
+. No two scientific papers may be com-
+pletely identical.
+. Authors who cited each other share some
+THE ACM May 2006/Vol. 49, No. 51O1"
+rdcl,00771226.tif,paddleocr+llm_reconciled,,0.08098591549295775,0.01288404360753221,0.9222614840989399,0.9190140845070423,0.9206349206349206,1.8594710999750532,"DISCOVERY OF KNOWLEDGE FLOW IN SCIENCE
+By HAI ZHUGE
+Recognizing and understanding knowledge flow between scientists is valuable for science. Discovering, managing, and utilizing such knowledge are advanced services of the e-science knowledge grid environment.
+Whether we are aware of it or not, knowledge flows within human society and in the Internet-mediated interconnection environment scientists increasingly rely on for research. Knowledge flows influence the evolution of culture and language, promote international collaboration, and hasten the development of science.
+Scientists have developed many approaches to the static representation of knowledge, and to extracting, discovering, learning, and reasoning about it. However, knowledge is dynamic—it goes through human brains for knowing, invention, propagation, fusion, generalization, and problem solving. Scientific articles are the major medium that carries knowledge between scientists.
+The Citation Network. The citations in scientific articles are objective data used, for example, by the Institute for Scientific Information's Journal Citation Report, for assessing scientists, scientific articles, and journals [5]. Statistics from ISI shows that top scientists are always most-cited.
+Scientific articles' citations follow a power-law distribution [9], which is coincidentally similar to the distribution of the hyperlinks of the Web [1, 2]. Neither the citation nor the hyperlink relationship is transitive; that is, ""A cites/links to B"" and ""B cites/links to C"" does not imply ""A cites/links to C.""
+Hyperlinking is arbitrary—""anything can link to anything"" [3]—but citation is not. Citations among scientific documents form a time-constrained non-redundant content net with the following characteristics:
+- The content of published papers is fixed.
+- Citations between published papers are fixed.
+- Published articles cannot cite those not yet completed.
+- No two scientific papers may be completely identical.
+- Authors who cited each other share some"
+rdcl,00771262.tif,paddleocr,0.9806090409939106,0.9437412095639943,0.74656335916021,0.8577127659574468,0.9071729957805907,0.8817498291182502,2.4802141999825835,"WORLD
+Land
+Of Chains
+And
+Hunger
+In a harrowing eyewitness
+account, the author comes
+face to face with the misery
+of Robert Mugabe's Zimbabwe.
+BY ALEX PERRY
+BULaWayO, ZImbabWe
+WELCOME
+TO
+ZIMBABWE
+BAD JAIL WASTES A BODY
+with the intention of reporting on the ru-
+the game parks and Victoria Falls. But
+precise number, partly because so many have
+where the clocks have stopped. There are
+quickly. When I entered Cell 6
+inous policies that have turned Zimbabwe
+Matabeleland is a microcosm of Zimba-
+fled) gave black Africans the best education
+roads but few cars, and roadside railings are
+arrivals at the Zambian border
+A
+at Gwanda police station, I was
+into one of the poorest and most repressive
+bwe's implosion. Thousands in the region
+and health care on the continent. But over
+torn up at the stumps. The shops feature
+near Victoria Falls. As a result of
+fit. After five days in a concrete
+countries in the world. Foreign journalists
+are dying of malnutrition. Hundreds of
+the past two decades, Mugabe's single-
+bare shelves and price boards for imaginary
+Zimbabwe's devastated economy,
+there is little traffic in the country
+and iron-bar tank, with no
+are routinely refused permission to travel to
+thousands survive by trapping wild animals
+minded protection of his power has
+products that are changed three times a day.
+Here, of the few cars on the roads,
+food and only a few sips of water, my skin
+Zimbabwe, so I entered the country as a
+or bare-handed mining. When I arrived in
+devastated the economy and turned the
+Telephones don't work, the power is out, and
+most carry tourists or Zimbabweans
+was flaking and my clothes were slipping
+tourist and drove south from Bulawayo to
+the gold-rush town of West Nicholson, I met
+country into a police state. Unemployment is
+blackened factory stacks spew no smoke.
+trying to find a way to escape
+the goldfields of the Great Dyke. I was fol-
+with a local miner in his bungalow. Several
+at 8o%, living standards are back to their
+People loll in the streets with nothing to do
+water I had palmed from a rusty tap in the
+lowing tens of thousands of Zimbabweans
+times during our 1o-minute chat, he would
+1953 levels, and the World Health Organi-
+and nowhere to go, even if there were a way
+who, as the economy collapsed, headed to
+step out for a few moments. It soon became
+zation says life expectancy is 34 for women
+to get there. ""What do people eat?"" I asked a
+hour strip light, I hadn't slept more than a
+the gold-mining region of Matabeleland,
+clear why. When I emerged from his house,
+and 37 for men--the lowest in the world.
+lawyer I met. ""Good question,"" he replied.
+few minutes at a time. And I stank. So many
+hoping the red hills might give up some
+two plainclothes officers were waiting to
+Inflation hit 1,792.9% in February and is pre-
+The one thing Zimbabwe is in no danger
+men had passed through Cell 6 that they
+thing to live on. My goal was to get a first-
+detain me.
+dicted to reach 3,7oo% by year's end. (A cur-
+rrnnnnnen nr dnnnnn n r nnr nnnnn o
+had left their smell on the walls, and while
+hand look at the misery facing ordinary
+In the 198os, Zimbabwe was the second
+rency free fall of that magnitude means, for
+Robert Gabriel Mugabe. He looks down from
+I was making my own stink, the walls were
+people in Zimbabwe today. But I had little
+largest economy in southern Africa. Millions
+instance, that in nominal terms, a single
+framed photographs in every store, gas sta
+also passing theirs onto me.
+notion of just how close I would get.
+of tourists visited each year to see hippos,
+brick today costs more than a three-bedroom
+tion and government office, a small man in
+It took 22 hours to get arrested in Robert
+lions and the awesome drama of Victoria
+house with a swimming pool did in 1990.)
+gold glasses. When I landed in Zimbabwe,
+Mugabe's Zimbabwe. On March 28, I flew
+TO MAINTAIN MY PRETENSE AS A TOURIST, 1
+Falls. And Zimbabwe --a nation of 11 mil-
+Arriving in the country is like touching
+he was front-page news in every newspaper,
+into Zimbabwe's second city, Bulawayo,
+would have been safer staying north, near
+lion to 1 3 million people (nobody knows the
+down the day after a cataclysm-a place
+railing against the West, which could ""go
+18
+Photographs by Karim Ben Khelifa---L'Oeil Public
+19"
+rdcl,00771262.tif,llm_only,,0.14627285513361463,0.11722069482629342,0.897986577181208,0.9409282700421941,0.918956043956044,5.228079400025308,"Land
+Of Chains
+And
+Hunger
+In a harrowing eyewitness
+account, the author comes
+face to face with the misery
+of Robert Mugabe's Zimbabwe
+BULAWAYO, ZIMBABWE
+BAD JAIL WASTES A BODY
+quickly. When I entered Cell 6
+at Gwanda police station, I was
+fit. After five days in a concrete
+and iron-bar tank, with no
+food and only a few sips of water, my skin
+was flaking and my clothes were slipping
+off. A prison blanket had given me life. The
+water I had palmed from a rusty tap in the
+shower had given me diarrhea. Under a 24-
+hour strip light, I hadn't slept more than a
+few minutes at a time. And I stalked. So many
+men had passed through Cell 6 that they
+had left their smocks on the walls, and while
+I was making my own stink, the walls were
+also passing theirs onto me.
+It took 22 hours to get arrested in Robert
+Mugabe's Zimbabwe. On March 28, I flew
+into Zimbabwe's second city, Bulawayo,
+with the intention of reporting on the ruin-
+ous policies that have turned Zimbabwe
+into one of the poorest and most repressive
+countries in the world. Foreign journalists
+are routinely refused permission to travel to
+Zimbabwe, so I entered the country as a tourist
+and drove south from Bulawayo to the goldfields
+of the Great Dyke. I was following tens of thousands of Zimbabweans
+who, as the economy collapsed, headed to the
+gold-mining region of Matabeleland, hoping the red hills might give up some-
+thing to live on. My goal was to get a first-
+hand look at the misery facing ordinary
+people in Zimbabwe today. But I had little
+notion of just how close I would get.
+The game parks and Victoria Falls. But
+Matabeleland is a microcosm of Zimbabwe's
+implosion. Thousands in the region
+are dying of malnutrition. Hundreds of
+thousands survive by trapping wild animals
+bare-handed mining. When I arrived in
+the gold-rush town of West Nicholson, I met
+with a local miner in his bungalow. Several
+times during our 10-minute chat, he would
+step out for a few moments. It soon became
+clear why. When I emerged from his house,
+two plainclothes officers were waiting to
+detail me.
+In the 1980s, Zimbabwe was the second
+largest economy in southern Africa. Millions
+of tourists visited each year to see hippos,
+lions and the awesome drama of Victoria
+Falls. And Zimbabwe—a nation of 11 mil-
+lion to 13 million people (nobody knows the
+precise number, partly because so many have
+fled) gave black Africans the best education
+and health care on the continent. But over
+the past two decades, Mugabe's single-
+minded protection of his power has
+devastated the economy and turned the
+country into a police state. Unemployment is
+at 80%, living standards are back to their
+1953 levels, and the World Health Organ-
+ization says life expectancy is 34 for women
+and 37 for men—the lowest in the world.
+Inflation hit 1,792.9% in February and is pre-
+dicted to reach 3,700% by year's end. (A cur-
+rency free fall of that magnitude means, for
+instance, that in nominal terms, a single
+brick today costs more than a three-bedroom
+house with a swimming pool did in 1990.)
+Arriving in the country is like touching
+down the day after a cataclysm—a place
+where the clocks have stopped. There are
+roads but few cars, and roadside railings are
+torn up at the stumps. The shops feature
+bare shelves and price boards for imaginary
+products that have changed three times a day.
+Telephones don't work, the power is out, and
+blackened factory stacks spew no smoke.
+People loll in the streets with nothing to do
+and nowhere to go, even if there were a way
+to get there. ""What do people eat?"" I asked a
+lawyer I met. ""Good question,"" he replied.
+The one thing Zimbabwe is in no danger
+of running out of is pictures of ""Comrade""
+Robert Gabriel Mugabe. He looks down from
+framed photographs in every store, gas sta-
+tion and government office, a small man in
+gold glasses. When I landed in Zimbabwe,
+he was front-page news in every newspaper,
+railing against the West, which could ""go
+Road to nowhere A signpost greets
+arrivals at the Zambian border
+near Victoria Falls. As a result of
+Zimbabwe's devastated economy,
+there is little traffic in the country.
+Here, of the few cars on the roads,
+most carry tourists or Zimbabweans
+trying to find a way to escape
+Photographs by Karim Ben Khellifa—L'Opé Public"
+rdcl,00771262.tif,paddleocr+llm,,0.44022503516174405,0.39665083729067735,0.9045801526717557,0.6666666666666666,0.7676113360323887,3.1969080999842845,"WORLD
+Land
+Of Chains
+And
+Hunger
+In a harrowing eyewitness
+account, the author comes
+face to face with the misery
+of Robert Mugabe's Zimbabwe.
+BY ALEX PERRY
+BULAWAYO, ZIMBABWE
+WELCOME
+TO
+ZIMBABWE
+BAD JAIL WASTES A BODY
+with the intention of reporting on the ruinous policies that have turned Zimbabwe into one of the poorest and most repressive countries in the world. Foreign journalists are routinely refused permission to travel to Zimbabwe, so I entered the country as a tourist and drove south from Bulawayo to the goldfields of the Great Dyke. I was following tens of thousands of Zimbabweans who, as the economy collapsed, headed to the gold-mining region of Matabeleland, hoping the red hills might give up something to live on. My goal was to get a firsthand look at the misery facing ordinary people in Zimbabwe today. But I had little notion of just how close I would get.
+In the 1980s, Zimbabwe was the second largest economy in southern Africa. Millions of tourists visited each year to see hippos, lions and the awesome drama of Victoria Falls. And Zimbabwe --a nation of 11 million to 13 million people (nobody knows the precise number, partly because so many have fled) gave black Africans the best education and health care on the continent. But over the past two decades, Mugabe's single-minded protection of his power has devastated the economy and turned the country into a police state. Unemployment is at 80%, living standards are back to their 1953 levels, and the World Health Organization says life expectancy is 34 for women and 37 for men--the lowest in the world. Inflation hit 1,792.9% in February and is predicted to reach 3,700% by year's end. (A currency free fall of that magnitude means, for instance, that in nominal terms, a single brick today costs more than a three-bedroom house with a swimming pool did in 1990.) Arriving in the country is like touching down the day after a cataclysm--a place where the clocks have stopped. There are roads but few cars, and roadside railings are torn up at the stumps. The shops feature bare shelves and price boards for imaginary products that are changed three times a day. Telephones don't work, the power is out, and blackened factory stacks spew no smoke. People loll in the streets with nothing to do and nowhere to go, even if there were a way to get there. ""What do people eat?"" I asked a lawyer I met. ""Good question,"" he replied. The one thing Zimbabwe is in no danger of running out of is pictures of ""Comrade"" Robert Gabriel Mugabe. He looks down from framed photographs in every store, gas station and government office, a small man in gold glasses. When I landed in Zimbabwe, he was front-page news in every newspaper, railing against the West, which could ""go Road to nowhere A signpost greets arrivals at the Zambian border near Victoria Falls. As a result of Zimbabwe's devastated economy, there is little traffic in the country. Here, of the few cars on the roads, most carry tourists or Zimbabweans trying to find a way to escape"
+rdcl,00771262.tif,paddleocr+llm_reconciled,,0.14486638537271448,0.11547113221694576,0.8993288590604027,0.9423347398030942,0.9203296703296703,4.930389599991031,"Land
+Of Chains
+And
+Hunger
+In a harrowing eyewitness
+account, the author comes
+face to face with the misery
+of Robert Mugabe's Zimbabwe.
+BULAWAYO, ZIMBABWE
+BAD JAIL WASTES A BODY
+quickly. When I entered Cell 6
+at Gwanda police station, I was
+fit. After five days in a concrete
+and iron-bar tank, with no
+food and only a few sips of water, my skin
+was flaking and my clothes were slipping
+off. A prison blanket had given me life. The
+water I had palmed from a rusty tap in the
+shower had given me diarrhea. Under a 24-
+hour strip light, I hadn't slept more than a
+few minutes at a time. And I stank. So many
+men had passed through Cell 6 that they
+had left their smell on the walls, and while
+I was making my own stink, the walls were
+also passing theirs onto me.
+It took 22 hours to get arrested in Robert
+Mugabe's Zimbabwe. On March 28, I flew
+into Zimbabwe's second city, Bulawayo,
+with the intention of reporting on the ruin-
+ous policies that have turned Zimbabwe
+into one of the poorest and most repressive
+countries in the world. Foreign journalists
+are routinely refused permission to travel to
+Zimbabwe, so I entered the country as a tourist
+and drove south from Bulawayo to the goldfields
+of the Great Dyke. I was following tens of thousands of Zimbabweans
+who, as the economy collapsed, headed to the
+gold-mining region of Matabeleland, hoping the red hills might give up some-
+thing to live on. My goal was to get a first-
+hand look at the misery facing ordinary
+people in Zimbabwe today. But I had little
+notion of just how close I would get.
+The game parks and Victoria Falls. But
+Matabeleland is a microcosm of Zimbabwe's
+implosion. Thousands in the region
+are dying of malnutrition. Hundreds of
+thousands survive by trapping wild animals
+bare-handed mining. When I arrived in
+the gold-rush town of West Nicholson, I met
+with a local miner in his bungalow. Several
+times during our 10-minute chat, he would
+step out for a few moments. It soon became
+clear why. When I emerged from his house,
+two plainclothes officers were waiting to
+detail me.
+In the 1980s, Zimbabwe was the second
+largest economy in southern Africa. Millions
+of tourists visited each year to see hippos,
+lions and the awesome drama of Victoria
+Falls. And Zimbabwe—a nation of 11 mil-
+lion to 13 million people (nobody knows the
+precise number, partly because so many have
+fled) gave black Africans the best education
+and health care on the continent. But over
+the past two decades, Mugabe's single-
+minded protection of his power has
+devastated the economy and turned the
+country into a police state. Unemployment is
+at 80%, living standards are back to their
+1953 levels, and the World Health Organi-
+zation says life expectancy is 34 for women
+and 37 for men—the lowest in the world.
+Inflation hit 1,792.9% in February and is pre-
+dicted to reach 3,700% by year's end. (A cur-
+rency free fall of that magnitude means, for
+instance, that in nominal terms, a single
+brick today costs more than a three-bedroom
+house with a swimming pool did in 1990.)
+Arriving in the country is like touching
+down the day after a cataclysm—a place
+where the clocks have stopped. There are
+roads but few cars, and roadside railings are
+torn up at the stumps. The shops feature
+bare shelves and price boards for imaginary
+products that have changed three times a day.
+Telephones don't work, the power is out, and
+blackened factory stacks spew no smoke.
+People loll in the streets with nothing to do
+and nowhere to go, even if there were a way
+to get there. ""What do people eat?"" I asked a
+lawyer I met. ""Good question,"" he replied.
+The one thing Zimbabwe is in no danger
+of running out of is pictures of ""Comrade""
+Robert Gabriel Mugabe. He looks down from
+framed photographs in every store, gas sta-
+tion and government office, a small man in
+gold glasses. When I landed in Zimbabwe,
+he was front-page news in every newspaper,
+railing against the West, which could ""go
+Road to nowhere A signpost greets
+arrivals at the Zambian border
+near Victoria Falls. As a result of
+Zimbabwe's devastated economy,
+there is little traffic in the country.
+Here, of the few cars on the roads,
+most carry tourists or Zimbabweans
+trying to find a way to escape
+Photographs by Karim Ben Khellifa—L'Opé Public"
+rdcl,00848894.tif,paddleocr,0.985180515007381,0.9330708661417323,0.7650273224043715,0.7729468599033816,0.9448818897637795,0.8503100088573958,1.6614758999785408,"with pneumonia symptoms receive pro-
+GLOBAL KILLER:
+Pneumonia
+fessional medical care.
+In 2015,about
+Other
+5.9 million children
+Given the global burden of these respi-
+died before the age
+15.5%
+HIV 1.4%
+ratory ailments, the World Health Orga-
+of5.Pneumonia
+nization has developed strategies for
+accountedfor
+24.9%
+Malaria
+15.5 percent of those
+countries with limited resources. The
+deaths around the
+guidelines for pneumonia diagnosis.
+world, and was the
+minimize dependence on any tech
+top cause of deathin
+8.9%
+sub-Saharan Africa.
+6.1%
+Diarrhea
+nological tools, and instead rely solely
+on observed symptoms of shortness
+Injury
+8.6%
+of breath, cough, and rapid breathing.
+In hopes of saving lives, the WHO rec-
+Congenital abnormalities.
+ommends antibiotic treatment for all
+children with these symptoms, with
+Preterm and birth
+the result that half the children who get
+complications
+treated for pneumonia don't really have
+it. This approach puts unnecessary costs
+on communities, and the unnecessary
+medication contributes to the growing
+thereby take advantage of its low cost
+UR MISSION SPRANG
+problem of antibiotic-resistant bacteria.
+and ease of use. With funding from the
+from an ambitious global
+We propose a technological solution
+National Heart, Lung, and Blood Insti-
+study of pneumonia that.
+that builds on the stethoscope, which
+tute, NASA, and the Bill & Melinda Gates
+began in 2008, with
+has hardly changed since its invention in
+Foundation, we set out to completely
+funding from the Gates
+the early 180Os. This ubiquitous clinical
+reengineer the stethoscope.
+Foundation. The Pneumonia Etiology
+tool has a number of limitations. For best
+The project was a collaboration among
+Research for Child Health (PERCH)
+results, the user should be in a quiet envi-
+engineers, doctors, and public health
+study explored the causes of pediatric
+ronment, as background noise can easily
+experts at Johns Hopkins University,
+pneumonia across multiple countries in
+mask the subtle sounds coming from the
+in Baltimore. Together, we invented a
+Africa, Asia, and South America.
+lungs. The diagnostician must be well
+device that uses digital sensing tech-
+In the course of this study, a team of
+trained in positioning the chest piece
+nology for sound capture, active acous-
+doctors from Johns Hopkins set out to
+properly on the body and in interpreting
+tics for noise cancellation, and artificial
+determine just how useful lung sounds
+the sounds, which is something of an art
+intelligence (AI) to help health workers
+could be in diagnosing pneumonia. At
+form. Learning to do it well requires time
+make accurate pneumonia diagnoses.
+first, the researchers equipped local
+and mentorship, and even experts can.
+We hope that our smart stethoscope will
+health workers with commercially
+disagree on what they hear. That's why
+be deployed around the world to prevent
+available stethoscopes that they had
+even leading doctors prefer to comple-
+children from dying of pneumonia. And
+augmented with small digital record-
+ment their use of the stethoscope with
+as we test its capabilities, we may find
+ers. The health workers recorded lung
+other techniques, such as chest X-rays.
+that it's a boon not only for the devel-
+sounds from the children they encoun
+We wondered whether we could over-
+oping world but also for hospitals in the
+tered in rural clinics and urban hospitals,
+come the stethoscope's limitations and
+United States and other well-off countries.
+then transmitted the files to expert pul-
+monologists at Johns Hopkins, who lis-
+tened to these sounds and offered more
+sOuNDs OF TRouBLE:These two spectrograms show digitized audio signals from a
+informed medical opinions.
+child who's breathing normally [left] and from a child who's producing the high-pitched
+Quickly, the use of the commercial
+wheezing noises [right] that indicate fluid and inflammation in the lungs..
+stethoscope became problematic. To
+Normal breathing
+Breathing with wheezing
+Hertz
+Hertz
+800
+800
+600 -
+600
+400
+400
+HOPKINS UNIVERSIT`
+200
+200
+0
+0
+2
+OHNS
+Seconds
+Seconds
+38 FEB 2019  INTERHATIOHAL  SPECTRUM.IEEE.ORG"
+rdcl,00848894.tif,llm_only,,0.27755905511811024,0.22343655130540377,0.8677494199535963,0.7362204724409449,0.7965921192758254,3.5439560000086203,"with pneumonia symptoms receive professional medical care.
+Given the global burden of these respiratory ailments, the World Health Organization has developed strategies for countries with limited resources. The guidelines for pneumonia diagnosis minimize dependence on any technological tools, and instead rely solely on observed symptoms of shortness of breath, cough, and rapid breathing. In hopes of saving lives, the WHO recommends antibiotic treatment for all children with these symptoms, with the result that half the children who get treated for pneumonia don't really have it. This approach puts unnecessary costs on communities, and the unnecessary medication contributes to the growing problem of antibiotic-resistant bacteria.
+We propose a technological solution that builds on the stethoscope, which has hardly changed since its invention in the early 1800s. This ubiquitous clinical tool has a number of limitations. For best results, the user should be in a quiet environment, as background noise can easily mask the subtle sounds coming from the lungs. The diagnostician must be well trained in positioning the chest piece properly on the body and in interpreting the sounds, which is something of an art form. Learning to do it well requires time and mentorship, and even experts can disagree on what they hear. That's why even leading doctors prefer to complement their use of the stethoscope with other techniques, such as chest X-rays.
+s.
+We wondered whether we could overcome the stethoscope's limitations and thereby take advantage of its low cost and ease of use. With funding from the National Heart, Lung, and Blood Institute, NASA, and the Bill & Melinda Gates Foundation, we set out to completely reengineer the stethoscope.
+The project was a collaboration among engineers, doctors, and public health experts at Johns Hopkins University, in Baltimore. Together, we invented a device that uses digital sensing technology for sound capture, active acoustics for noise cancellation, and artificial intelligence (AI) to help health workers make accurate pneumonia diagnoses. We hope that our smart stethoscope will be deployed around the world to prevent children from dying of pneumonia. And as we test its capabilities, we may find that it's a boon not only for the developing world but also for hospitals in the United States and other well-off countries.
+
+SOUNDS OF TROUBLE: These two spectrograms show digitized audio signals from a child who's breathing normally [left] and from a child who's producing the high-pitched wheezing noises [right] that indicate fluid and inflammation in the lungs.
+Hertz
+Normal breathing
+Hertz
+Breathing with wheezing
+0
+1
+2
+0
+200
+400
+600
+800
+1000
+1200
+1400
+1600
+1800
+2000
+Seconds
+Seconds
+20
+100
+10"
+rdcl,00848894.tif,paddleocr+llm,,0.5452755905511811,0.48269581056466304,0.8333333333333334,0.4625984251968504,0.5949367088607594,2.141535200004,"with pneumonia symptoms receive professional medical care.
+Given the global burden of these respiratory ailments, the World Health Organization has developed strategies for countries with limited resources. The guidelines for pneumonia diagnosis minimize dependence on any technological tools, and instead rely solely on observed symptoms of shortness of breath, cough, and rapid breathing. In hopes of saving lives, the WHO recommends antibiotic treatment for all children with these symptoms, with the result that half the children who get treated for pneumonia don't really have it. This approach puts unnecessary costs on communities, and the unnecessary medication contributes to the growing problem of antibiotic-resistant bacteria.
+We propose a technological solution that builds on the stethoscope, which has hardly changed since its invention in the early 1800s. This ubiquitous clinical tool has a number of limitations. For best results, the user should be in a quiet environment, as background noise can easily mask the subtle sounds coming from the lungs. The diagnostician must be well trained in positioning the chest piece properly on the body and in interpreting the sounds, which is something of an art form. Learning to do it well requires time and mentorship, and even experts can disagree on what they hear. That's why even leading doctors prefer to complement their use of the stethoscope with other techniques, such as chest X-rays.
+sOuNDs OF TRouBLE: These two spectrograms show digitized audio signals from a child who's breathing normally [left] and from a child who's producing the high-pitched wheezing noises [right] that indicate fluid and inflammation in the lungs.
+Hertz
+Hertz
+800
+800
+600
+600
+400
+400
+200
+200
+0
+0
+1
+1
+2
+2
+Seconds
+Seconds
+38 FEB 2019  INTERNATIONAL  SPECTRUM.IEEE.ORG"
+rdcl,00848894.tif,paddleocr+llm_reconciled,,0.29133858267716534,0.2498482088646023,0.9195979899497487,0.7204724409448819,0.8079470198675497,2.5687396000139415,"Given the global burden of these respiratory ailments, the World Health Organization has developed strategies for countries with limited resources. The guidelines for pneumonia diagnosis minimize dependence on any technological tools, and instead rely solely on observed symptoms of shortness of breath, cough, and rapid breathing. In hopes of saving lives, the WHO recommends antibiotic treatment for all children with these symptoms, with the result that half the children who get treated for pneumonia don't really have it. This approach puts unnecessary costs on communities, and the unnecessary medication contributes to the growing problem of antibiotic-resistant bacteria.
+
+We propose a technological solution that builds on the stethoscope, which has hardly changed since its invention in the early 1800s. This ubiquitous clinical tool has a number of limitations. For best results, the user should be in a quiet environment, as background noise can easily mask the subtle sounds coming from the lungs. The diagnostician must be well trained in positioning the chest piece properly on the body and in interpreting the sounds, which is something of an art form. Learning to do it well requires time and mentorship, and even experts can disagree on what they hear. That's why even leading doctors prefer to complement their use of the stethoscope with other techniques, such as chest X-rays.
+
+s.
+
+We wondered whether we could overcome the stethoscope's limitations and thereby take advantage of its low cost and ease of use. With funding from the National Heart, Lung, and Blood Institute, NASA, and the Bill & Melinda Gates Foundation, we set out to completely reengineer the stethoscope.
+
+The project was a collaboration among engineers, doctors, and public health experts at Johns Hopkins University, in Baltimore. Together, we invented a device that uses digital sensing technology for sound capture, active acoustics for noise cancellation, and artificial intelligence (AI) to help health workers make accurate pneumonia diagnoses. We hope that our smart stethoscope will be deployed around the world to prevent children from dying of pneumonia. And as we test its capabilities, we may find that it's a boon not only for the developing world but also for hospitals in the United States and other well-off countries.
+
+ SOUNDS OF TROUBLE: These two spectrograms show digitized audio signals from a child who's breathing normally [left] and from a child who's producing the high-pitched wheezing noises [right] that indicate fluid and inflammation in the lungs."

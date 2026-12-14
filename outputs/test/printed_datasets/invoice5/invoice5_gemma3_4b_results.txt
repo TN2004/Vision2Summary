@@ -1,0 +1,58 @@
+Invoice no: 89969473
+Date of issue: 10/29/2016
+Seller: Johnson-Martin
+3836 Moore Ports
+North Michael, MO 01844
+Tax Id: 972-82-0713
+IBAN: GB71BG86083991913435
+ITEMS
+1. Wild West Wine
+2.0 each
+27.00
+54.00
+10%
+59.40
+2. Press Wine 15L Fruit Cider Apple Crusher Juice Grape
+2.0 each
+279.00
+558.00
+10%
+613.80
+3. Wine Rack Holder Iron Art
+3.00 each
+18.75
+56.25
+10%
+61.87
+Hanging Racks Glass Cup
+Stemware Shelf Mounted 2
+Color
+4. Rust Proof Three Rows Tool
+2.0 each
+11.56
+23.12
+10%
+25.43
+Wine Glass Holder Simple Iron
+Wire Home Hanging Rack
+5. VTG 1970s MCM Brown Steel
+1.0 each
+34.00
+34.00
+10%
+37.40
+Tube Wall or Desk Mounted
+12-Wine Rack Bottle Holder
+SUMMARY
+VAT [%]
+10%
+Net worth
+725.37
+VAT
+72.54
+Gross worth
+797.91
+Total
+$ 725.37
+$ 72.54
+$ 997.91

@@ -1,0 +1,16 @@
+English Scanned Document Character Recognition and Matched and Missed Matched Analysis using NN and MDA
+Pardeep Kaur
+Department of CSE
+CTIEMT, Jalandhar, (PB), India
+Pooja Choudhary
+Department of CSE
+CTIEMT, Jalandhar, (PB), India
+Versha Sahni
+Department of CSE
+CTIEMT, Jalandhar, (PB), India
+ABSTRACT
+In this paper, the optical character recognition is used to recognize the scanned English documents by using neural network and MDA. The human mind easily read any interrupted scanned documents but it is difficult to machine. So the optical character recognition are solved this problem. The output images are not editable by capturing camera or scanned document but with the help of optical character recognition this problem easily solved. The OCR process consists of three major sub processes like pre-processing, segmentation and recognition. The neural networks are playing very important role for character recognition its helps to provide high accuracy for the character.
+Keywords
+English Character recognition, pre-processing scanned documents, segmentation, NN, feature extraction.
+1. INTRODUCTION
+Optical character recognitions have interested area for researchers. Recently, many organizations have need to received extensive documents attention in academic and production fields. The optical character recognitions are vast field in image processing and pattern recognition. In India, there are multi languages and multi scripts are used in different location, the eighteenth officials scripts and accepted English documents for character recognition using various methods. The OCR is used to developing algorithms for reading text on the image taken by camera in reading registration plates, reading scanned books and scanned documents etc [1]. These algorithms are based on machine vision and artificial intelligence. For example neural network vectors machine fuzzy classifiers etc [2]. However, OCR is used machine encoding text and text can be easily edited, updated, and modified. OCR can be processed in many other ways according to requirements. It is also used small size for storage in comparison to scanned documents. The neural network is basically used in the fields of character recognition [3]. There are various phases of OCR involves to completely recognize and produce machine encoded text. The computer recognizes the scanned character in the documents through revolutionizing techniques called optical character recognition [8], [9]. The main phases of optical character recognition as: pre-processing phase, segmentation phase, feature extraction, and classification phase. In the OCR, there has been used following techniques

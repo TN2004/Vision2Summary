@@ -1,0 +1,25 @@
+Invoice no: 51109338
+Date of issue: 04/13/2013
+Seller: Andrews, Kirby and Valdez
+58861 Gonzalez Prairie
+Lake Danielie, FL 57228
+Tax id: 945-92-2137
+IBAN: GB75CM06841367619257
+Client: Becker Ltd
+8012 Stewart Summit Apt. 455
+North Douglas, AZ 95355
+SUMMARY
+VAT [%]: 10%
+Net worth: 5 640,17
+VAT: 564,02
+Gross worth: 6 204,19
+Total: 6 204,19
+ITEMS
+No. Description Qty UM Net price Net worth VAT (%) Gross worth
+1. CLEARANCE! Past Dell Desktop Computer PC Quad Core WINDOWS 10 4/6/16G RAM 3,00 each 209,00 627,00 10% 689,70
+2. HP 750 Thin Client Computer AMD GX-212C 1.2GHz 4GB RAM TESTED! READ BELOW!! 5,00 each 37,75 188,75 10% 207,63
+3. gaming pc desktop computer 1,00 each 400,00 400,00 10% 440,00
+4. 12-Core Gaming Computer Desktop PC Affordable GAMING PC 8GB AMD Vegas RGB 3,00 each 464,89 1 394,67 10% 1 534,14
+5. Custom Build Dell OptiFlex 9020 MT 15-4570 3.2GHz Desktop Computer PC 5,00 each 221,99 1 109,95 10% 1 220,95
+6. Dell OptiFlex 990 MT Computer PC Quad Core 17-3.4GHz 16GB 2TB HD WINDOWS 10 Pro 4,00 each 269,95 1 079,80 10% 1 187,78
+7. Dell Core 3 Duo Desktop Computer / Windows XP Pro / 5,00 each 168,00 840,00 10% 924,00 [50GB]

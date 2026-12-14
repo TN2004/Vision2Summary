@@ -1,0 +1,5 @@
+﻿dataset,method,images,confidence,avg_time_sec
+cvl_database_cropped_dataset,paddleocr,294,0.7028108722909349,0.5270477034021676
+cvl_database_cropped_dataset,llm_only,294,,0.9917961374140221
+cvl_database_cropped_dataset,paddleocr+llm,294,,0.4474240683674888
+cvl_database_cropped_dataset,paddleocr+llm_reconciled,294,,0.4545028278911819

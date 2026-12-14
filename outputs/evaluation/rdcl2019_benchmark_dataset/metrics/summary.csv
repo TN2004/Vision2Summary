@@ -1,0 +1,5 @@
+﻿dataset,method,images,confidence,avg_time_sec
+rdcl2019_benchmark_dataset,paddleocr,85,0.9845425510002714,1.2844523882356418
+rdcl2019_benchmark_dataset,llm_only,85,,5.118661321172326
+rdcl2019_benchmark_dataset,paddleocr+llm,85,,5.060423174118349
+rdcl2019_benchmark_dataset,paddleocr+llm_reconciled,85,,4.499000135294216

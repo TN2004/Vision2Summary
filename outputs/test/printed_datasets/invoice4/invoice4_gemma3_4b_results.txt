@@ -1,0 +1,57 @@
+Invoice no: 16273983
+Date of issue: 04/01/2017
+Seller:
+Reyes, Holloway and Lee
+38676 Johnson Burg Suite 666
+West Rebeccaunouth, SD 02588
+Tax Id: 909-83-7738
+IBAN: GB96WUL52026848001493
+Client:
+Castillo LLC
+70391 Kelsey Terrace
+Glarialand, VT 41740
+Tax Id: 901-88-0463
+ITEMS
+1. Handmade Thick round warm crochet Rug Carpet Mat 97% acrylic 3% me Floor Decor
+4.00 each
+44.99
+179.96
+10%
+197.96
+2. Rug White Moroccan Beni Ourain Trellis Shag Area Rug Authentic Handmade Carpet
+2.00 each
+245.00
+490.00
+10%
+539.00
+3. Abstract Living Room Carpet Home Decor Nordic Style Bedside Area Rug Floor Mats
+1.00 each
+24.01
+24.01
+10%
+26.41
+4. Leopard Printed Rug Skin Mat Leather Fox Animal Area Rugs Home Carpets
+1.00 each
+19.49
+19.49
+10%
+21.44
+5. 1pc Exquisite Durable Foot Cloth Christmas Carpet Xmas Cushion for Kitchen
+2.00 each
+15.57
+31.14
+10%
+34.25
+SUMMARY
+VAT [%]
+10%
+Net worth
+$744.60
+VAT
+$74.46
+Gross worth
+$819.06
+Total
+$744.60
+$74.46
+$819.06
